@@ -1,4 +1,4 @@
-name: JARVIS Evolution agent research
+name: JARVIS Autonomous Operations
 on:
   workflow_dispatch:
   schedule:
@@ -22,9 +22,13 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: gpt-4.1-mini
         run: python agents/evolution.py
-      - name: Generate and validate tangible research artifact\n        run: python agents/factory.py\n      - name: Commit real reports and event ledger
+      - name: Generate and validate research artifact
+        run: python agents/factory.py
+      - name: Rebuild live status UI
+        run: python agents/site_builder.py
+      - name: Commit generated reports and UI
         run: |
           git config user.name jarvis-bot
           git config user.email jarvis-bot@users.noreply.github.com
-          git add data/latest.json data/events.json data/factory.json products/research-brief.html
-          git diff --cached --quiet || (git commit -m 'chore: JARVIS Evolution research and telemetry' && git push)
+          git add data/latest.json data/events.json data/factory.json products/research-brief.html site/index.html
+          git diff --cached --quiet || (git commit -m 'chore: JARVIS autonomous reports and UI' && git push)
