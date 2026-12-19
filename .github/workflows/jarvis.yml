@@ -1,4 +1,4 @@
-name: JARVIS agent research
+name: JARVIS Evolution agent research
 on:
   workflow_dispatch:
   schedule:
@@ -11,20 +11,20 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 24
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run real AI research agents
+      - name: Run bounded live research cycle
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: gpt-4.1-mini
-        run: python agents/jarvis.py
-      - name: Commit results
+        run: python agents/evolution.py
+      - name: Commit real reports and event ledger
         run: |
           git config user.name jarvis-bot
           git config user.email jarvis-bot@users.noreply.github.com
-          git add data/latest.json
-          git diff --cached --quiet || (git commit -m 'chore: JARVIS agent reports' && git push)
+          git add data/latest.json data/events.json
+          git diff --cached --quiet || (git commit -m 'chore: JARVIS Evolution research and telemetry' && git push)
