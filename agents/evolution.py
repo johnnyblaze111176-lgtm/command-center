@@ -27,11 +27,18 @@ def main():
     previous={}
     try: previous=json.loads((ROOT/"latest.json").read_text())
     except (OSError,ValueError): pass
-    context="Last cycle executive notes (unverified): "+str(previous.get("strategy",{}))[:1200]
+    context="Previous executive notes (unverified): "+str(previous.get("strategy",{}))[:3000]+"\nPrevious outputs: "+str({k:v.get("report","")[:600] for k,v in previous.get("agents",{}).items()})[:3500]
     events=[]; reports={}; calls=0
     def event(agent,typ,message): events.append({"timestamp":stamp(),"agent":agent,"type":typ,"message":message[:250]})
     event("J.A.R.V.I.S.","cycle_started","Scheduled bounded research cycle started; no external business actions authorized.")
-    for name,mission in MISSIONS:
+    # Rotate through specialists to keep work fresh while limiting API costs.
+    # Each run makes at most three calls. J.A.R.V.I.S. reviews every cycle.
+    cycle = int(previous.get("cycle", 0)) + 1
+    pool = [m for m in MISSIONS if m[0] != "J.A.R.V.I.S."]
+    start = ((cycle - 1) * 2) % len(pool)
+    selected = [pool[start], pool[(start + 1) % len(pool)], MISSIONS[-1]]
+    for name,mission in selected:
+        mission += " Continue previous work with a NEW concrete deliverable. Do not repeat generic ideas. Prioritize one implementable product and measurable progress."
         event(name,"started","Started model assignment: "+mission[:145])
         try:
             result=api(name,mission,context)
@@ -48,7 +55,7 @@ def main():
     if reports.get("SCOUT",{}).get("status")=="completed" and reports.get("NOVA",{}).get("status")=="completed":
         event("ORACLE","evaluation","Cross-agent critique completed; no objective revenue-based winner declared.")
     event("J.A.R.V.I.S.","cycle_completed",str(sum(x["status"]=="completed" for x in reports.values()))+" of "+str(len(reports))+" specialist assignments completed.")
-    output={"timestamp":stamp(),"mode":"live-api","verified_revenue_usd":0,"revenue_status":"No payment processor connected","usage":{"api_calls":calls,"actual_cost_usd":None,"note":"Consult OpenAI usage dashboard for billed costs."},"agents":reports,"arena":arena,"strategy":strategy,"events":events}
+    output={"cycle":cycle,"timestamp":stamp(),"mode":"live-api","verified_revenue_usd":0,"revenue_status":"No payment processor connected","usage":{"api_calls":calls,"actual_cost_usd":None,"note":"Consult OpenAI usage dashboard for billed costs."},"agents":reports,"arena":arena,"strategy":strategy,"events":events}
     (ROOT/"latest.json").write_text(json.dumps(output,indent=2))
     (ROOT/"events.json").write_text(json.dumps(events,indent=2))
     print(json.dumps({"api_calls":calls,"agents":{k:v["status"] for k,v in reports.items()},"events":len(events)}))
