@@ -10,5 +10,12 @@
   "last_reservation": "2026-12-20T04:15:36.570476+00:00",
   "run_id": "50579791753",
   "run_attempt": "1",
-  "note": "Reserved API call slots (including unused or failed requests); not billed dollars. Prepaid balance controls remain external."
+  "note": "One-time operating envelope approved by owner. $5 held for previous usage and variance. New conservative reservations never reset automatically. Provider invoices and remaining balance are separate; no recharge authorized.",
+  "operating_limit_cents": 2000,
+  "holdback_cents": 500,
+  "new_reservation_limit_cents": 1500,
+  "lifetime_reserved_cents": 0,
+  "reservation_cents": 3,
+  "budget_exhausted": false,
+  "auto_recharge_authorized": false
 }
