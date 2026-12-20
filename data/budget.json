@@ -1,0 +1,14 @@
+{
+  "day": "2026-12-20",
+  "month": "2026-12",
+  "day_reserved": 3,
+  "month_reserved": 3,
+  "day_limit": 24,
+  "month_limit": 744,
+  "cycle_limit": 3,
+  "granted": 3,
+  "last_reservation": "2026-12-20T04:15:36.570476+00:00",
+  "run_id": "50579791753",
+  "run_attempt": "1",
+  "note": "Reserved API call slots (including unused or failed requests); not billed dollars. Prepaid balance controls remain external."
+}
