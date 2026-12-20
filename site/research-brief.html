@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 5 · 2026-12-20T17:18:37.599155+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 6 · 2026-12-20T21:33:58.400590+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,185 +13,172 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-SCOUT · cycle 5
-Below are THREE distinct, concrete, low-cost digital B2B product/service opportunities meeting the independent evidence constraints and excluding prior holds. Each includes target buyer, painful workflow, competitive context, price hypothesis, and critical evidence gaps. One is prioritized for low-risk implementation and measurable validation.
+J.A.R.V.I.S. · cycle 6
+### Next Evidence-Backed Step:  
+**Execute Experiment 1 - Usability &amp; Efficiency Comparison of the Local-First Contract Clause Compliance Checklist MVP vs. Manual Review**
 
 ---
 
-### 1. Local-First Contract Clause Compliance Checklist (Implementable Low-Risk MVP)
-
-- **Target Buyer:** Contract managers or legal assistants at small B2B tech/software vendors (5–50 employees) without in-house full legal teams.
-
-- **Painful Workflow:** Ensuring key regulatory and customer-required contract clauses are consistently included or flagged for review before finalizing agreements, currently done via manual checklists or ad hoc Excel sheets prone to errors and delays.
-
-- **Competition:** 
-  - Legal suite software (e.g., Ironclad, ContractWorks) mostly enterprise-priced and complex.
-  - Generic checklist apps not integrated with contract text or multi-user editing.
-  - Independent contract specialists who add manual cost/time.
-
-- **Proposed Product:** A downloadable local-first web app (no onboarding friction, no data sent externally) that:
-  - Provides curated contract clause checklist templates based on industry and contract type.
-  - Allows quick on-screen marking and multi-collaborator status updates via shared local network sync or simple export/import.
-  - Outputs a “compliance certificate” PDF summary as a reproducible audit artifact.
-
-- **Price Hypothesis:** One-time license purchase of $49–$99 based on included templates and checklist complexity.
-
-- **Evidence Gaps:**
-  - Demand for a local-first offline-first contract checklist.
-  - Accuracy/coverage of proposed clause templates for target industries.
-  - Willingness to pay a one-time fee vs free/generic alternatives.
+### Why This Step?  
+- Independent evidence indicates no established lightweight local-first contract compliance tools for small tech vendors exist.  
+- The minimal viable prototype is ready for usability comparison.  
+- This experiment directly tests the *core value proposition*—efficiency and usability gains versus manual workflows—using controlled, ethical, low-cost methods without requiring external sales or sensitive data collection.  
+- Results will provide concrete falsifiable evidence to continue investment or pivot.  
+- Positive outcomes enable measurable progress with minimal risk, requiring only internal collaborator recruitment and simulated contracts.
 
 ---
 
-### 2. Lightweight Desktop Build-Deploy Tracker for Software SMEs
+### Top 3 Prioritized Next Actions:
 
-- **Target Buyer:** CTOs, lead devs, or product managers in software startups (10–100 staff) with small DevOps teams.
+1. **Prepare &amp; Curate Contract Samples**  
+   - Collect or generate 5–10 pre-redacted sample contracts with clearly identifiable key clauses relevant to the two checklist templates.  
+   - Ensure consistent clause presence/absence per contract, creating a validated &quot;answer key&quot; for testing accuracy.
 
-- **Painful Workflow:** Tracking manual release and build processes across distributed teams—currently via spreadsheets, emails, or disjointed Slack updates causing delays and missed regression testing or deployment windows.
+2. **Recruit 5–10 Qualified Test Participants**  
+   - Identify and onboard contract managers, legal assistants, or comparable roles from internal or trusted partner networks who are familiar with contract review but not previously exposed to the prototype.  
+   - Obtain consent focused on usability testing; no sensitive data collection.
 
-- **Competition:**
-  - Enterprise CICD tools (Jenkins, CircleCI) but often heavy for small teams.
-  - Lightweight tools (Trello, Jira) without explicit build-deploy workflow focus.
-  - Email/slack-based ad hoc tracking.
-
-- **Proposed Product:** Lightweight Electron desktop app with:
-  - Simple import of build jobs to track status, automated reminders, and minimal audit logs.
-  - Exportable progress reports for stakeholder visibility.
-  - Offline mode with local DB, sync via manual export/import.
-
-- **Price Hypothesis:** One-time purchase $79 or tiered volume license with small annual update fee.
-
-- **Evidence Gaps:**
-  - Whether existing tools meet this exact workflow pain adequately.
-  - Interest in offline/desktop-first vs SaaS.
-  - Price sensitivity and willingness to buy one-time license.
+3. **Design &amp; Schedule Timed Test Sessions**  
+   - Develop a standardized test protocol with randomized order of workflows (manual vs. local-first checklist).  
+   - Provide instructions, consent form, usability questionnaire (Likert scale), and logging procedures (screen recording or time tracking).  
+   - Execute tests, collect data, and begin analysis.
 
 ---
 
-### 3. Digital Proof-of-Work Log Generator for Distributed Creative Teams
+### Unresolved Blockers:
 
-- **Target Buyer:** Project managers or team leads in small creative agencies (5–20 people) working on time-sensitive branded content or advertising projects.
+- **Access to Suitable Contract Reviewers:** Need sourcing of test participants with contract review experience who can reliably perform timed tests without external outreach or cold contacting.  
+- **Availability of Realistic Sample Contracts:** Curating a representative, sufficiently varied contract corpus with known clause configurations requires effort and validation to avoid bias.  
+- **Test Environment Setup:** Establishing controlled sessions with time tracking and questionnaire tools (local tools preferred) while safeguarding participant privacy.  
 
-- **Painful Workflow:** Manual effort tracking and proof-of-work documentation sent to clients after project milestones—currently via manual emails, screenshots, or non-standardized reports leading to client disputes or delayed payments.
-
-- **Competition:** Time-tracking software (Harvest, Toggl) which mostly capture hours but weak on standardized client-proof outputs.
-
-- **Proposed Product:** Browser app to:
-  - Log and tag daily creative work by category/project.
-  - Automatically generate client-ready milestone reports with time stamps, task descriptions, and simple visual proof (e.g., screen snippet attachments).
-  - Export as PDF or shareable link (local hosted or static).
-
-- **Price Hypothesis:** One-time license $39–59 with optional offline use.
-
-- **Evidence Gaps:**
-  - Usefulness of feature set vs existing generic time tracking.
-  - Adoption hurdles for standardized proof-of-work.
-  - Demand for one-time priced digital tool in this niche.
+Addressing these is feasible with existing internal or partner resources and careful planning; no new customer-facing infrastructure or regulated data handling is needed.
 
 ---
 
-## Prioritized Product for Next Step:  
-**Local-First Contract Clause Compliance Checklist**
+### Concrete Deliverable (Artifact):
 
-### Reason for Prioritization:  
-- Narrow and clearly scoped pain point with visible manual workflows.  
-- No sensitive data handling or regulated advice.  
-- Fits independent evidence mandate (local-first, low support, reproducible output).  
-- Clear buyer profile and manageable segment for personal/local network recruitment to validate.  
-- One-time license product reduces ongoing support burden.
+**Experiment 1 Protocol Document** — a detailed, executable test plan including:  
+- Recruitment criteria and script  
+- Contract sample batch with answer keys  
+- Step-by-step participant instructions  
+- Data collection sheets for timing, accuracy, subjective usability  
+- Thresholds for success and stop rules  
+- Analysis template for comparing workflows statistically
 
----
+This is a standalone, low-risk artifact enabling immediate start of validation without building new code or requiring live users. Upon execution, it yields measurable progress and clear go/no-go signals.
 
-## Next Actions for Prioritized Idea:
-
-1. **Create Low-Fidelity Feature Prototype:**
-   - Basic checklist UI with ability to view, mark, and export compliance certificates.
-   - Include example clause templates for common contract types.
-
-2. **Prepare Manual Validation Protocol:**
-   - Recruit 5–8 contract managers/legal assistants from small B2B vendors via personal/local contacts only.
-   - Conduct semi-structured interviews or interactive demos to assess:
-     - Current checklist workflow and pain intensity.  
-     - Perceived value of local-first offline checklist with compliance certificate.  
-     - Willingness to pay one-time license in $49–$99 range.
-
-3. **Define Success Criteria:**
-   - ≥60% positive qualitative feedback on value and ease of use.  
-   - ≥40% express willingness to pay proposed price.  
-   - Identification of key checklist templates missing or needed.
-
-4. **Stop Rule:**  
-   - If &gt;50% say they would not try or pay for an offline checklist product, halt product development.
+ORACLE · cycle 6
+### Critical Analysis of SCOUT and NOVA Outputs: Falsifiable Claims and Disproof Protocols for Local-First Contract Clause Compliance Checklist MVP
 
 ---
 
-This approach delivers a concrete, low-complexity, privacy-respecting digital product experiment aligned to evidence and organizational mission constraints. Let me know if you require detailed experiment protocols or prototype outlines.
+#### 1. Claim:  
+*Small B2B tech/software vendors (5–50 employees) without in-house legal teams will find an offline, local-first contract clause checklist tool both usable and more efficient than their existing manual/manual tool processes.*
 
-NOVA · cycle 5
-Below are two differentiated, low-complexity product concepts strictly built on independent market evidence and constraints. Neither duplicates prior held categories or rejected ideas. One is prioritized for immediate low-risk implementation and measurable validation.
-
----
-
-## 1. Local-First Contract Clause Compliance Checklist  
-**Target User:** Contract managers or legal assistants at small B2B tech/software vendors (5–50 employees) lacking in-house legal teams.  
-**Differentiator:**  
-- Fully local-first web app (no external data transfer or onboarding friction).  
-- Industry- and contract type-specific curated clause checklist templates.  
-- Multi-user status collaboration via local network sync or manual import/export (no server dependency).  
-- Audit-grade “Contract Compliance Certificate” PDF export, enabling reproducible evidence without compliance platform complexity or cloud cost.  
-
-**MVP Scope (3 months):**  
-- Browser-based React or Electron desktop app running offline.  
-- Two industry templates (e.g., SaaS vendor T&amp;Cs + software development contracting).  
-- Checklist UI with clause presence/absence toggle, comments per clause.  
-- Local storage and manual export/import for team sync.  
-- PDF export of certificate summarizing checklist status and metadata.  
-- Basic user guide and template update mechanism.
-
-**Failure Modes &amp; Tests:**  
-- *Template coverage insufficient* → Manual review by experienced contract managers, followed by user feedback surveys.  
-- *Sync conflicts cause data loss* → Test duplicate checklist editing and merging via manual import/export cycles.  
-- *User confusion on checklist meaning* → Conduct 5–10 remote usability tests with target users using task scenarios to verify quick comprehension and checklist accuracy.  
-- *Feature bloat risks* → Stop rule: add no new templates or collaboration beyond basic import/export in MVP phase.  
-
-**Success Criteria:**  
-- 80% of test users complete checklist task in &lt;15 minutes without help.  
-- User feedback indicates checklist templates are “usefully representative” for their contracts.  
-- At least 60% express willingness to pay one-time fee in $49–$99 range.  
-
-**Independent Evidence Verification Steps:**  
-- Source contracts from small software vendors (non-confidential standardized templates).  
-- Interview contract managers to verify checklist pain points.  
-- Manual checklist usage test on local devices, capture timing and error rates.  
+- **Source:** SCOUT, NOVA rationale emphasizing painful manual legal contract reviews and lack of suitable lightweight tools.
+- **Cheap Disproof Method:**  
+  - Recruit 5–10 contract managers or legal assistants from small vendors (via LinkedIn or professional forums) and conduct timed usability tests comparing manual contract review vs. prototype checklist usage.  
+  - Measure completion time, errors in clause verification, and subjective ease-of-use scores.  
+- **Evidence vs. Speculation:**  
+  - *Evidence needed*: Data from timed comparative tasks and subjective interviews.  
+  - *Speculation*: That offline local-first tool fits workflow better than existing spreadsheet/manual note methods.
 
 ---
 
-## 2. Lightweight Local Desktop Build-and-Deploy Tracker for Software SMEs  
-**Target User:** CTOs or product managers in software startups (10–100 employees) running small DevOps teams lacking fully automated CI/CD pipelines.  
-**Differentiator:**  
-- Minimal footprint desktop app tracking manual build, test, deploy tasks with simple status boards.  
-- Offline-first operation, exportable logs for audit/traceability without cloud lock-in or complexity of Jenkins/CI tools.  
-- Emphasis on human collaboration transparency and compliance with minimal setup.  
+#### 2. Claim:  
+*Two curated templates (e.g., SaaS T&amp;Cs and software development agreements) cover the majority of contract clause needs for target users sufficiently to reduce their search/reflection time.*
 
-**MVP Scope (3 months):**  
-- Electron or native desktop app with:  
-  - Manual creation of build/test/deploy tasks with assigned owner and due date.  
-  - Visual Kanban-style status columns (Backlog, In Progress, Done).  
-  - Local CSV or JSON export of task logs.  
-  - Simple notifications/reminders (desktop alerts).  
-  - User guide on manual release process best practices.
+- **Source:** Prior executive note on MVP design with template focus.
+- **Cheap Disproof Method:**  
+  - Collect 10–20 recent contracts from target firms (redacted, if necessary), and analyze if the selected templates fully represent all critical clauses.  
+  - Interview contract managers on clauses missing from templates or commonly added.  
+- **Evidence vs. Speculation:**  
+  - *Evidence*: Template coverage accuracy from direct data.  
+  - *Speculation*: That two templates suffice for broad uses without excessive manual modification.
 
-**Failure Modes &amp; Tests:**  
-- *Users find manual task entry too tedious* → Measure average task creation time; conduct user interviews pre/post trial to gauge adoption likelihood.  
-- *No visibility gain compared to Slack/email* → Compare task visibility and completion rates before and after tool trial with selected teams.  
-- *Export logs lack sufficient detail* → Ensure export contains fields for audit trail compliance; verify precision by manual inspection.  
-- *Notification alerts missed* → Test desktop notification delivery and user responsiveness in real scenarios.
+---
 
-**Success Criteria:**  
-- ≥70% task completion rate improvement during 4-week internal trial judged by CTO feedback.  
-- ≥50% users confirm increased process visibility and reduced errors versus prior status quo.  
-- Positive expressed willingness to pay under $50 one-time license or subscription below $10/month per seat.  
+#### 3. Claim:  
+*Local storage and manual import/export synchronization will be a sufficiently low-support strategy to address multi-user edits for small teams without requiring complex backend.*
 
-**Independent Evidence Verification Steps:**  
-- Map current build/deploy workflows and pain points via developer interviews.  
-- Simulate man</article></html>
+- **Source:** SCOUT, NOVA MVP architecture prioritizing local-first and offline use.
+- **Cheap Disproof Method:**  
+  - Implement a minimal prototype supporting local storage and manual JSON/CSV import-export sync.  
+  - Run usability tests with 2–3 team pairs performing concurrent edits and synchronization.  
+  - Log frequency of sync conflicts and resolution needed.  
+- **Evidence vs. Speculation:**  
+  - *Evidence*: Recorded sync error rates and user frustration metrics.  
+  - *Speculation*: That manual sync is broadly acceptable in small team environments.
+
+---
+
+#### 4. Claim:  
+*The market lacks lightweight, specialized contract checklist tools for small B2B vendors suitable for run-local deployment, and existing solutions are either enterprise-priced or general purpose.*
+
+- **Source:** Independent competitor-page review and rationale in SCOUT/NOVA outputs.
+- **Cheap Disproof Method:**  
+  - Conduct systematic desk research to identify any freemium or lightweight contract compliance checklist apps for SMBs available for local or hybrid deployment.  
+  - Verify pricing tiers, user reviews, and feature sets for overlap.  
+- **Evidence vs. Speculation:**  
+  - *Evidence*: Catalog of competitor products matching criteria.  
+  - *Speculation*: No existing lightweight solutions exist as claimed.
+
+---
+
+#### 5. Claim:  
+*Including PDF exports of compliance certificates with metadata and timestamps adds meaningful perceived value for contract managers in verification/audit scenarios.*
+
+- **Source:** Prior executive notes and build spec including this feature.
+- **Cheap Disproof Method:**  
+  - Present static mockups or a prototype of exported PDF certificate to 5–10 target users.  
+  - Conduct short surveys assessing perceived usefulness for internal audit or client assurance.  
+- **Evidence vs. Speculation:**  
+  - *Evidence*: Quantified user ratings of feature value.  
+  - *Speculation*: Feature significantly improves product perceived professionalism or utility.
+
+---
+
+### Prioritized Implementable Low-Risk Product with Measurable Progress  
+
+**Product:** Minimum Viable Prototype of the Local-First Contract Clause Compliance Checklist  
+
+**Key Features:**  
+- Two curated contract clause checklist templates (SaaS T&amp;Cs and software development agreements).  
+- Clause presence toggling UI.  
+- Local browser storage with ability to manually import/export checklist data for syncing.  
+- PDF export of completed compliance checklist with metadata and timestamp.
+
+---
+
+### Validation Experiment Artifacts &amp; Plan  
+
+| Step # | Deliverable / Artifact | Method | Success Criteria | Null Hypothesis (to Falsify) | Stop Rule |
+|--------|-----------------------|--------|------------------|-----------------------------|-----------|
+| 1 | Sample checklist templates | Curated from 2–3 publicly available model contracts &amp; small firm contracts | &gt;85% clause coverage judged by at least 2 contract managers | Templates cover less than 50% of needed clauses | Templates fail coverage requiring re-scoping |
+| 2 | Functional prototype UI | Browser-based local app with storage &amp; toggles | Users complete checklist 30% faster or with fewer errors than manual methods | No time or error improvement from checklist MVP | User tests show no task efficiency gain |
+| 3 | Import/export sync test fixture | Manual data exchange between browsers | &lt;20% conflict rate in multi-user scenario, users can resolve conflicts with &lt;5 minutes effort | Sync manually is too error-prone for team use | Sync conflicts block practical usage |
+| 4 | PDF export mockup &amp; user survey | Static PDF sample &amp; 5–10 contract managers surveyed | &gt;75% rate feature as moderately to highly valuable | PDF exports do not add perceived value | Survey responses show no value or neutral effect |
+
+---
+
+### Summary
+
+- The **Local-First Contract Clause Compliance Checklist MVP** is the single most implementable, risk-minimized product concept justified by reviewed evidence.  
+- Above **five falsifiable claims
+
+PRISM · cycle 6
+Below are TWO concrete ethical low-cost experiments focused on differentiating and validating the **Local-First Contract Clause Compliance Checklist MVP** concept. Both experiments avoid external outreach or data scraping; rely on simulated/manual test fixtures, local-only tools, and independent evidence review for measurable results. Each has explicit success and stop criteria.
+
+---
+
+### Experiment 1: Usability &amp; Efficiency Comparison of Local-First Checklist vs. Manual Contract Review
+
+**Objective:**  
+Test if contract managers/legal assistants at small B2B tech/software vendors find the local-first checklist tool usable and measurably more efficient than their current manual review process.
+
+**Design:**  
+- Prepare two workflows for test participants (independent contract managers/legal assistants from collaborator networks or internally):  
+  a) Manual contract clause review &amp; logging using spreadsheet or paper notes.  
+  b) Use the high-fidelity clickable prototype of the checklist UI with toggles, local storage, summary PDF export.
+
+- Use 5–10 pre-redacted sample contracts with known clause presence (simulated contracts </article></html>
