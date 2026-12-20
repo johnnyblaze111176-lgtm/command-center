@@ -1,14 +1,14 @@
 {
-  "iterations": 3,
+  "iterations": 4,
   "backlog": [
     {
       "id": "validate-demand",
       "task": "Collect independent, cited evidence for buyer demand",
-      "status": "pending_external_evidence"
+      "status": "competitor_evidence_recorded_buyer_validation_pending"
     },
     {
       "id": "prototype",
-      "task": "Build a tested MVP after validated scope is approved",
+      "task": "Prototype only a differentiated, low-risk scope; record actual tests and stop criteria",
       "status": "not_started"
     },
     {
@@ -21,10 +21,10 @@
     {
       "path": "products/research-brief.html",
       "type": "html",
-      "status": "generated_and_validated",
-      "iteration": 3,
-      "timestamp": "2026-12-20T04:55:34.439705+00:00"
+      "status": "generated_draft_markup_checked",
+      "iteration": 4,
+      "timestamp": "2026-12-20T12:08:41.368371+00:00"
     }
   ],
-  "last_run": "2026-12-20T04:55:34.439705+00:00"
+  "last_run": "2026-12-20T12:08:41.368371+00:00"
 }
