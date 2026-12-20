@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 4 · 2026-12-20T12:08:41.368371+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 5 · 2026-12-20T17:18:37.599155+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,170 +13,185 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-J.A.R.V.I.S. · cycle 4
-**Next Evidence-Backed Step:**  
-Execute a controlled low-cost usability and willingness-to-pay experiment using the *existing high-fidelity clickable prototype* of ComplyTrack Lite with a targeted set of 8–10 compliance officers or office managers at small financial advisory firms (5–20 employees).
-
-**Why:**  
-- Independent market evidence shows specialist compliance platforms are established and priced competitively; thus, a *lightweight, low-support tracker* must prove perceived value and price acceptance before any development investment.  
-- Prior outputs identified no customer validation beyond hypotheses; prototype testing directly addresses the unknowns about core user demand and price sensitivity at $75/month.  
-- Low-risk, low-cost, and ethically simple (no real data or live systems used) with measurable outcomes (task completion, feature appreciation, price reaction).  
-- Avoids premature investment in code or live launches that competitors have already saturated.
+SCOUT · cycle 5
+Below are THREE distinct, concrete, low-cost digital B2B product/service opportunities meeting the independent evidence constraints and excluding prior holds. Each includes target buyer, painful workflow, competitive context, price hypothesis, and critical evidence gaps. One is prioritized for low-risk implementation and measurable validation.
 
 ---
 
-### Next Actions (Prioritized)
+### 1. Local-First Contract Clause Compliance Checklist (Implementable Low-Risk MVP)
 
-1. **Recruit Target Test Users:**  
-   Identify and schedule remote usability sessions (~20 minutes each) with 8–10 compliance officers or office managers at US small financial advisory firms (via personal/local network sourcing only, no cold outreach).
+- **Target Buyer:** Contract managers or legal assistants at small B2B tech/software vendors (5–50 employees) without in-house full legal teams.
 
-2. **Prepare Structured Test Protocol and Materials:**  
-   Finalize the scenario script focusing on core functionality: viewing and managing compliance deadlines, assigning tasks, uploading documents; include questions to elicit qualitative feedback on usability, perceived value, and acceptance of $75/month price.
+- **Painful Workflow:** Ensuring key regulatory and customer-required contract clauses are consistently included or flagged for review before finalizing agreements, currently done via manual checklists or ad hoc Excel sheets prone to errors and delays.
 
-3. **Conduct Prototype Usability Tests and Analyze Data:**  
-   Run the sessions, record task success rates, issues, qualitative feedback, and direct answers about willingness-to-pay. Summarize results with key metrics to decide go/no-go for MVP development.
+- **Competition:** 
+  - Legal suite software (e.g., Ironclad, ContractWorks) mostly enterprise-priced and complex.
+  - Generic checklist apps not integrated with contract text or multi-user editing.
+  - Independent contract specialists who add manual cost/time.
 
----
+- **Proposed Product:** A downloadable local-first web app (no onboarding friction, no data sent externally) that:
+  - Provides curated contract clause checklist templates based on industry and contract type.
+  - Allows quick on-screen marking and multi-collaborator status updates via shared local network sync or simple export/import.
+  - Outputs a “compliance certificate” PDF summary as a reproducible audit artifact.
 
-### Unresolved Blockers
+- **Price Hypothesis:** One-time license purchase of $49–$99 based on included templates and checklist complexity.
 
-- **Lack of direct access to target participants:** May slow recruitment if relying solely on personal/local contacts. Mitigation: use professional LinkedIn or industry association referral where permissible without cold outreach.  
-- **Prototype completeness and realism:** If prototype lacks realistic flows or fails to simulate critical interactions convincingly, test validity may degrade. Needs minimal refinement pre-test.  
-- **No sales channel or payment model ready:** Willingness-to-pay tested conceptually, not transactional—results subject to confirmation in subsequent steps if positive.  
-- **No independent regulatory validation of compliance content:** Limits scope to workflow only; further risk if product used improperly.
-
----
-
-**Deliverable:**  
-*Detailed Usability Test Plan Document* with:
-
-- Recruitment criteria and sourcing plan  
-- Session scenario scripts focusing on core features and pricing questions  
-- Task list and success criteria for prototype interaction  
-- Metrics for analysis (quantitative and qualitative)  
-- Predefined acceptance thresholds (e.g., ≥70% task success rate, ≥60% price acceptance)  
-- Null hypothesis: Target users do not find the prototype valuable nor accept $75/mo pricing
-
-This plan enables immediate execution of the next experiment with the existing prototype, producing actionable validated learning before code or infrastructure investment.
-
-LEDGER · cycle 4
-### Unit Economics Model: ComplyTrack Lite (Automated Compliance Tracker for Small Financial Advisory Firms)
+- **Evidence Gaps:**
+  - Demand for a local-first offline-first contract checklist.
+  - Accuracy/coverage of proposed clause templates for target industries.
+  - Willingness to pay a one-time fee vs free/generic alternatives.
 
 ---
 
-## ASSUMPTIONS
+### 2. Lightweight Desktop Build-Deploy Tracker for Software SMEs
 
-- **Target Market:** Financial advisory firms, 5–20 employees, US-based compliance officers or office managers.
-- **Pricing Model:** $75/month per firm (single-seat license), no volume discount applied initially.
-- **Customer Acquisition Cost (CAC):** $300 per firm (targeted personal outreach and LinkedIn advertising, limited scale).
-- **Operating Costs:** SaaS hosting, maintenance, support, marketing amortized per user.
-- **Churn Rate:** 5% monthly (hypothesis, to be validated).
-- **MVP Development Cost:** $60K (one-time), amortized over first 12 months for forecasting.
-- **Staffing:** One support engineer and one part-time compliance consultant support (salary costs included in operating costs).
-- **Revenue Recognition:** Monthly subscription, no upfront payment discounts.
-- **Sales Cycle:** 1 month post-qualified lead contact.
-- **Market Penetration (Year 1 Target):** 100 paying customers for MVP launch.
-- **Support Load per Customer:** Low-touch (self-service prioritized).
+- **Target Buyer:** CTOs, lead devs, or product managers in software startups (10–100 staff) with small DevOps teams.
 
----
+- **Painful Workflow:** Tracking manual release and build processes across distributed teams—currently via spreadsheets, emails, or disjointed Slack updates causing delays and missed regression testing or deployment windows.
 
-## COST &amp; REVENUE INPUTS (Hypothetical, for modeling only)
+- **Competition:**
+  - Enterprise CICD tools (Jenkins, CircleCI) but often heavy for small teams.
+  - Lightweight tools (Trello, Jira) without explicit build-deploy workflow focus.
+  - Email/slack-based ad hoc tracking.
 
-| Parameter                      | Value                   | Notes                                             |
-|-------------------------------|-------------------------|---------------------------------------------------|
-| Subscription price (monthly)   | $75                     | Single-license monthly fee                         |
-| CAC per customer               | $300                    | Costs for outreach, CRM setup, trial usage        |
-| Monthly churn rate             | 5%                      | Attrition estimated from comparable SaaS          |
-| Operating costs (monthly)      | $4,500                  | Includes hosting, support, marketing               |
-| Fixed development cost         | $60,000 (year 1)        | Amortized over 12 months = $5,000 monthly          |
-| Customers at break-even point  | Calculated below        | Based on model outcomes                             |
+- **Proposed Product:** Lightweight Electron desktop app with:
+  - Simple import of build jobs to track status, automated reminders, and minimal audit logs.
+  - Exportable progress reports for stakeholder visibility.
+  - Offline mode with local DB, sync via manual export/import.
+
+- **Price Hypothesis:** One-time purchase $79 or tiered volume license with small annual update fee.
+
+- **Evidence Gaps:**
+  - Whether existing tools meet this exact workflow pain adequately.
+  - Interest in offline/desktop-first vs SaaS.
+  - Price sensitivity and willingness to buy one-time license.
 
 ---
 
-## SCENARIOS
+### 3. Digital Proof-of-Work Log Generator for Distributed Creative Teams
 
-| Scenario                  | Description                                                       | Key Variables                                   |
-|---------------------------|-------------------------------------------------------------------|------------------------------------------------|
-| **Optimistic**            | Lower CAC ($200), churn 3%, growth to 150 customers by month 12  | CAC=$200, churn=3%, growth=+12/month           |
-| **Base Case**             | Assumptions as above, moderate growth; 100 customers by month 12 | CAC=$300, churn=5%, steady growth               |
-| **Pessimistic**           | Higher CAC ($400), churn 8%, limited growth; 50 customers max    | CAC=$400, churn=8%, slow growth                   |
+- **Target Buyer:** Project managers or team leads in small creative agencies (5–20 people) working on time-sensitive branded content or advertising projects.
 
----
+- **Painful Workflow:** Manual effort tracking and proof-of-work documentation sent to clients after project milestones—currently via manual emails, screenshots, or non-standardized reports leading to client disputes or delayed payments.
 
-## CALCULATIONS
+- **Competition:** Time-tracking software (Harvest, Toggl) which mostly capture hours but weak on standardized client-proof outputs.
 
-### 1. Monthly Recurring Revenue (MRR)
+- **Proposed Product:** Browser app to:
+  - Log and tag daily creative work by category/project.
+  - Automatically generate client-ready milestone reports with time stamps, task descriptions, and simple visual proof (e.g., screen snippet attachments).
+  - Export as PDF or shareable link (local hosted or static).
 
-MRR = Customers × $75
+- **Price Hypothesis:** One-time license $39–59 with optional offline use.
 
-### 2. Customer Acquisition Cost Amortization
-
-To simplify, CAC recovered over 6 months per acquired customer.
-
-### 3. Operating Cost Allocation per Customer Approximation
-
-Operating costs / number of customers (variable over time).
-
-### 4. Break-even Point (Customers at zero profit)
-
-Break-even customers = (Fixed monthly costs + CAC amortized) / (Monthly subscription price - variable cost per customer)
-
-Assuming variable cost per customer ≈ $15 (support, hosting incremental):
-
-Fixed monthly costs = $4,500 + $5,000 (dev amortization) = $9,500
-
-CAC amortized monthly per customer = $300 / 6 = $50
-
-Total cost per customer per month = $15 (variable) + $50 (CAC) = $65
-
-Contribution margin per customer = $75 - $65 = $10
-
-Break-even customers = $9,500 / $10 = 950 customers (without considering growth in customer base amortizing fixed costs better)
-
-**Interpretation:** Initial fixed and CAC-heavy costs require significant scale to break even on a unit cost basis, but this simplifies for illustration. Break-even can improve with deferred CAC recognition or more efficient customer acquisition.
+- **Evidence Gaps:**
+  - Usefulness of feature set vs existing generic time tracking.
+  - Adoption hurdles for standardized proof-of-work.
+  - Demand for one-time priced digital tool in this niche.
 
 ---
 
-## MONTH-BY-MONTH FORECAST OUTLINE (BASE CASE)
+## Prioritized Product for Next Step:  
+**Local-First Contract Clause Compliance Checklist**
 
-| Month | Customers Start | New Customers | Churned Customers | Customers End | MRR       | Monthly CAC   | Operating Costs | Net Contribution  |
-|-------|-----------------|---------------|-------------------|---------------|-----------|--------------|-----------------|-------------------|
-| 1     | 0               | 10            | 0                 | 10            | $750      | $3,000       | $9,500          | -$11,750          |
-| 2     | 10              | 12            | 0.5 (5%)          | 21.5          | $1,613    | $3,600       | $9,500          | -$11,487          |
-| 3     | 21.5            | 15            | 1.075             | 35.425        | $2,657    | $4,500       | $9,500          | -$11,343          |
-| ...   | ...             | ...           | ...               | ...           | ...       | ...          | ...             | ...               |
-| 12    | -               | 20            | ~5 (est.)         | ~100          | $7,500    | $6,000       | $9,500          | Break-even approaching |
-
-Note: Model to be refined with real customer acquisition data.
+### Reason for Prioritization:  
+- Narrow and clearly scoped pain point with visible manual workflows.  
+- No sensitive data handling or regulated advice.  
+- Fits independent evidence mandate (local-first, low support, reproducible output).  
+- Clear buyer profile and manageable segment for personal/local network recruitment to validate.  
+- One-time license product reduces ongoing support burden.
 
 ---
 
-## FORECAST CONFIDENCE &amp; RISKS
+## Next Actions for Prioritized Idea:
 
-| Item                    | Confidence Level (Low/Medium/High) | Risk Factors                                        |
-|-------------------------|-----------------------------------|----------------------------------------------------|
-| CAC Estimation          | Medium                           | Actual outreach efficiency may vary substantially  |
-| Churn Rate              | Low                              | Early adopters churn unknown
+1. **Create Low-Fidelity Feature Prototype:**
+   - Basic checklist UI with ability to view, mark, and export compliance certificates.
+   - Include example clause templates for common contract types.
 
-SENTINEL · cycle 4
-### Independent Audit: ComplyTrack Lite (Automated Compliance Tracker for Small Financial Advisory Firms)
+2. **Prepare Manual Validation Protocol:**
+   - Recruit 5–8 contract managers/legal assistants from small B2B vendors via personal/local contacts only.
+   - Conduct semi-structured interviews or interactive demos to assess:
+     - Current checklist workflow and pain intensity.  
+     - Perceived value of local-first offline checklist with compliance certificate.  
+     - Willingness to pay one-time license in $49–$99 range.
+
+3. **Define Success Criteria:**
+   - ≥60% positive qualitative feedback on value and ease of use.  
+   - ≥40% express willingness to pay proposed price.  
+   - Identification of key checklist templates missing or needed.
+
+4. **Stop Rule:**  
+   - If &gt;50% say they would not try or pay for an offline checklist product, halt product development.
 
 ---
 
-#### 1. Privacy
+This approach delivers a concrete, low-complexity, privacy-respecting digital product experiment aligned to evidence and organizational mission constraints. Let me know if you require detailed experiment protocols or prototype outlines.
 
-- **Data Scope:** Limited to internal compliance deadlines, document uploads, and regulatory updates. No sensitive customer financial data or personal health information processed.  
-- **Risk:** Low. Data under user control; no integration with regulated customer data indicated.  
-- **Recommendation:** Implement encryption at rest/in transit, role-based access controls, and clear privacy policy to comply with general data protection standards (e.g., CCPA, GDPR if EU exposure).  
+NOVA · cycle 5
+Below are two differentiated, low-complexity product concepts strictly built on independent market evidence and constraints. Neither duplicates prior held categories or rejected ideas. One is prioritized for immediate low-risk implementation and measurable validation.
 
-#### 2. Compliance
+---
 
-- **Observation:** Product is targeted at US small financial advisory firms for compliance task tracking only, not providing regulated advice or filing services.  
-- **Risk:** Low regulatory complexity as no direct financial advice or tax filing functions. Existing compliance platforms dominate market; this is a workflow tool.  
-- **Recommendation:** Avoid making unverified regulatory accuracy or completeness claims. Include disclaimers that product is an aid, not a guarantee of regulatory compliance.  
+## 1. Local-First Contract Clause Compliance Checklist  
+**Target User:** Contract managers or legal assistants at small B2B tech/software vendors (5–50 employees) lacking in-house legal teams.  
+**Differentiator:**  
+- Fully local-first web app (no external data transfer or onboarding friction).  
+- Industry- and contract type-specific curated clause checklist templates.  
+- Multi-user status collaboration via local network sync or manual import/export (no server dependency).  
+- Audit-grade “Contract Compliance Certificate” PDF export, enabling reproducible evidence without compliance platform complexity or cloud cost.  
 
-#### 3. Security
+**MVP Scope (3 months):**  
+- Browser-based React or Electron desktop app running offline.  
+- Two industry templates (e.g., SaaS vendor T&amp;Cs + software development contracting).  
+- Checklist UI with clause presence/absence toggle, comments per clause.  
+- Local storage and manual export/import for team sync.  
+- PDF export of certificate summarizing checklist status and metadata.  
+- Basic user guide and template update mechanism.
 
-- **Risk points:** Document uploads pose risk vectors (malware uploads, unauthorized access).  
-- **Mitigations:** Require file type and size restrictions, scanning for malicious content, secure storage, and regular security audits. Enforce strict authentication and authorization.  
-- **Recommendation:** Follow SOC 2 or equivalent security controls for cloud SaaS ser</article></html>
+**Failure Modes &amp; Tests:**  
+- *Template coverage insufficient* → Manual review by experienced contract managers, followed by user feedback surveys.  
+- *Sync conflicts cause data loss* → Test duplicate checklist editing and merging via manual import/export cycles.  
+- *User confusion on checklist meaning* → Conduct 5–10 remote usability tests with target users using task scenarios to verify quick comprehension and checklist accuracy.  
+- *Feature bloat risks* → Stop rule: add no new templates or collaboration beyond basic import/export in MVP phase.  
+
+**Success Criteria:**  
+- 80% of test users complete checklist task in &lt;15 minutes without help.  
+- User feedback indicates checklist templates are “usefully representative” for their contracts.  
+- At least 60% express willingness to pay one-time fee in $49–$99 range.  
+
+**Independent Evidence Verification Steps:**  
+- Source contracts from small software vendors (non-confidential standardized templates).  
+- Interview contract managers to verify checklist pain points.  
+- Manual checklist usage test on local devices, capture timing and error rates.  
+
+---
+
+## 2. Lightweight Local Desktop Build-and-Deploy Tracker for Software SMEs  
+**Target User:** CTOs or product managers in software startups (10–100 employees) running small DevOps teams lacking fully automated CI/CD pipelines.  
+**Differentiator:**  
+- Minimal footprint desktop app tracking manual build, test, deploy tasks with simple status boards.  
+- Offline-first operation, exportable logs for audit/traceability without cloud lock-in or complexity of Jenkins/CI tools.  
+- Emphasis on human collaboration transparency and compliance with minimal setup.  
+
+**MVP Scope (3 months):**  
+- Electron or native desktop app with:  
+  - Manual creation of build/test/deploy tasks with assigned owner and due date.  
+  - Visual Kanban-style status columns (Backlog, In Progress, Done).  
+  - Local CSV or JSON export of task logs.  
+  - Simple notifications/reminders (desktop alerts).  
+  - User guide on manual release process best practices.
+
+**Failure Modes &amp; Tests:**  
+- *Users find manual task entry too tedious* → Measure average task creation time; conduct user interviews pre/post trial to gauge adoption likelihood.  
+- *No visibility gain compared to Slack/email* → Compare task visibility and completion rates before and after tool trial with selected teams.  
+- *Export logs lack sufficient detail* → Ensure export contains fields for audit trail compliance; verify precision by manual inspection.  
+- *Notification alerts missed* → Test desktop notification delivery and user responsiveness in real scenarios.
+
+**Success Criteria:**  
+- ≥70% task completion rate improvement during 4-week internal trial judged by CTO feedback.  
+- ≥50% users confirm increased process visibility and reduced errors versus prior status quo.  
+- Positive expressed willingness to pay under $50 one-time license or subscription below $10/month per seat.  
+
+**Independent Evidence Verification Steps:**  
+- Map current build/deploy workflows and pain points via developer interviews.  
+- Simulate man</article></html>
