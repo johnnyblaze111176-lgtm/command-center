@@ -5,12 +5,12 @@ from budget import APPROVED_MODEL, MAX_PAYLOAD_BYTES, MAX_OUTPUT_TOKENS
 ROOT = pathlib.Path("data")
 MODEL = os.getenv("OPENAI_MODEL", APPROVED_MODEL)
 MISSIONS = [
- ("SCOUT", "Focus on QuizDeck Host Kit: offline trivia hosting tool, free 10-question preview, first proposed price $9 for a 50-question kit. Identify three concrete target buyer segments and ethical market validation evidence to collect. No invented research."),
- ("NOVA", "Invent TWO differentiated low-complexity B2B products from SCOUT's findings. Include target user, differentiator, realistic implementation scope, failure modes. Do not ask questions."),
+ ("SCOUT", "Identify three concrete low-cost digital product or B2B service opportunities, with target buyer, painful workflow, competition, proposed price hypothesis and evidence gaps. Exclude trivia products."),
+ ("NOVA", "Design two differentiated low-complexity products from SCOUT findings, with target user, differentiator, MVP scope, failure modes and tests. Exclude trivia products."),
  ("ORACLE", "Attack the assumptions in SCOUT and NOVA outputs. Identify at least five falsifiable claims and cheap ways to disprove them. Separate evidence from speculation."),
  ("PRISM", "Design TWO ethical low-cost experiments with measurable success and stop criteria. No actual outreach, scraping or external actions."),
- ("FORGE", "Produce a concrete next implementation specification for QuizDeck: offline browser support, customer usability, accessibility, exports, product QA, checkout and signed-webhook fulfillment readiness. No claimed code changes."),
- ("MERCURY", "Produce useful, non-spammy organic distribution experiments for QuizDeck. Draft two launch messages for review, buyer segment, channel fit, conversion metrics and a measurement plan. Do not send or publish."),
+ ("FORGE", "Specify one evidence-backed product with user stories, data model, QA, security, delivery and a minimal implementation plan. Exclude trivia products. No claimed code changes."),
+ ("MERCURY", "Design two ethical organic validation experiments for the selected product; buyer segment, channel fit, metrics and stop criteria. Do not send or publish."),
  ("LEDGER", "Build a unit-economics model with clearly marked ASSUMPTIONS, three scenarios, acquisition cost, operating costs, break-even, and forecast confidence. No invented actual revenue."),
  ("SENTINEL", "Audit all proposed work for privacy, compliance, security, financial exposure and unsupported market claims. List go/no-go conditions and reject unsafe proposals."),
  ("J.A.R.V.I.S.", "Act as executive reviewer. Pick one next evidence-backed step, explain why, write three prioritized next_actions, identify unresolved blockers. Do not ask the owner for routine choices.")
@@ -32,7 +32,7 @@ def main():
     previous={}
     try: previous=json.loads((ROOT/"latest.json").read_text())
     except (OSError,ValueError): pass
-    context="Commercial mission: QuizDeck free preview and private full kit built; $9 sandbox price and link created. Live Stripe access, payouts, tax/terms and signed webhook fulfillment unverified; live sales disabled; $20 one-time envelope. Optimize actual product readiness, not generic research. No customer outreach, payments or spend.\nPrevious executive notes (unverified): "+str(previous.get("strategy",{}))[:3000]+"\nPrevious outputs: "+str({k:v.get("report","")[:600] for k,v in previous.get("agents",{}).items()})[:3500]
+    context="Commercial mission: prior trivia pilot retired at owner request; do not pursue trivia. Discover and validate low-cost digital products with concrete deliverables. Live Stripe access, payouts, tax/terms and signed webhook fulfillment unverified; live sales disabled; $20 one-time envelope. No customer outreach, payments or spend.\nPrevious executive notes (unverified): "+str(previous.get("strategy",{}))[:3000]+"\nPrevious outputs: "+str({k:v.get("report","")[:600] for k,v in previous.get("agents",{}).items()})[:3500]
     events=[]; reports={}; calls=0; attempts=0; input_tokens=0; output_tokens=0
     allowed=max(0,min(3,int(os.getenv("JARVIS_ALLOWED_CALLS","0"))))
     if not allowed:
@@ -63,7 +63,7 @@ def main():
             reports[name]={"status":"failed","mission":mission,"error":type(ex).__name__ + (": HTTP "+str(ex.code) if hasattr(ex,"code") else ""),"last_reported_cycle":cycle}
             event(name,"failed","API call failed; see agent report. No success claimed.")
     executive=reports.get("J.A.R.V.I.S.",{}).get("report","")
-    strategy={"decision":executive[:1600],"next_actions":["Validate QuizDeck demand and preview usability from permitted evidence","Refine the existing product with testable specifications","Resolve Stripe live access, payout, webhook, tax and support gates before launch"]}
+    strategy={"decision":executive[:1600],"next_actions":["Validate new product demand from permitted evidence","Produce a testable specification for the strongest non-trivia opportunity","Resolve Stripe live access, payout, webhook, tax and support gates before launch"]}
     arena={"candidates":[],"note":"Arena candidates require independently verifiable evaluation. No scores invented."}
     event("J.A.R.V.I.S.","cycle_completed",str(sum(x["status"]=="completed" for x in reports.values()))+" of "+str(len(reports))+" specialist assignments completed.")
     prior_agents = {k:dict(v, last_reported_cycle=v.get("last_reported_cycle", previous.get("cycle",0))) for k,v in previous.get("agents",{}).items()}
