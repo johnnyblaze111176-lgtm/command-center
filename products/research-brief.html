@@ -1,48 +1,84 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 2 · 2026-12-20T04:16:08.222851+00:00 · Draft, unvalidated research</small>
-<p>This is a research artifact, not a launched product or evidence of revenue.</p><article>### Product 1: ComplyTrack Lite (Prioritized, Implementable)
-
-- **Target User:** Compliance officers or office managers at US small financial advisory firms (5–20 employees)
-- **Differentiator:**  
-  - Ultra-lightweight compliance task tracker focused exclusively on key deadlines, document uploads, and regulatory change alerts—stripped of complexity common in enterprise suites.  
-  - Designed for fast onboarding replacing spreadsheets with automated reminders and a single dashboard.  
-- **Realistic Implementation Scope (3 months MVP):**  
-  - Cloud SaaS dashboard showing compliance deadlines calendar (pre-populated with SEC and FINRA common deadlines).  
-  - Secure document upload and categorized storage.  
-  - Automated email/SMS reminders configurable by user.  
-  - Weekly digest of relevant regulatory updates for small advisory firms.  
-  - Basic user management (2-3 roles: compliance officer, admin).  
-- **Failure Modes:**  
-  - Low adoption due to low perceived value or unwillingness to pay $75/month.  
-  - Feature incompleteness resulting in users continuing legacy spreadsheets/manual tracking.  
-  - Poor regulatory update accuracy or outdated deadlines reducing trust.  
-  - Email/SMS reminders failing or caught in spam reducing effectiveness.
+<h1>JARVIS Product Research Brief</h1><small>Iteration 3 · 2026-12-20T04:55:34.439705+00:00 · Draft, unvalidated research</small>
+<p>This is a research artifact, not a launched product or evidence of revenue.</p><article># MVP Specification: ComplyTrack Lite – Automated Compliance Tracker for Small Financial Advisory Firms
 
 ---
 
-### Product 2: LocalTax Simple — Local Sales Tax Automation for Small US E-commerce Retailers
+## 1. User Stories
 
-- **Target User:** Owners/CFOs of small US e-commerce retailers (1–10 employees) handling sales in multiple states with low tax compliance sophistication
-- **Differentiator:**  
-  - Simple multi-state sales tax calculator + filing reminder service focused on local sales taxes—ignores complex enterprise tax compliance features.  
-  - Tiered pricing starting at $50/month covering up to 5 states; incremental add-on states.  
-  - Intuitive web app including tax lookup widget for cart transactions and filing checklist notifications to reduce audit risk.  
-- **Realistic Implementation Scope (4 months MVP):**  
-  - Database of local sales tax rates for top 5 states by revenue for target users.  
-  - Calculator widget embeddable in e-commerce CMS via script snippet.  
-  - A dashboard listing required filing deadlines for those states with email reminder system.  
-  - Simple onboarding wizard to identify states and product taxability categories.  
-- **Failure Modes:**  
-  - Outdated or inaccurate tax rate data leading to wrong calculations and fines.  
-  - Pricing considered too high vs. perceived risk or competitor free tools.  
-  - Poor integration causing friction embedding widget in user storefronts.  
-  - Lack of awareness or undervaluation of multi-state compliance risks.
+### Core Users
+- Compliance Officer at small US financial advisory firm (5–20 employees)
+- Office Manager supporting compliance tasks
+
+### User Story Set
+
+1. **As a compliance officer, I want to see all upcoming compliance deadlines on a simple calendar, so I never miss regulatory dates.**
+2. **As an office manager, I want to upload and categorize compliance documents linked to deadlines, so all required records are centralized and retrievable.**
+3. **As a compliance officer, I want to receive automated reminders before each compliance deadline via email and in-app notification, so I can prepare submissions on time.**
+4. **As a compliance officer, I want to view a digest of relevant regulatory changes weekly, so I stay informed without a need for manual research.**
+5. **As an office manager, I want role-based views to see only compliance tasks relevant to my responsibilities, reducing information overload.**
+6. **As a compliance officer, I want to configure my notification preferences (e.g., frequency, channel) to avoid alert fatigue.**
+7. **As a finance firm admin, I want to easily invite and remove users with appropriate role permissions, to control access securely.**
 
 ---
 
-### Summary
+## 2. Data Model
 
-- **Focus immediate build and validation efforts on ComplyTrack Lite:** it directly addresses a well-documented pain point, has a narrowly scoped MVP, and existing prototype work enables quick user usability testing and early trial signups.
+| Entity               | Attributes (Core)                                  | Relationships                            |
+|----------------------|--------------------------------------------------|----------------------------------------|
+| **User**             | user_id (PK), name, email, role (compliance/off.), password_hash, notification_prefs | Has many ComplianceTasks, Invitations |
+| **ComplianceTask**    | task_id (PK), title, description, due_date, status (pending/completed), reminder_dates, created_by (user_id FK) | Linked to multiple Documents          |
+| **Document**          | document_id (PK), filename, type, upload_date, linked_task_id (FK)               | Belongs to ComplianceTask             |
+| **RegulatoryDigest**  | digest_id (PK), week_start_date, content (text or HTML blob)                     |                                             |
+| **Invitation**        | invitation_id (PK), email, role, status (pending/accepted/declined), inviter_id (user_id FK) | Belongs to User                       |
 
-- **Parallel discovery for LocalTax Simple** by interviewing small online retailers to validate risk awareness, pricing sensitivity, and integration feasibility to refine MVP scope.</article></html>
+- Use a relational database (PostgreSQL recommended).
+- Store documents securely in cloud storage with URIs stored in DB.
+- Notifications scheduled via background jobs referencing reminder_dates.
+
+---
+
+## 3. Test Cases
+
+| Test Case ID | Description                                                | Expected Result                                     |
+|--------------|------------------------------------------------------------|----------------------------------------------------|
+| TC01         | User logs in with correct credentials                      | Login successful, redirected to dashboard          |
+| TC02         | Display all compliance tasks due in current month on calendar | Calendar shows accurate tasks on correct dates     |
+| TC03         | User uploads a document linked to a compliance task       | Document appears linked and downloadable            |
+| TC04         | User receives reminder notification 3 days prior to due date | Notification received via selected channel          |
+| TC05         | Regulatory digest content loads correctly on weekly view  | Digest text/HTML displays without errors            |
+| TC06         | Role-based view hides unauthorized tasks from user        | User can see only tasks assigned to their role      |
+| TC07         | Admin invites a new user and sets role, user accepts       | New user account accessible with correct permissions |
+| TC08         | Notification preference update saved and honored           | Adjusted notification frequency/channel respected    |
+
+---
+
+## 4. Security Risks &amp; Mitigations
+
+| Risk                                | Description                                 | Mitigation                                  |
+|-----------------------------------|---------------------------------------------|---------------------------------------------|
+| Unauthorized Data Access           | Users accessing tasks/documents outside role scope | Enforce role-based access control (RBAC) at API and UI layers |
+| Data Breach of Sensitive Documents | Exposure of compliance confidential data     | Encrypt documents at rest and transit; use secure cloud storage with access keys |
+| Weak Authentication               | Password leaks or brute-force login attacks  | Enforce strong password policies, use rate limiting and account lockouts, support 2FA |
+| Insecure Notifications            | Interception of reminder emails or links     | Use secure email channels (TLS), sign notification emails if possible |
+| Invitation Spoofing               | Invites sent to wrong persons                 | Validate invitation emails, tokenized links expire in 7 days |
+
+---
+
+## 5. 7-Day Implementation Plan
+
+| Day | Tasks                                                         | Deliverables                                      |
+|------|----------------------------------------------------------------|--------------------------------------------------|
+| 1    | Setup project repo, cloud infrastructure, and database schema design | Repo initialized; schema scripts completed       |
+| 2    | Backend API: User auth, roles, compliance tasks CRUD           | Auth module and task endpoints implemented       |
+| 3    | Frontend: Basic login, dashboard with compliance calendar      | Login page and calendar view MVP connected to API|
+| 4    | Backend: Document upload API &amp; secure cloud storage integration | Document upload/download endpoints ready          |
+| 5    | Frontend: Document upload UI, reminder settings                 | Ability to upload docs, set notification prefs   |
+| 6    | Backend: Regulatory digest weekly loader; notification scheduler | Automated digest creation and reminder system    |
+| 7    | Testing: Write automated tests (unit + integration), internal QA on flows | Passing tests, demo-ready MVP                      |
+
+---
+
+**Summary:**  
+This MVP focuses on the core pain points of compliance tracking for small financial advisory firms through a minimal, lightweight SaaS product featuring deadline tracking, document management, reminders, and regulatory digests. The scope is deliberately limited but covers measurable user value propositions enabling quick validation via prototype testing and early user feedback before full development.</article></html>
