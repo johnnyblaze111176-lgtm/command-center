@@ -1,10 +1,32 @@
 {
   "business_name": "Jarvis Operations",
   "public_email": "jarvis.operations.studio@gmail.com",
-  "product": {"sku":"quizdeck-host-kit-v1","name":"QuizDeck Host Kit","proposed_price_usd":9,"questions_in_preview":10,"questions_in_full_kit":50,"status":"built; free preview available; paid launch disabled","market_validation":"not established"},
-  "stripe":{"mode":"sandbox","sandbox_product":"prod_VqIyBP7SkwntAc","sandbox_price":"price_1UocMaQVtk4CYNevxa3Ayzqn","sandbox_payment_link":"plink_1UocMpQVtk4CYNev5SXI1WYa","sandbox_checkout_url":"https://buy.stripe.com/test_eVqbJ3bhFfCgege77AdfG00","checkout_status":"created; not yet end-to-end verified","live_access":"not connected","payout_eligibility":"unknown","webhook":"not configured","automated_delivery":"not configured"},
-  "operating_budget_usd":20,
-  "additional_spend_authorized_usd":0,
-  "verified_live_revenue_usd":null,
-  "safety":"Live sales disabled until payout eligibility, seller tax and business obligations, terms, refund/privacy policies, verified checkout, signed webhook, private delivery and recovery path are ready. No automated customer outreach or financial transfers."
+  "product": {
+    "sku": "quizdeck-host-kit-v1",
+    "name": "QuizDeck Host Kit",
+    "proposed_price_usd": 9,
+    "questions_in_preview": 10,
+    "questions_in_full_kit": 50,
+    "status": "built; free preview available; paid launch disabled",
+    "market_validation": "not established"
+  },
+  "stripe": {
+    "mode": "sandbox",
+    "sandbox_product": "prod_VqIyBP7SkwntAc",
+    "sandbox_price": "price_1UocMaQVtk4CYNevxa3Ayzqn",
+    "sandbox_payment_link": "plink_1UocMpQVtk4CYNev5SXI1WYa",
+    "sandbox_checkout_url": "https://buy.stripe.com/test_eVqbJ3bhFfCgege77AdfG00",
+    "checkout_status": "Sandbox payment passed: browser hosted checkout redirected successfully; Stripe API independently confirmed complete and paid with correct SKU, amount and price; fulfillment validation core accepted it. No live sale.",
+    "live_access": "not connected",
+    "payout_eligibility": "unknown",
+    "webhook": "not configured",
+    "automated_delivery": "Validation core and replay tests passed; signed webhook and private delivery runtime not configured",
+    "verified_sandbox_orders": 1,
+    "verified_sandbox_gross_usd": 9,
+    "verified_sandbox_checked_at": "2026-12-20T05:15:43.890Z"
+  },
+  "operating_budget_usd": 20,
+  "additional_spend_authorized_usd": 0,
+  "verified_live_revenue_usd": null,
+  "safety": "Live sales disabled until payout eligibility, seller tax and business obligations, terms, refund/privacy policies, verified checkout, signed webhook, private delivery and recovery path are ready. No automated customer outreach or financial transfers."
 }
