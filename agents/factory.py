@@ -21,7 +21,18 @@ def generate():
     iteration = history["iterations"]
     # Every run creates a new, locally verifiable deliverable from the research ledger.
     agents = latest.get("agents", {})
-    source = agents.get("FORGE", {}).get("report") or agents.get("NOVA", {}).get("report") or agents.get("SCOUT", {}).get("report") or "No validated product brief available."
+    source_sections = []
+    cycle = latest.get("cycle")
+    for name, agent in agents.items():
+        if agent.get("last_reported_cycle") == cycle and agent.get("status") == "completed":
+            source_sections.append(f"{name} · cycle {cycle}\n{agent.get('report', '')}")
+    evidence = read_json(pathlib.Path("agents/market_evidence.json"), {})
+    market_summary = ["Independently reviewed alternatives (not customer validation):"]
+    for candidate in evidence.get("candidates", []):
+        market_summary.append(f"{candidate.get('id')}: {candidate.get('decision')} - {candidate.get('reason')}")
+        for entry in candidate.get("sources", []):
+            market_summary.append(f"  {entry.get('observed')} | {entry.get('url')}")
+    source = "\n".join(market_summary)+"\n\n"+("\n\n".join(source_sections) or "No completed assignments in this cycle. No progress claimed.")
     title = "JARVIS Product Research Brief"
     timestamp = datetime.datetime.now(datetime.timezone.utc).isoformat()
     # HTML output is always escaped. No generated scripts or arbitrary code are executed.
@@ -33,10 +44,10 @@ def generate():
     OUT.mkdir(exist_ok=True)
     path = OUT / "research-brief.html"
     path.write_text(doc, encoding="utf-8")
-    history["artifacts"] = [{"path":str(path),"type":"html","status":"generated_and_validated","iteration":iteration,"timestamp":timestamp}]
+    history["artifacts"] = [{"path":str(path),"type":"html","status":"generated_draft_markup_checked","iteration":iteration,"timestamp":timestamp}]
     history["backlog"] = [
-      {"id":"validate-demand","task":"Collect independent, cited evidence for buyer demand","status":"pending_external_evidence"},
-      {"id":"prototype","task":"Build a tested MVP after validated scope is approved","status":"not_started"},
+      {"id":"validate-demand","task":"Collect independent, cited evidence for buyer demand","status":"competitor_evidence_recorded_buyer_validation_pending"},
+      {"id":"prototype","task":"Prototype only a differentiated, low-risk scope; record actual tests and stop criteria","status":"not_started"},
       {"id":"commercial-launch","task":"Launch only with approved payment, privacy and business controls","status":"requires_owner_approval"}
     ]
     history["last_run"]=timestamp
@@ -51,6 +62,7 @@ class FactoryTests(unittest.TestCase):
         text=(OUT/"research-brief.html").read_text()
         self.assertIn("Draft, unvalidated research",text)
         self.assertNotIn("<script",text)
+        self.assertIn("Independently reviewed alternatives",text)
 if __name__=="__main__":
     p=generate()
     print("Generated",p)
