@@ -1,6 +1,9 @@
 [build]
   base = "site"
   publish = "."
+  # Live telemetry is fetched from GitHub; avoid billable production deploys
+  # solely for regenerated reports, snapshots, and budget reservations.
+  ignore = """test -n "$CACHED_COMMIT_REF" && git diff --quiet "$CACHED_COMMIT_REF" "$COMMIT_REF" -- ':(top)netlify.toml' ':(top)site/' ':(top,exclude)site/data/' ':(top,exclude)site/status.html' ':(top,exclude)site/research-brief.html'"""
 [[headers]]
   for = "/*"
   [headers.values]
