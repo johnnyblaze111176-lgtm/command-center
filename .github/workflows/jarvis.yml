@@ -1,6 +1,10 @@
 name: JARVIS Autonomous Operations
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/jarvis.yml'
   schedule:
     - cron: '17 */3 * * *'
 permissions:
@@ -17,18 +21,31 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Validate safety limits
+        run: python -m unittest agents.budget
+      - name: Reserve model requests before incurring cost
+        run: |
+          git config user.name jarvis-bot
+          git config user.email jarvis-bot@users.noreply.github.com
+          python agents/budget.py
+          git add data/budget.json
+          git commit -m 'chore: reserve bounded JARVIS model calls'
+          git push
       - name: Run bounded live research cycle
+        if: env.JARVIS_ALLOWED_CALLS != '0'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: gpt-4.1-mini
         run: python agents/evolution.py
       - name: Generate and validate research artifact
+        if: env.JARVIS_ALLOWED_CALLS != '0'
         run: python agents/factory.py
-      - name: Rebuild live status UI
+      - name: Rebuild live status snapshot without changing mission theater
         run: python agents/site_builder.py
-      - name: Commit generated reports and UI
+      - name: Commit generated reports and UI snapshots
         run: |
-          git config user.name jarvis-bot
-          git config user.email jarvis-bot@users.noreply.github.com
-          git add data/latest.json data/events.json data/factory.json products/research-brief.html site/index.html
+          git add data/latest.json data/events.json data/factory.json products/research-brief.html site/
           git diff --cached --quiet || (git commit -m 'chore: JARVIS autonomous reports and UI' && git push)
+      - name: Signal API errors after publishing telemetry
+        if: env.JARVIS_ALLOWED_CALLS != '0'
+        run: python -c 'import json; d=json.load(open("data/latest.json")); assert d["usage"]["api_calls"] > 0, "No successful API calls; check key and billing"'
