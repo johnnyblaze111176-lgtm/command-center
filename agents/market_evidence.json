@@ -1,0 +1,69 @@
+{
+  "reviewed_at": "2026-12-20",
+  "scope": "Independent public competitor-page review; establishes alternatives, not customer demand or product-market fit. No live sales, external contact, expenditure or checkout enabled.",
+  "candidates": [
+    {
+      "id": "ria-compliance",
+      "decision": "hold",
+      "reason": "Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.",
+      "sources": [
+        {
+          "url": "https://www.comply.com/products/comply-ria/",
+          "observed": "RIA platform with calendar, compliance expert instructions, assignment and logging."
+        },
+        {
+          "url": "https://www.greenboard.com/solutions/small-firms",
+          "observed": "Compliance software marketed specifically to small firms."
+        }
+      ]
+    },
+    {
+      "id": "sales-tax",
+      "decision": "hold",
+      "reason": "Entry-level competitor is already below the hypothesized price; tax calculation and filing accuracy need specialist maintenance.",
+      "sources": [
+        {
+          "url": "https://www.taxjar.com/pricing",
+          "observed": "Starter from $39 per month; Professional from $99 per month at displayed order tier."
+        }
+      ]
+    },
+    {
+      "id": "clinic-scheduling",
+      "decision": "hold",
+      "reason": "General-purpose scheduling and paid reminders are established; handling medical appointment data introduces privacy and support obligations.",
+      "sources": [
+        {
+          "url": "https://calendly.com/pricing",
+          "observed": "Free one-event-type tier and $10/seat/month Standard billed annually with reminders/automations."
+        }
+      ]
+    },
+    {
+      "id": "generic-csv-validator",
+      "decision": "hold",
+      "reason": "Basic offline browser validators already free. Do not build a clone without independently evidenced specialized unmet need.",
+      "sources": [
+        {
+          "url": "https://rowslint.io/tools/csv-validator/",
+          "observed": "Free local browser validation for required fields and duplicate keys."
+        },
+        {
+          "url": "https://rowslice.com/validate-csv/",
+          "observed": "Free browser-based structural and encoding validation."
+        }
+      ]
+    }
+  ],
+  "next_mission": "Identify differentiated, low-stakes one-time digital assets or local-first workflow tools with demonstrable buyer pain, no sensitive customer data or regulated advice, low support burden, and reproducible output. Prioritize a narrowly scoped problem. Produce experiment artifacts, explicit null hypotheses, test fixtures and named sources to verify manually. No claim of customer validation without independent evidence. No new customer-facing storefronts or checkout.",
+  "market_validated": false,
+  "prototype_tested": false,
+  "approved_live_sales": false,
+  "blocked_areas": [
+    "retired trivia product",
+    "financial compliance",
+    "tax automation",
+    "medical workflows involving patient data",
+    "generic CSV validation"
+  ]
+}
