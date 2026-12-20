@@ -7,7 +7,7 @@
     "proposed_price_usd": 9,
     "questions_in_preview": 10,
     "questions_in_full_kit": 50,
-    "status": "built; free preview available; paid launch disabled",
+    "status": "Retired by owner; public storefront and preview withdrawn, full kit archived privately",
     "market_validation": "not established"
   },
   "stripe": {
@@ -15,18 +15,19 @@
     "sandbox_product": "prod_VqIyBP7SkwntAc",
     "sandbox_price": "price_1UocMaQVtk4CYNevxa3Ayzqn",
     "sandbox_payment_link": "plink_1UocMpQVtk4CYNev5SXI1WYa",
-    "sandbox_checkout_url": "https://buy.stripe.com/test_eVqbJ3bhFfCgege77AdfG00",
-    "checkout_status": "Sandbox payment passed: browser hosted checkout redirected successfully; Stripe API independently confirmed complete and paid with correct SKU, amount and price; fulfillment validation core accepted it. No live sale.",
+    "checkout_status": "Sandbox payment link deactivated; previous $9 sandbox test remains historical, not revenue",
     "live_access": "not connected",
     "payout_eligibility": "unknown",
     "webhook": "not configured",
     "automated_delivery": "Validation core and replay tests passed; signed webhook and private delivery runtime not configured",
     "verified_sandbox_orders": 1,
     "verified_sandbox_gross_usd": 9,
-    "verified_sandbox_checked_at": "2026-12-20T05:15:43.890Z"
+    "verified_sandbox_checked_at": "2026-12-20T05:15:43.890Z",
+    "sandbox_payment_link_active": false
   },
   "operating_budget_usd": 20,
   "additional_spend_authorized_usd": 0,
   "verified_live_revenue_usd": null,
-  "safety": "Live sales disabled until payout eligibility, seller tax and business obligations, terms, refund/privacy policies, verified checkout, signed webhook, private delivery and recovery path are ready. No automated customer outreach or financial transfers."
+  "safety": "Live sales disabled until payout eligibility, seller tax and business obligations, terms, refund/privacy policies, verified checkout, signed webhook, private delivery and recovery path are ready. No automated customer outreach or financial transfers.",
+  "active_product": null
 }
