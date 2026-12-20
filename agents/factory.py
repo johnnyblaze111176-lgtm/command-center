@@ -54,4 +54,4 @@ class FactoryTests(unittest.TestCase):
 if __name__=="__main__":
     p=generate()
     print("Generated",p)
-    unittest.main(exit=False)
+    unittest.main()
