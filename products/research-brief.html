@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 8 · 2026-12-21T15:08:33.051445+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 9 · 2026-12-21T22:37:50.332134+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,162 +13,178 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-J.A.R.V.I.S. · cycle 8
-## Executive Review and Next Evidence-Backed Step
-
-### Selected Step:  
-**Execute the Controlled Usability &amp; Efficiency Comparison Experiment of ContractCheck Lite vs. Manual Contract Review**
-
-### Why?  
-- Market review confirms a differentiated niche: no lightweight, local-first contract checklist tool exists for small B2B vendors.  
-- A minimal viable offline prototype is available, avoiding privacy, regulated advice, and support risks.  
-- This experiment generates objective, falsifiable evidence on usability and time savings without requiring live sales or customer outreach, adhering strictly to the mission and blocking constraints.
+SCOUT · cycle 9
+Below are THREE new concrete low-cost digital product or B2B service opportunities explicitly excluding prior rejected/blocked categories and based strictly on independent market evidence &amp; mission constraints.
 
 ---
 
-## Three Prioritized Next Actions
+### 1. Local-First Vendor Onboarding Document Completeness Validator
 
-1. **Finalize and Document the Experiment Test Fixtures and Protocols**  
-   - Prepare standardized contract samples of varying complexity for manual and ContractCheck Lite-assisted review tasks.  
-   - Define precise success metrics: average time per contract review, number of key clause errors missed, subjective usability scores by participants.
+- **Target Buyer:** Procurement teams, vendor managers, or small-business operations managers in mid-size B2B firms (20–200 employees).
 
-2. **Recruit 5–10 Relevant Independent Contract Managers or Legal Assistants**  
-   - Use professional networks or internal team identification without incentivized purchases or sales.  
-   - Ensure no sales or marketing contact; purely observational usability testing to validate utility and efficiency gains.
+- **Painful Workflow:** Vendor onboarding requires manual checking of vendor-submitted documents (W9, insurance certificates, contracts) against internal requirements checklists. Common pain: missing, outdated or misformatted docs cause delays, duplication of requests, and slowed procurement cycles. Existing tools are complex ERPs or manual spreadsheets.
 
-3. **Conduct the Experiment &amp; Collect Quantitative and Qualitative Data**  
-   - Time participants reviewing contracts manually and with ContractCheck Lite in randomized order to eliminate bias.  
-   - Collect feedback on ease of use, perceived value, and potential feature gaps.
+- **Competition:** 
+  - Manual internal tooling (spreadsheet/task lists).
+  - Generic document management systems lacking onboarding-focused checklist automation.
+  - No known lightweight local-first checklist validator specifically for vendor onboarding document completeness.
 
----
+- **Proposed Price Hypothesis:** One-time $15–30 license per user desktop app or a $5/month per user local-first app with optional low-data cloud sync.
 
-## Unresolved Blockers
-
-- **Recruitment Without Sales Contact:** Obtaining qualified contract reviewers willing to participate without any sales or marketing appeal; workaround is identifying known collaborators or using non-commercial volunteer pools.  
-- **Prototype Stability:** Ensuring the offline contract review tool prototype supports all test scenarios without crashes or confusing UI. Any bugs must be fixed prior to test launch.  
-- **Experiment Environment Control:** Guaranteeing consistent test conditions between manual and tool-assisted tasks for reliable timing and error tracking.
-
----
-
-# New Concrete Deliverable:  
-**Experiment Protocol &amp; Test Fixture Package**
-
-- Documented step-by-step procedure for administering contract clause review tasks manually and with ContractCheck Lite.  
-- Set of anonymized test contracts with embedded common compliance clauses and subtle defects to detect reviewer attentiveness.  
-- Data capture sheets/templates for recording time, errors, and user feedback in a standardized format.  
-
-This artifact enables reproducible controlled usability testing with measurable outcomes, strictly within permitted scope and no exposure or sales risk. Completion of this deliverable unlocks unbiased product value validation and informed next investment decisions.
-
-LEDGER · cycle 8
-# Unit Economics Model for ContractCheck Lite (Local-First Contract Clause Compliance Checklist)
+- **Evidence Gaps:** 
+  - Confirm that procurement teams struggle with manual document completeness checking and see value in a lightweight standalone app.
+  - Verify types of required vendor docs and variability between industries.
+  - Validate users prefer local-first due to confidentiality concerns and speed.
+  
+- **Immediate Implementable Artifact:**  
+  - A local-only checklist app prototype supporting loading vendor document list, user ticking off received docs, flagging missing items, generating compliance summary report PDF export.
+  - Test checklist completion time vs manual spreadsheet usage with 5–10 users in controlled environment.
 
 ---
 
-## 1. ASSUMPTIONS (Base Case)
+### 2. Niche B2B Service Quote Comparison Workbook Generator
 
-| Parameter                          | Value                           | Source / Justification                                    |
-|----------------------------------|--------------------------------|-----------------------------------------------------------|
-| Target segment                   | Small B2B tech/software vendors (5-50 employees) | Independent market segmentation observation               |
-| Price per user/license           | $20 one-time purchase           | Hypothesized from experimental constraints (no subscription) |
-| Average users per buyer          | 2 licenses                     | Typical team size for contract-related reviews            |
-| Customer acquisition cost (CAC) | $150 per buyer                 | Assumes controlled targeted invitations, manual recruitment |
-| Operating cost per year (fixed) | $10,000                       | Hosting minimal landing pages, maintenance, support        |
-| Operating cost per user/license | $5 per license annually        | Minor updates, support, offline tool refinements           |
-| Average contract reviews per year | 50 per team                    | Estimated manual workload to be replaced                    |
-| Break-even horizon               | 12 months                     | Typical startup/early product revenue milestone             |
-| Churn rate (for non-recurring)  | N/A (one-time purchase model) | Model assumes permanent license                              |
-| Conversion rate from invite to purchase | 20%                     | Conservative estimate for controlled experiment              |
+- **Target Buyer:** Small B2B service buyers (IT, marketing, logistics) responsible for comparing multiple vendor quotes/pricing proposals to make spending decisions.
 
----
+- **Painful Workflow:** Buyers receive diverse quote formats (PDFs, emails) and manually summarize pricing, service terms and line items into spreadsheets to compare. This is time-consuming, error-prone, and tedious.
 
-## 2. SCENARIOS
+- **Competition:** 
+  - Generic spreadsheet templates.
+  - Expensive procurement software for large enterprises.
+  - No known simple pre-formatted comparison sheet generators tailored for small B2B buyers.
 
-| Scenario             | Price per user | CAC per buyer | Operating Cost (Annual) | Conversion Rate | Notes                                        |
-|----------------------|----------------|---------------|------------------------|-----------------|----------------------------------------------|
-| Conservative (Low)   | $15            | $200          | $12,000                | 15%             | Lower price, higher acquisition cost         |
-| Base Case (Medium)   | $20            | $150          | $10,000                | 20%             | Balanced assumptions                          |
-| Optimistic (High)    | $30            | $100          | $8,000                 | 30%             | Higher price, efficient sales, reduced costs |
+- **Proposed Price Hypothesis:** One-time $10 license for spreadsheet generator (Excel/Google Sheets macros) or a $3/month web exportable template with input instructions.
+
+- **Evidence Gaps:** 
+  - Confirm small B2B buyers currently compile manual ad hoc comparison sheets.
+  - Confirm willingness to pay a low price for time-saving preformatted tools.
+  - Test practicality of macro-enabled versus static templates.
+
+- **Immediate Implementable Artifact:**
+  - A downloadable macro-enabled Excel workbook that auto-generates vendor comparison grids from pasted quote data.
+  - Usability test with 5–10 small B2B procurement users comparing manual vs template-augmented quote analysis time.
 
 ---
 
-## 3. UNIT ECONOMICS FORMULAS
+### 3. Local-First B2B Contract Renewal Reminder &amp; Summary Tool
 
-- **Revenue per buyer:** Price per user × Average users per buyer  
-- **Gross profit per buyer:** Revenue per buyer − CAC per buyer − (Operating cost per user × Average users)  
-- **Annual operating cost:** fixed cost + (operating cost per user × total active licenses)  
-- **Payback period:** CAC per buyer / (Revenue per buyer − Operating costs per buyer)  
-- **Break-even volume:** Fixed operating cost / Gross profit per buyer
+- **Target Buyer:** Small business account managers or procurement coordinators managing multiple vendor contracts’ renewals and key terms.
 
----
+- **Painful Workflow:** Manual calendar or spreadsheet tracking of contract renewal dates/terms causes missed renewals, auto-renewal penalties, and poor negotiation leverage. Existing contract management SaaS are complex, costly, and cloud-dependent.
 
-## 4. CALCULATIONS
+- **Competition:**  
+  - Calendar reminders (e.g., Google Calendar).
+  - ERP/CRM contract modules (expensive, over-featured).
+  - No lightweight local-first specialized renewal checklist &amp; summary app for SMB buyers.
 
-| Metrics                  | Conservative | Base Case   | Optimistic  |
-|--------------------------|--------------|-------------|-------------|
-| Price per user           | $15          | $20         | $30         |
-| Users per buyer          | 2            | 2           | 2           |
-| Revenue per buyer        | $30          | $40         | $60         |
-| CAC                     | $200         | $150        | $100        |
-| Operating cost/user      | $5           | $5          | $5          |
-| Operating cost/user total | $10          | $10         | $10         |
-| Gross Profit per buyer   | $30 - $200 - $10 = -$180 | $40 - $150 - $10 = -$120 | $60 - $100 - $10 = -$50 |
-| Break-even volume (buyers)| $12,000 / (-180) = Impossible | $10,000 / (-120) = Impossible | $8,000 / (-50) = Impossible |
+- **Proposed Price Hypothesis:** One-time $20 desktop app or $7/month local-first app for contract renewal management supporting local data only.
 
-**Interpretation:** Since there is a one-time price and acquisition cost is relatively high, the **unit economics show negative gross profit per buyer on a one-year horizon** implying **long-term payback or a need to reduce CAC or increase price.**
+- **Evidence Gaps:** 
+  - Validate pain and frequency of renewal miss or confusion in SMB vendor contract management.
+  - Confirm users want local data privacy and minimal support burden.
+  - Verify format and level of summary needed.
+
+- **Immediate Implementable Artifact:** 
+  - A local desktop app to input contract key terms/dates, auto-generate renewal reminders, and export term summaries.
+  - Run a timed simulation comparing manual calendar + spreadsheet tracking vs app-assisted contract renewal tracking.
 
 ---
 
-## 5. DETAILED BREAK-EVEN ANALYSIS
+# Prioritized Path Forward (Low-Risk &amp; Measurable Progress)
 
-- CAC must be &lt; Revenue per buyer - operating cost per user total  
-- E.g., For Base Case: $150 &lt; $40 - $10 = $30 (Not valid)  
-- To reach break-even or positive unit economics either:  
-  - Lower CAC below $30 per buyer (requires highly efficient recruitment, e.g. organic or referral-driven).  
-  - Increase price or introduce priced upgrades/subscriptions.  
-  - Reduce operating costs dramatically (minimal support, fully automated local app).  
-  - Extend revenue recognition horizons (lifetime value beyond 1 year).
+**Focus:** Opportunity 1 — Local-First Vendor Onboarding Document Completeness Validator
 
----
+- **Why?** 
+  - Narrow, well-scoped workflow.
+  - Distinct from generic task or compliance tools.
+  - Local-first aligns with confidentiality concerns.
+  - Clear measurable efficiency gain possible.
+  
+- **Next Experiment/Falsification Protocol:**
+  1. Recruit 5–10 procurement/vetting professionals from mid-size B2B firms (internal or professional networks, no sales).
+  2. Prepare a controlled test set of vendor onboarding scenarios with varying completeness.
+  3. Measure time and error rate for document checklist completion:
+     - Manual method (spreadsheet/note-taking).
+     - With prototype checklist app.
+  4. Collect qualitative feedback on usability, perceived value, and willingness to pay a small one-time fee.
+  5. Null Hypothesis to disprove: No statistically significant efficiency or accuracy improvement using prototype tool over manual process.
 
-## 6. FORECAST CONFIDENCE
-
-| Aspect                | Confidence Level | Reasoning                                                    |
-|-----------------------|------------------|-------------------------------------------------------------|
-| Price per license      | Medium           | $20 one-time based on controlled hypothesis; no live sales |
-| CAC estimate           | Low              | No actual launch; manual recruiting cost only                |
-| Operating costs        | Medium           | Infrastructure minimal; support needs unknown                |
-| Conversion rate        | Low              | Based on typical controlled experiment; no field data       |
-| Buyer usage behavior   | Low              | Hypothetical based on industry knowledge                     |
-
-**Overall**, revenue and CAC assumptions carry the highest risk and need real test data from controlled experiments before committing.
+- **Stop Rule:**  
+  - If &gt;50% users see no efficiency or accuracy benefit or usability issues dominate, halt further work and review concept.
 
 ---
 
-## 7. RECOMMENDED NEXT STEPS FOR VALIDATION (Experiment Artifact)
+# Summary Table
 
-- **Objective:** Measure CAC and conversion in a non-sales &quot;invite-to-test&quot; controlled experiment with 5–10 target contract managers.  
-- **Artifact:** Invitation emails, test protocol, sample contract checklists, and feedback metrics form.  
-- **Success criteria:** ≥20% conversion to pledge to buy at $20 price; CAC under $50 per buyer (including recruitment effort).  
-- **Stop
+| Concept                                 | Buyer                 | Painful Workflow                        | Competition                         | Price Hypothesis     | Next Evidence Needed                  |
+|----------------------------------------|-----------------------|---------------------------------------|-----------------------------------|---------------------|-------------------------------------|
+| Vendor Onboarding Doc Completeness     | Procurement teams     | Manual doc checklist, missing docs    | Spreadsheets, generic DMS          | $
 
-SENTINEL · cycle 8
-# Audit of Proposed Work and Go/No-Go Conditions
-
-## Proposed Product:
-**Local-First Contract Clause Compliance Checklist Tool (ContractCheck Lite)**  
-- Lightweight offline web app  
-- Target: Contract managers/legal assistants at small B2B tech/software vendors (5–50 employees)  
-- No cloud upload, local data processing only  
-- One-time purchase model, no subscription or onboarding friction  
-- Goal: Improve efficiency and accuracy of contract clause review without sensitive data transfer  
+NOVA · cycle 9
+Below are two differentiated, low-complexity product concepts derived from SCOUT findings, excluding blocked categories and earlier rejected proposals. One is prioritized for immediate development and measurable validation.
 
 ---
 
-## Risks and Compliance Audit
+## 1. Local-First Vendor Onboarding Document Completeness Validator (Prioritized Low-Risk MVP)
 
-| Risk Area              | Analysis                                                     | Go/No-Go Condition                                   |
-|-----------------------|--------------------------------------------------------------|-----------------------------------------------------|
-| **Privacy**            | Local-first design prevents data upload/shared storage. No sensitive personal or patient data involved. | ✅ Go if no external data transfer occurs.            |
-| **Compliance**         | Avoids regulated workflows (no medical, financial compliance, tax filing). Focus on contract clauses only. No unsupported regulatory advice given. | ✅ Go within scope of non-regulated contract review.  |
-| **Security**           | Local browser use reduces network exposure. No backend services for document upload lowers attack surface. | ✅ Go with clear instructions to users on secure local use. |
-| **Financial Exposure** | One-time low-cost purchase model limits revenue risk. CAC and operating costs are conserva</article></html>
+**Target User:**  
+Procurement or vendor managers at mid-size B2B firms (20–200 employees) responsible for vendor onboarding documentation compliance.
+
+**Key Differentiator:**  
+A standalone local-first desktop or web app designed specifically to validate vendor onboarding document completeness via checklist automation, generating exportable compliance reports without cloud dependency—addressing confidentiality and speed concerns unmet by existing ERPs or generic DMS.
+
+**MVP Scope:**  
+- Load or define vendor onboarding checklist (e.g., W9, insurance certificates, contracts).  
+- Interface for user to mark received documents, automatically flag missing or outdated items (simple date checks).  
+- Export compliance summary as PDF report for record-keeping or escalation.  
+- Operates fully offline with optional manual cloud sync (non-critical feature).  
+- Simple UI prioritized for fast checklist completion and minimal training.
+
+**Failure Modes:**  
+- Incorrect or incomplete checklist leading to false compliance reports.  
+- User confusion over marking documents or understanding missing item flags.  
+- PDF report formatting errors or incorrect summary content.  
+- Ignored or unvalidated checklist differences by industry or company policy causing mismatch.
+
+**Tests:**  
+- Unit test checklist loading and updating functions with varied checklist formats.  
+- Manual usability test: time checklist completion vs spreadsheet baseline with 5–10 procurement team members.  
+- Validation test with pre-seeded vendor document sets to confirm correct missing/expiry detection.  
+- PDF export content validation for accurate summary representation.  
+- Follow a Scripted User Feedback Session to verify comprehension and workflow fit.
+
+**Success Criteria:**  
+- &gt;20% faster checklist completion vs manual spreadsheet method (average completion time).  
+- 100% accuracy in missing/outdated document flagging on test datasets.  
+- Positive subjective usability score ≥7/10 on ease and clarity from participants.  
+
+**Stop Rules:**  
+- If completion time not improved or accuracy falls below 95%.  
+- If &gt;40% of test users express significant confusion or inability to use within 10 minutes.  
+
+---
+
+## 2. Niche B2B Service Quote Comparison Workbook Generator
+
+**Target User:**  
+Small B2B buyers (IT, marketing, logistics) who must consolidate and compare multiple service/vendor quotes often submitted in inconsistent formats.
+
+**Key Differentiator:**  
+A downloadable Excel/Google Sheets workbook generator template that includes predefined parsing tables, line-item normalization, and side-by-side cost/service term comparison—targeted to specific verticals (e.g., IT services, marketing agencies), improving over generic spreadsheet solutions through vertical-appropriate structuring and in-template instructions.
+
+**MVP Scope:**  
+- Create a workbook template with input sheets for multiple quotes (PDF/email manual transcription supported).  
+- Pre-coded formulas for cost normalization (unit price, quantity multipliers), total comparison, and conditional highlighting of best values.  
+- Vertical-tailored instructions and example data sets to reduce manual setup.  
+- Deliver as a one-time downloadable file (no SaaS).  
+- No automated quote parsing or AI extraction in MVP scope (reduces complexity and support load).
+
+**Failure Modes:**  
+- Incorrect formula calculation leading to wrong totals or comparisons.  
+- User inability to transpose quotes correctly into template fields.  
+- Differences in quote service terms not captured in template reducing usefulness.  
+- Template complexity too high causing user dropout.
+
+**Tests:**  
+- Verify formulas produce correct cost summary outputs on 3 distinct real-world test quote sets.  
+- Usability test with 5–7 small B2B buyers comparing workbook vs blank spreadsheet with instructions, measuring error rates and</article></html>
