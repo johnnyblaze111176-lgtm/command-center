@@ -1,5 +1,5 @@
 {
-  "iterations": 6,
+  "iterations": 7,
   "backlog": [
     {
       "id": "validate-demand",
@@ -22,9 +22,9 @@
       "path": "products/research-brief.html",
       "type": "html",
       "status": "generated_draft_markup_checked",
-      "iteration": 6,
-      "timestamp": "2026-12-20T21:33:58.400590+00:00"
+      "iteration": 7,
+      "timestamp": "2026-12-21T05:33:52.606562+00:00"
     }
   ],
-  "last_run": "2026-12-20T21:33:58.400590+00:00"
+  "last_run": "2026-12-21T05:33:52.606562+00:00"
 }
