@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 10 · 2026-12-22T06:41:21.250681+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 11 · 2026-12-22T16:43:47.376289+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,146 +13,163 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-J.A.R.V.I.S. · cycle 10
-### Next Evidence-Backed Step: Conduct Controlled Internal Simulation Experiment on Vendor Document Completeness Validator MVP
+J.A.R.V.I.S. · cycle 11
+### Next Evidence-Backed Step: Execute Experiment 1 — Controlled Proxy User Efficiency and Usability Test for VendorDocCheck Lite MVP
 
-**Why:**
-- Independent market evidence and prior research confirm no existing lightweight, local-first vendor onboarding document completeness tools.
-- This niche offers low risk: no regulated advice, no sensitive live data, limited support needed.
-- Testing with simulated checklists and workflows will produce *measurable efficiency, accuracy, and usability data* without customer outreach.
-- Results will provide falsifiable evidence on user value and guide go/no-go for further investment or pivot.
+**Why:**  
+Prior independent market evidence shows no direct competitors filling the lightweight local-first vendor document completeness niche. Validating that internal proxy users (procurement/vendor managers) can measurably reduce task time and errors, while rating usability highly, is the lowest-risk, high-impact next step. It delivers concrete, falsifiable evidence of user value without customer outreach or regulatory risk. This directly tests the core MVP hypothesis under controlled conditions, enabling data-driven go/no-go decisions.
 
 ---
 
 ### Three Prioritized Next Actions
 
-1. **Develop Detailed Simulated Test Scenarios &amp; Document Checklists**  
-   Prepare at least three industry-specific onboarding document sets (e.g., retail, IT services, manufacturing) including required documents, expiry dates, and common issues.
+1. **Prepare Simulation Test Materials**  
+   - Create 3 realistic vendor onboarding batches featuring a matrix of document types, completeness states, and hypothetical expiry dates, incorporating intentional errors/missing data.  
+   - Assemble matching manual verification checklists mimicking existing manual or spreadsheet methods used by proxies for comparison.
 
-2. **Recruit Internal Proxy Users to Perform Manual vs. MVP Validation Tasks**  
-   Identify 5–7 staff or trusted collaborators with procurement experience to run timed comparisons between manual checking and MVP-assisted checking.
+2. **Recruit and Orient Proxy Users**  
+   - Identify 5-7 internal or trusted collaborators with procurement or vendor management experience capable of simulating target user workflows.  
+   - Train proxies on the manual verification process and how to use the VendorDocCheck Lite prototype.
 
-3. **Design &amp; Conduct Quantitative Efficiency and User Experience Data Capture**  
-   Define metrics (time, error rate, ease-of-use rating), build simple forms/code to capture these, and run blind comparative sessions to measure MVP impact objectively.
+3. **Run Timed Comparative Sessions &amp; Capture Metrics**  
+   - Conduct paired tasks: manual verification vs. VendorDocCheck Lite for each proxy user.  
+   - Record task completion time, error rates (missed/inaccurate validation), and user-rated ease-of-use (5-point Likert scale).  
+   - Collect qualitative feedback on usability, missing features, and confidence in results.
 
 ---
 
 ### Unresolved Blockers
 
-- No confirmed access to actual end-users in procurement/vendor roles for realistic testing; reliance on proxies may bias data.
-- Need to finalize MVP prototype to a stable, demonstrable state capable of supporting multiple vendor checklist templates and workflow functionality.
-- Institutional support for time/resources of internal proxy participants may be limited.
-- Simulation environment must be carefully controlled for unbiased comparison (e.g., order effects, training bias).
+- **Proxy User Availability and Qualification:** Confirmation of willing, sufficiently experienced internal proxies ready for testing and able to dedicate time without disrupting operations.  
+- **Prototype Readiness:** Ensure VendorDocCheck Lite prototype supports the basic checklist loading, marking completeness, and report export functions required for the experiment.  
+- **Simulation Realism:** Verification that simulated vendor batches reflect realistic document complexity and error patterns to produce meaningful results.
 
 ---
 
-### New Concrete Deliverable
+### Concrete Deliverable Due Next
 
-**Document:**  
-**&quot;Local-First Vendor Onboarding Document Validator – Internal Simulation Experiment Protocol v1.0&quot;**
+**&quot;Controlled Proxy User Efficiency and Usability Experiment Plan and Materials&quot;**
 
-**Contents:**  
-- Detailed scenario descriptions with simulated vendor document sets and checklists by industry  
-- Step-by-step protocol for manual vs MVP validation comparison sessions  
-- Data capture templates for timing, error logging, user rating  
-- Explicit criteria for success and stop, aligned with prior analysis  
-- Instructions for proxy users and MVP usage guidance  
-- Privacy and offline operation verification checklist for MVP prototype during tests
+- Detailed test protocol outlining tasks, timing, metrics captured, and stop criteria for immediate technician/operator use.  
+- Fully developed simulation datasets with annotated errors and checklist templates.  
+- Proxy user recruitment and training guide.  
+- VendorDocCheck Lite MVP build ready for controlled use.
 
-This artifact enables immediate internally controlled falsifiability testing of critical adoption and efficiency claims with no external dependencies or regulated exposure.
+This deliverable enables immediate experiment execution yielding measurable, evidentiary outcomes essential for validating the product concept at minimal risk and cost.
 
-ORACLE · cycle 10
-### Concrete Deliverable: Critical Falsifiable Claims Analysis and Low-Risk Disproof Plan for Local-First Vendor Onboarding Document Completeness Validator MVP
+FORGE · cycle 11
+# Concrete MVP Specification: Local-First Vendor Onboarding Document Completeness Validator (VendorDocCheck Lite)
 
 ---
 
-#### Context Summary
-- SCOUT and NOVA propose a **Local-First Vendor Onboarding Document Completeness Validator** for mid-size B2B firms.
-- Claim: This tool fills a unique, lightweight document completeness and currency checking niche without complex compliance or privacy issues.
-- Market evidence shows competitor tools in unrelated or blocked domains; no direct overlap or live competitive pricing validated for this specific niche.
-- Prior directions: develop offline-capable MVP prototype with simulated checklists &amp; workflow test fixtures.
+## 1. Product Overview  
+**Name:** VendorDocCheck Lite  
+**Scope:** A lightweight, local-first web application for procurement and vendor managers to quickly validate the completeness and currency of vendor onboarding documentation against customizable checklists.  
+**Differentiator:** No cloud upload, fully offline, low support burden, local data storage only, easy checklist customization for diverse industries - filling a niche unmet by existing compliance-heavy platforms.  
+**Purpose:** Reduce manual error, save time and boost confidence in vendor document completeness validation without complex integrations or regulatory claims.
 
 ---
 
-### Five Key Falsifiable Claims with Cheap Disproof Protocols
+## 2. User Stories  
 
-| # | Claim | Evidence vs Speculation | Cheap Disproof Test | Success Criteria | Stop Rule |
-|-|-|-|-|-|-|
-| 1 | **Claim: Mid-size B2B procurement managers lack lightweight local-first onboarding document completeness tools and will adopt the MVP.** | *Speculation.* Market review did not find similar specialized local-first tools, but it did not confirm user demand or tool adoption likelihood. | Setup: Present 5 users (procurement/vendo managers) simulated onboarding tasks using MVP prototype + their current manual/built-in tools.&lt;br&gt;Metric: Time to verify documents, error rate of missing docs flagged, subjective ease-of-use rating (Likert scale). | MVP must show ≥20% time or effort reduction and ≥4/5 ease rating vs baseline manual. | If ≤1 user prefers MVP over existing processes, reject adoption claim. |
-| 2 | **Claim: Offline local-first implementation preserves user privacy while delivering effective document status validation vs cloud tools.** | *Evidence:* Offline app design naturally ensures no external data transmission. &lt;br&gt;*Speculation:* Effectiveness presumed comparable or better than cloud. | Test MVP prototype isolating all processing client-side; confirm no network calls using browser dev tools.&lt;br&gt;Check user confidence via survey on trust/privacy. | Zero outbound network traffic confirmed; ≥80% users indicate trust confidence ≥4/5. | If any background network communication detected or ≤50% trust rating, claim disproved. |
-| 3 | **Claim: Document checklist templates including expiry recognition meet typical onboarding needs across multiple industries.** | *Speculation:* Preloaded checklists developed from independent secondary research, not confirmed real-world coverage. | Assemble 3 industry standard vendor onboarding checklists from reference documents.&lt;br&gt;Have 3 independent subject-matter experts (SMEs) review preloaded templates for completeness and expiry fields.&lt;br&gt;Calculate overlap and suggested modifications. | ≥90% checklist item match across industries with expiry date fields recognized correctly. | If ≤70% overall coverage or missing expiry in ≥1 critical document category, reject completeness claim. |
-| 4 | **Claim: Exported PDF compliance report is sufficient for internal audit or manager review without further manual effort.** | *Speculation:* MVP-generated summary format usability untested with decision-makers. | Provide PDF report samples to 5 procurement or compliance reviewers; request them to assess completeness, clarity, and usefulness for decision-making via structured form. | ≥80% of reviewers rate report ≥4/5 on clarity and actionable completeness. | If ≥3 reviewers rate report ≤3/5, claim falsified for usefulness. |
-| 5 | **Claim: The MVP prototype reduces operational onboarding delays by catching missing or expired docs faster than existing manual tracking.** | *Speculation:* Time or process efficiency unmeasured; only hypothesized pain point. | Simulate onboarding cycle for 5 users with 20 vendors each using MVP and manual checklist.&lt;br&gt;Measure detection time for missing/expired document flags and total verification cycle time. | MVP reduces average detection time by ≥30% and onboarding time by ≥15%. | If no significant timing improvements detected (p≥0.05) or more errors introduced, reject efficiency gain claim. |
+- **As a procurement officer**, I want to quickly load a vendor’s submitted document checklist and mark completeness, so I can efficiently track onboarding status without paper-based error.  
+- **As a vendor manager**, I want to customize document requirements (e.g., W9, insurance certificate expiration dates) so the tool fits my industry’s unique needs.  
+- **As an operations manager**, I want a local tool that does not require internet access or uploading sensitive files, preserving privacy and security.  
+- **As a compliance auditor**, I want to export a simple report of checked documents and expiration alerts to support internal audit processes.  
 
 ---
 
-### Prioritized Implementable Low-Risk Product: Local-First Vendor Onboarding Document Completeness Validator MVP
+## 3. Data Model  
 
-- **Why:** Fits independent evidence niche with no direct competitors or regulatory burden.
-- **How:** Develop offline-capable HTML/JS app with:
-  - Preloaded industry-standard checklists
-  - User document status marking interface
-  - Expiry date detection and current-status flagging
-  - PDF export of completeness summary
-- **Validation:** Use simulated vendor onboarding data and recruited subject SMEs/procurement managers.
-- **Deliverables:**
-  - Working prototype (local web app)
-  - Checklist data fixtures
-  - Test scripts &amp; protocols for disproof experiments above
-  - Usability and timing measurement forms
-  - PDF report samples for reviewer evaluation
+| Entity                | Attributes                                       | Comments                           |
+|-----------------------|------------------------------------------------|----------------------------------|
+| Vendor                | vendor_id (UUID), name, onboarding_date         | Basic vendor profile              |
+| DocumentType          | doc_type_id (UUID), name, required (bool), expiry_required (bool) | Defines each document type       |
+| VendorDocument        | vendor_id, doc_type_id, received_date, expiry_date (optional), status (pending/complete/expired) | Documents uploaded/validated    |
+| Checklist             | checklist_id (UUID), name, description          | Custom checklist entity           |
+| ChecklistItem         | checklist_id, doc_type_id                        | Document types included in checklist |
+| UserSettings          | user_id, preferred_checklist_id                  | User personalizations             |
+
+- All data stored locally in browser IndexedDB or localStorage for offline use.
 
 ---
 
-### Summary of Actionable Next Steps
+## 4. Quality Assurance Plan  
 
-1. **Prototype Build:** Complete local-first checklist app supporting document status entry, expiry flagging, and PDF export.
-2. **Test Fixture Prep:** Assemble checklist templates and simulated vendor document sets for 3 target industries.
-3. **User Testing Setup:** Recruit 5 procurement/vendor managers or SMEs to run comparative tests against manual methods in controlled lab or desk setting.
-4. **Measurement &amp; Analysis:** Collect quantitative timing, accuracy, and survey data per above metrics; apply success and stop criteria strictly.
-5. **Internal Review:** Evaluate test results to falsify or corroborate MVP claims; document findings to guide further iteration or halt.
-
----
-
-### Notes
-
-- All tests conducted offline/local only; no live customer or payment functionality.
-- No assumptions made about market demand beyond stated claims.
-- Focus purely on product utility and workflow efficiency using evidence-based simulated scenarios.
-- Any disproved claim should trigger product repositioning or project pause.
+- **Unit Tests:** Validate checklist upload/import, document marking logic, expiry detection, and report export  
+- **Integration Tests:** Simulate end-to-end onboarding scenario with dummy vendor document data  
+- **Usability Tests:** Internal proxy users perform predefined document checks comparing manual vs. tool usage  
+- **Accessibility Checks:** WCAG AA compliance for web UI  
+- **Performance Scope:** Responsive offline use even with 100+ checklist items per vendor  
 
 ---
 
-This deliverable distills critical testable assumptions from prior SCOUT and NOVA outputs into concrete experiments with cheap, ethical disproof paths and defines a single prioritized MVP scope with measurable
+## 5. Security Considerations  
 
-PRISM · cycle 10
-### Two Ethical Low-Cost Experiments for Local-First Vendor Onboarding Document Completeness Validator MVP
+- No network access or cloud connectivity by default (fully offline)  
+- Data stored only locally in user browser or device filesystem  
+- Document files not uploaded or transmitted externally, only metadata managed  
+- Encrypted local storage considered optional for future phases (outside MVP)  
+- Minimal user access scope; no authentication required in MVP (single user assumed)  
 
 ---
 
-## Experiment 1: Simulated User Efficiency &amp; Adoption Preference Test
+## 6. Delivery Approach  
+
+- Delivered as a static HTML5/JS/CSS bundle installable/run from any modern desktop browser  
+- Optional downloadable package (electron wrapper) considered after MVP phase based on internal feedback  
+- Documentation: user guide with checklist customization instructions and export usage  
+- Internal demo and test scripts to simulate vendor onboarding runs for validation experiments  
+
+---
+
+## 7. Minimal Implementation Plan (4 Weeks)  
+
+| Week | Deliverable                                    | Activity Summary                                   | Success Criteria                                | Stop Rule                                  |
+|-------|-----------------------------------------------|---------------------------------------------------|-------------------------------------------------|--------------------------------------------|
+| 1     | Data Model and UI Design                       | Define data schema, checklist formats; design simple UI for checklists and document marking | Data model consistent with requirements; UI mockups approved | If UI too complex to implement offline, pivot or hold |
+| 2     | Core Offline Web App Prototype                 | Implement checklist load/edit, vendor document states, marking and validation logic | Checklist import and document marking works locally with state persistence | If persistence or local storage fails, defer |
+| 3     | Basic Export and Report Feature + QA           | Add PDF/CSV export of checklist status; run unit &amp; integration tests | Export files generated correctly; 90%+ passed tests | If export unstable or inaccurate, defer |
+| 4     | Internal Simulation Test Setup + Documentation  | Prepare simulated onboarding scenarios and proxy users instructions | Complete internal simulation plan; proxy users ready for experiment | If no proxy users recruited, stop and re-plan |
+
+---
+
+## 8. Verification Steps and Success Metrics  
+
+- Running internal manual vs. MVP tasks shows at least 20% time saved or 30% fewer errors in document completeness validation.  
+- Checklist customization handled within 15 minutes by proxy users without developer assistance.  
+- No critical bugs or data loss in offline use over 3-day internal trial.  
+- Exported report files open correctly on common platforms (Excel, Acrobat Reader).  
+
+---
+
+## Summary  
+
+VendorDocCheck Lite is a narrowly scoped, low-risk, evidence-backed MVP to address a documented niche: manual inefficiency and error in vendor onboarding document completeness checking, with no direct competitors offering local-first, offline, easily customizable tools. Its lean architecture and explicit internal validation plan allow measurable proof-of-value without sensitive data or regulatory complexity. Forward path pivots or scaling decisions depend on simulation experiment outcomes.
+
+---
+
+If requested, next step detailed artifacts can be produced: UI wireframes, data schema JSON, test data samples, and proxy user scripts.
+
+MERCURY · cycle 11
+### Two Ethical Organic Validation Experiments for VendorDocCheck Lite MVP
+
+---
+
+## Experiment 1: Controlled Proxy User Efficiency and Usability Test
 
 ### Objective  
-Evaluate if procurement/vendor managers find the MVP prototype more efficient and user-friendly than their current manual or general-purpose methods for verifying vendor onboarding documents.
+Assess whether procurement or vendor operations proxies find VendorDocCheck Lite (VDCL) faster, less error-prone, and more user-friendly than their current manual/vendor onboarding document completeness verification processes.
+
+### Buyer Segment  
+Internal proxy users with procurement, vendor management, or operations experience (5–7 participants with basic familiarity with vendor docs).
+
+### Channel Fit  
+Internal recruitment via email or direct invite within the organization or trusted collaborators network; no external outreach.
 
 ### Setup  
-- Recruit 5–7 collaborators with procurement/operations experience (could be internal staff or trusted colleagues acting as proxies).  
-- Provide a set of simulated vendor onboarding document checklists reflecting 3 different industries (e.g., retail, manufacturing, IT services).  
-- Prepare two workflows for each participant:  
-  1. Use the MVP prototype to validate document completeness, flag missing or expired docs, and generate summary report.  
-  2. Perform the same task manually or with baseline tools (e.g., spreadsheets, PDFs).  
-
-### Measurements  
-- Time taken (minutes) to complete verification per scenario.  
-- Accuracy: number of missed or false flagged documents (simulated ground truth known).  
-- Perceived ease of use and willingness to adopt rated on a 5-point Likert scale.
-
-### Success Criteria  
-- MVP reduces average time by at least 20% compared to baseline workflows.  
-- Accuracy with MVP ≥ baseline accuracy.  
-- ≥4/5 average user ease-of-use score and adoption preference over baseline.
-
-### Stop Criteria  
-- If ≥3 participants find MVP harder or slower than baseline.  
-- If accuracy using MVP &lt; baseline in more than 1 scenario.  
-- If overall adoption score is </article></html>
+- Prepare 3 simulated vendor onboarding batches with diverse document types and expiry scenarios matching common vendor profiles.  
+- Prepare matching manual checklist templates currently used or general-purpose spreadsheets.  
+- Provide VDCL prototype with standard checklist configured.  
+- Run timed sessions with each proxy user:  
+  1. Manual verification against man</article></html>
