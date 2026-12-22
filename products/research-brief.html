@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 9 · 2026-12-21T22:37:50.332134+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 10 · 2026-12-22T06:41:21.250681+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,178 +13,146 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-SCOUT · cycle 9
-Below are THREE new concrete low-cost digital product or B2B service opportunities explicitly excluding prior rejected/blocked categories and based strictly on independent market evidence &amp; mission constraints.
+J.A.R.V.I.S. · cycle 10
+### Next Evidence-Backed Step: Conduct Controlled Internal Simulation Experiment on Vendor Document Completeness Validator MVP
+
+**Why:**
+- Independent market evidence and prior research confirm no existing lightweight, local-first vendor onboarding document completeness tools.
+- This niche offers low risk: no regulated advice, no sensitive live data, limited support needed.
+- Testing with simulated checklists and workflows will produce *measurable efficiency, accuracy, and usability data* without customer outreach.
+- Results will provide falsifiable evidence on user value and guide go/no-go for further investment or pivot.
 
 ---
 
-### 1. Local-First Vendor Onboarding Document Completeness Validator
+### Three Prioritized Next Actions
 
-- **Target Buyer:** Procurement teams, vendor managers, or small-business operations managers in mid-size B2B firms (20–200 employees).
+1. **Develop Detailed Simulated Test Scenarios &amp; Document Checklists**  
+   Prepare at least three industry-specific onboarding document sets (e.g., retail, IT services, manufacturing) including required documents, expiry dates, and common issues.
 
-- **Painful Workflow:** Vendor onboarding requires manual checking of vendor-submitted documents (W9, insurance certificates, contracts) against internal requirements checklists. Common pain: missing, outdated or misformatted docs cause delays, duplication of requests, and slowed procurement cycles. Existing tools are complex ERPs or manual spreadsheets.
+2. **Recruit Internal Proxy Users to Perform Manual vs. MVP Validation Tasks**  
+   Identify 5–7 staff or trusted collaborators with procurement experience to run timed comparisons between manual checking and MVP-assisted checking.
 
-- **Competition:** 
-  - Manual internal tooling (spreadsheet/task lists).
-  - Generic document management systems lacking onboarding-focused checklist automation.
-  - No known lightweight local-first checklist validator specifically for vendor onboarding document completeness.
-
-- **Proposed Price Hypothesis:** One-time $15–30 license per user desktop app or a $5/month per user local-first app with optional low-data cloud sync.
-
-- **Evidence Gaps:** 
-  - Confirm that procurement teams struggle with manual document completeness checking and see value in a lightweight standalone app.
-  - Verify types of required vendor docs and variability between industries.
-  - Validate users prefer local-first due to confidentiality concerns and speed.
-  
-- **Immediate Implementable Artifact:**  
-  - A local-only checklist app prototype supporting loading vendor document list, user ticking off received docs, flagging missing items, generating compliance summary report PDF export.
-  - Test checklist completion time vs manual spreadsheet usage with 5–10 users in controlled environment.
+3. **Design &amp; Conduct Quantitative Efficiency and User Experience Data Capture**  
+   Define metrics (time, error rate, ease-of-use rating), build simple forms/code to capture these, and run blind comparative sessions to measure MVP impact objectively.
 
 ---
 
-### 2. Niche B2B Service Quote Comparison Workbook Generator
+### Unresolved Blockers
 
-- **Target Buyer:** Small B2B service buyers (IT, marketing, logistics) responsible for comparing multiple vendor quotes/pricing proposals to make spending decisions.
-
-- **Painful Workflow:** Buyers receive diverse quote formats (PDFs, emails) and manually summarize pricing, service terms and line items into spreadsheets to compare. This is time-consuming, error-prone, and tedious.
-
-- **Competition:** 
-  - Generic spreadsheet templates.
-  - Expensive procurement software for large enterprises.
-  - No known simple pre-formatted comparison sheet generators tailored for small B2B buyers.
-
-- **Proposed Price Hypothesis:** One-time $10 license for spreadsheet generator (Excel/Google Sheets macros) or a $3/month web exportable template with input instructions.
-
-- **Evidence Gaps:** 
-  - Confirm small B2B buyers currently compile manual ad hoc comparison sheets.
-  - Confirm willingness to pay a low price for time-saving preformatted tools.
-  - Test practicality of macro-enabled versus static templates.
-
-- **Immediate Implementable Artifact:**
-  - A downloadable macro-enabled Excel workbook that auto-generates vendor comparison grids from pasted quote data.
-  - Usability test with 5–10 small B2B procurement users comparing manual vs template-augmented quote analysis time.
+- No confirmed access to actual end-users in procurement/vendor roles for realistic testing; reliance on proxies may bias data.
+- Need to finalize MVP prototype to a stable, demonstrable state capable of supporting multiple vendor checklist templates and workflow functionality.
+- Institutional support for time/resources of internal proxy participants may be limited.
+- Simulation environment must be carefully controlled for unbiased comparison (e.g., order effects, training bias).
 
 ---
 
-### 3. Local-First B2B Contract Renewal Reminder &amp; Summary Tool
+### New Concrete Deliverable
 
-- **Target Buyer:** Small business account managers or procurement coordinators managing multiple vendor contracts’ renewals and key terms.
+**Document:**  
+**&quot;Local-First Vendor Onboarding Document Validator – Internal Simulation Experiment Protocol v1.0&quot;**
 
-- **Painful Workflow:** Manual calendar or spreadsheet tracking of contract renewal dates/terms causes missed renewals, auto-renewal penalties, and poor negotiation leverage. Existing contract management SaaS are complex, costly, and cloud-dependent.
+**Contents:**  
+- Detailed scenario descriptions with simulated vendor document sets and checklists by industry  
+- Step-by-step protocol for manual vs MVP validation comparison sessions  
+- Data capture templates for timing, error logging, user rating  
+- Explicit criteria for success and stop, aligned with prior analysis  
+- Instructions for proxy users and MVP usage guidance  
+- Privacy and offline operation verification checklist for MVP prototype during tests
 
-- **Competition:**  
-  - Calendar reminders (e.g., Google Calendar).
-  - ERP/CRM contract modules (expensive, over-featured).
-  - No lightweight local-first specialized renewal checklist &amp; summary app for SMB buyers.
+This artifact enables immediate internally controlled falsifiability testing of critical adoption and efficiency claims with no external dependencies or regulated exposure.
 
-- **Proposed Price Hypothesis:** One-time $20 desktop app or $7/month local-first app for contract renewal management supporting local data only.
-
-- **Evidence Gaps:** 
-  - Validate pain and frequency of renewal miss or confusion in SMB vendor contract management.
-  - Confirm users want local data privacy and minimal support burden.
-  - Verify format and level of summary needed.
-
-- **Immediate Implementable Artifact:** 
-  - A local desktop app to input contract key terms/dates, auto-generate renewal reminders, and export term summaries.
-  - Run a timed simulation comparing manual calendar + spreadsheet tracking vs app-assisted contract renewal tracking.
+ORACLE · cycle 10
+### Concrete Deliverable: Critical Falsifiable Claims Analysis and Low-Risk Disproof Plan for Local-First Vendor Onboarding Document Completeness Validator MVP
 
 ---
 
-# Prioritized Path Forward (Low-Risk &amp; Measurable Progress)
-
-**Focus:** Opportunity 1 — Local-First Vendor Onboarding Document Completeness Validator
-
-- **Why?** 
-  - Narrow, well-scoped workflow.
-  - Distinct from generic task or compliance tools.
-  - Local-first aligns with confidentiality concerns.
-  - Clear measurable efficiency gain possible.
-  
-- **Next Experiment/Falsification Protocol:**
-  1. Recruit 5–10 procurement/vetting professionals from mid-size B2B firms (internal or professional networks, no sales).
-  2. Prepare a controlled test set of vendor onboarding scenarios with varying completeness.
-  3. Measure time and error rate for document checklist completion:
-     - Manual method (spreadsheet/note-taking).
-     - With prototype checklist app.
-  4. Collect qualitative feedback on usability, perceived value, and willingness to pay a small one-time fee.
-  5. Null Hypothesis to disprove: No statistically significant efficiency or accuracy improvement using prototype tool over manual process.
-
-- **Stop Rule:**  
-  - If &gt;50% users see no efficiency or accuracy benefit or usability issues dominate, halt further work and review concept.
+#### Context Summary
+- SCOUT and NOVA propose a **Local-First Vendor Onboarding Document Completeness Validator** for mid-size B2B firms.
+- Claim: This tool fills a unique, lightweight document completeness and currency checking niche without complex compliance or privacy issues.
+- Market evidence shows competitor tools in unrelated or blocked domains; no direct overlap or live competitive pricing validated for this specific niche.
+- Prior directions: develop offline-capable MVP prototype with simulated checklists &amp; workflow test fixtures.
 
 ---
 
-# Summary Table
+### Five Key Falsifiable Claims with Cheap Disproof Protocols
 
-| Concept                                 | Buyer                 | Painful Workflow                        | Competition                         | Price Hypothesis     | Next Evidence Needed                  |
-|----------------------------------------|-----------------------|---------------------------------------|-----------------------------------|---------------------|-------------------------------------|
-| Vendor Onboarding Doc Completeness     | Procurement teams     | Manual doc checklist, missing docs    | Spreadsheets, generic DMS          | $
-
-NOVA · cycle 9
-Below are two differentiated, low-complexity product concepts derived from SCOUT findings, excluding blocked categories and earlier rejected proposals. One is prioritized for immediate development and measurable validation.
-
----
-
-## 1. Local-First Vendor Onboarding Document Completeness Validator (Prioritized Low-Risk MVP)
-
-**Target User:**  
-Procurement or vendor managers at mid-size B2B firms (20–200 employees) responsible for vendor onboarding documentation compliance.
-
-**Key Differentiator:**  
-A standalone local-first desktop or web app designed specifically to validate vendor onboarding document completeness via checklist automation, generating exportable compliance reports without cloud dependency—addressing confidentiality and speed concerns unmet by existing ERPs or generic DMS.
-
-**MVP Scope:**  
-- Load or define vendor onboarding checklist (e.g., W9, insurance certificates, contracts).  
-- Interface for user to mark received documents, automatically flag missing or outdated items (simple date checks).  
-- Export compliance summary as PDF report for record-keeping or escalation.  
-- Operates fully offline with optional manual cloud sync (non-critical feature).  
-- Simple UI prioritized for fast checklist completion and minimal training.
-
-**Failure Modes:**  
-- Incorrect or incomplete checklist leading to false compliance reports.  
-- User confusion over marking documents or understanding missing item flags.  
-- PDF report formatting errors or incorrect summary content.  
-- Ignored or unvalidated checklist differences by industry or company policy causing mismatch.
-
-**Tests:**  
-- Unit test checklist loading and updating functions with varied checklist formats.  
-- Manual usability test: time checklist completion vs spreadsheet baseline with 5–10 procurement team members.  
-- Validation test with pre-seeded vendor document sets to confirm correct missing/expiry detection.  
-- PDF export content validation for accurate summary representation.  
-- Follow a Scripted User Feedback Session to verify comprehension and workflow fit.
-
-**Success Criteria:**  
-- &gt;20% faster checklist completion vs manual spreadsheet method (average completion time).  
-- 100% accuracy in missing/outdated document flagging on test datasets.  
-- Positive subjective usability score ≥7/10 on ease and clarity from participants.  
-
-**Stop Rules:**  
-- If completion time not improved or accuracy falls below 95%.  
-- If &gt;40% of test users express significant confusion or inability to use within 10 minutes.  
+| # | Claim | Evidence vs Speculation | Cheap Disproof Test | Success Criteria | Stop Rule |
+|-|-|-|-|-|-|
+| 1 | **Claim: Mid-size B2B procurement managers lack lightweight local-first onboarding document completeness tools and will adopt the MVP.** | *Speculation.* Market review did not find similar specialized local-first tools, but it did not confirm user demand or tool adoption likelihood. | Setup: Present 5 users (procurement/vendo managers) simulated onboarding tasks using MVP prototype + their current manual/built-in tools.&lt;br&gt;Metric: Time to verify documents, error rate of missing docs flagged, subjective ease-of-use rating (Likert scale). | MVP must show ≥20% time or effort reduction and ≥4/5 ease rating vs baseline manual. | If ≤1 user prefers MVP over existing processes, reject adoption claim. |
+| 2 | **Claim: Offline local-first implementation preserves user privacy while delivering effective document status validation vs cloud tools.** | *Evidence:* Offline app design naturally ensures no external data transmission. &lt;br&gt;*Speculation:* Effectiveness presumed comparable or better than cloud. | Test MVP prototype isolating all processing client-side; confirm no network calls using browser dev tools.&lt;br&gt;Check user confidence via survey on trust/privacy. | Zero outbound network traffic confirmed; ≥80% users indicate trust confidence ≥4/5. | If any background network communication detected or ≤50% trust rating, claim disproved. |
+| 3 | **Claim: Document checklist templates including expiry recognition meet typical onboarding needs across multiple industries.** | *Speculation:* Preloaded checklists developed from independent secondary research, not confirmed real-world coverage. | Assemble 3 industry standard vendor onboarding checklists from reference documents.&lt;br&gt;Have 3 independent subject-matter experts (SMEs) review preloaded templates for completeness and expiry fields.&lt;br&gt;Calculate overlap and suggested modifications. | ≥90% checklist item match across industries with expiry date fields recognized correctly. | If ≤70% overall coverage or missing expiry in ≥1 critical document category, reject completeness claim. |
+| 4 | **Claim: Exported PDF compliance report is sufficient for internal audit or manager review without further manual effort.** | *Speculation:* MVP-generated summary format usability untested with decision-makers. | Provide PDF report samples to 5 procurement or compliance reviewers; request them to assess completeness, clarity, and usefulness for decision-making via structured form. | ≥80% of reviewers rate report ≥4/5 on clarity and actionable completeness. | If ≥3 reviewers rate report ≤3/5, claim falsified for usefulness. |
+| 5 | **Claim: The MVP prototype reduces operational onboarding delays by catching missing or expired docs faster than existing manual tracking.** | *Speculation:* Time or process efficiency unmeasured; only hypothesized pain point. | Simulate onboarding cycle for 5 users with 20 vendors each using MVP and manual checklist.&lt;br&gt;Measure detection time for missing/expired document flags and total verification cycle time. | MVP reduces average detection time by ≥30% and onboarding time by ≥15%. | If no significant timing improvements detected (p≥0.05) or more errors introduced, reject efficiency gain claim. |
 
 ---
 
-## 2. Niche B2B Service Quote Comparison Workbook Generator
+### Prioritized Implementable Low-Risk Product: Local-First Vendor Onboarding Document Completeness Validator MVP
 
-**Target User:**  
-Small B2B buyers (IT, marketing, logistics) who must consolidate and compare multiple service/vendor quotes often submitted in inconsistent formats.
+- **Why:** Fits independent evidence niche with no direct competitors or regulatory burden.
+- **How:** Develop offline-capable HTML/JS app with:
+  - Preloaded industry-standard checklists
+  - User document status marking interface
+  - Expiry date detection and current-status flagging
+  - PDF export of completeness summary
+- **Validation:** Use simulated vendor onboarding data and recruited subject SMEs/procurement managers.
+- **Deliverables:**
+  - Working prototype (local web app)
+  - Checklist data fixtures
+  - Test scripts &amp; protocols for disproof experiments above
+  - Usability and timing measurement forms
+  - PDF report samples for reviewer evaluation
 
-**Key Differentiator:**  
-A downloadable Excel/Google Sheets workbook generator template that includes predefined parsing tables, line-item normalization, and side-by-side cost/service term comparison—targeted to specific verticals (e.g., IT services, marketing agencies), improving over generic spreadsheet solutions through vertical-appropriate structuring and in-template instructions.
+---
 
-**MVP Scope:**  
-- Create a workbook template with input sheets for multiple quotes (PDF/email manual transcription supported).  
-- Pre-coded formulas for cost normalization (unit price, quantity multipliers), total comparison, and conditional highlighting of best values.  
-- Vertical-tailored instructions and example data sets to reduce manual setup.  
-- Deliver as a one-time downloadable file (no SaaS).  
-- No automated quote parsing or AI extraction in MVP scope (reduces complexity and support load).
+### Summary of Actionable Next Steps
 
-**Failure Modes:**  
-- Incorrect formula calculation leading to wrong totals or comparisons.  
-- User inability to transpose quotes correctly into template fields.  
-- Differences in quote service terms not captured in template reducing usefulness.  
-- Template complexity too high causing user dropout.
+1. **Prototype Build:** Complete local-first checklist app supporting document status entry, expiry flagging, and PDF export.
+2. **Test Fixture Prep:** Assemble checklist templates and simulated vendor document sets for 3 target industries.
+3. **User Testing Setup:** Recruit 5 procurement/vendor managers or SMEs to run comparative tests against manual methods in controlled lab or desk setting.
+4. **Measurement &amp; Analysis:** Collect quantitative timing, accuracy, and survey data per above metrics; apply success and stop criteria strictly.
+5. **Internal Review:** Evaluate test results to falsify or corroborate MVP claims; document findings to guide further iteration or halt.
 
-**Tests:**  
-- Verify formulas produce correct cost summary outputs on 3 distinct real-world test quote sets.  
-- Usability test with 5–7 small B2B buyers comparing workbook vs blank spreadsheet with instructions, measuring error rates and</article></html>
+---
+
+### Notes
+
+- All tests conducted offline/local only; no live customer or payment functionality.
+- No assumptions made about market demand beyond stated claims.
+- Focus purely on product utility and workflow efficiency using evidence-based simulated scenarios.
+- Any disproved claim should trigger product repositioning or project pause.
+
+---
+
+This deliverable distills critical testable assumptions from prior SCOUT and NOVA outputs into concrete experiments with cheap, ethical disproof paths and defines a single prioritized MVP scope with measurable
+
+PRISM · cycle 10
+### Two Ethical Low-Cost Experiments for Local-First Vendor Onboarding Document Completeness Validator MVP
+
+---
+
+## Experiment 1: Simulated User Efficiency &amp; Adoption Preference Test
+
+### Objective  
+Evaluate if procurement/vendor managers find the MVP prototype more efficient and user-friendly than their current manual or general-purpose methods for verifying vendor onboarding documents.
+
+### Setup  
+- Recruit 5–7 collaborators with procurement/operations experience (could be internal staff or trusted colleagues acting as proxies).  
+- Provide a set of simulated vendor onboarding document checklists reflecting 3 different industries (e.g., retail, manufacturing, IT services).  
+- Prepare two workflows for each participant:  
+  1. Use the MVP prototype to validate document completeness, flag missing or expired docs, and generate summary report.  
+  2. Perform the same task manually or with baseline tools (e.g., spreadsheets, PDFs).  
+
+### Measurements  
+- Time taken (minutes) to complete verification per scenario.  
+- Accuracy: number of missed or false flagged documents (simulated ground truth known).  
+- Perceived ease of use and willingness to adopt rated on a 5-point Likert scale.
+
+### Success Criteria  
+- MVP reduces average time by at least 20% compared to baseline workflows.  
+- Accuracy with MVP ≥ baseline accuracy.  
+- ≥4/5 average user ease-of-use score and adoption preference over baseline.
+
+### Stop Criteria  
+- If ≥3 participants find MVP harder or slower than baseline.  
+- If accuracy using MVP &lt; baseline in more than 1 scenario.  
+- If overall adoption score is </article></html>
