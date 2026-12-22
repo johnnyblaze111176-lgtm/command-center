@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 11 · 2026-12-22T16:43:47.376289+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 12 · 2026-12-22T23:02:32.824096+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,163 +13,198 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-J.A.R.V.I.S. · cycle 11
-### Next Evidence-Backed Step: Execute Experiment 1 — Controlled Proxy User Efficiency and Usability Test for VendorDocCheck Lite MVP
-
-**Why:**  
-Prior independent market evidence shows no direct competitors filling the lightweight local-first vendor document completeness niche. Validating that internal proxy users (procurement/vendor managers) can measurably reduce task time and errors, while rating usability highly, is the lowest-risk, high-impact next step. It delivers concrete, falsifiable evidence of user value without customer outreach or regulatory risk. This directly tests the core MVP hypothesis under controlled conditions, enabling data-driven go/no-go decisions.
+J.A.R.V.I.S. · cycle 12
+### Executive Review: Next Evidence-Backed Step for VendorDocCheck Lite MVP
 
 ---
 
-### Three Prioritized Next Actions
+#### Why This Step?
 
-1. **Prepare Simulation Test Materials**  
-   - Create 3 realistic vendor onboarding batches featuring a matrix of document types, completeness states, and hypothetical expiry dates, incorporating intentional errors/missing data.  
-   - Assemble matching manual verification checklists mimicking existing manual or spreadsheet methods used by proxies for comparison.
+Previous analysis and independent market research confirm no direct competitors currently offer a **lightweight, local-first vendor onboarding document completeness validation tool** targeted at procurement/vendor managers. Privacy, compliance, and security risks are minimal for the MVP scope, but usability and value have not yet been evidenced.  
 
-2. **Recruit and Orient Proxy Users**  
-   - Identify 5-7 internal or trusted collaborators with procurement or vendor management experience capable of simulating target user workflows.  
-   - Train proxies on the manual verification process and how to use the VendorDocCheck Lite prototype.
+Given this, the **highest-leverage next step** is to conduct a **controlled, proxy-user internal efficiency and error reduction experiment**, validating the core hypothesis:  
 
-3. **Run Timed Comparative Sessions &amp; Capture Metrics**  
-   - Conduct paired tasks: manual verification vs. VendorDocCheck Lite for each proxy user.  
-   - Record task completion time, error rates (missed/inaccurate validation), and user-rated ease-of-use (5-point Likert scale).  
-   - Collect qualitative feedback on usability, missing features, and confidence in results.
+&gt; *VendorDocCheck Lite measurably reduces the time and errors in vendor onboarding document completeness checks vs. manual/manual spreadsheet methods.*
+
+This delivers concrete, falsifiable, low-risk proof of product value without requiring live sales, customer outreach, or regulatory exposure.
+
+---
+
+### Prioritized Next Actions
+
+1. **Design and Execute Internal Efficiency &amp; Usability Test of MVP Prototype**  
+   - Recruit 5-7 internal proxy users with vendor management or procurement experience.  
+   - Prepare a controlled task set simulating standard vendor onboarding document packages with embedded completeness errors or missing items.  
+   - Measure task completion time, error rate, and collect usability metrics (e.g., SUS score).  
+   - Compare results against baseline manual method (e.g., spreadsheet or checklist).
+
+2. **Produce Detailed Test Artifacts and Null Hypothesis Definition**  
+   - Define explicit null hypotheses, e.g.:  
+     - *H0: No difference in task completion time between MVP and manual approach.*  
+     - *H0: MVP error rate is not significantly lower than manual method.*  
+   - Prepare test data fixtures representing real-world document complexities and error types.  
+   - Document test protocols clearly for reproducibility.
+
+3. **Analyze Results and Prepare Go/No-Go Criteria for External Prototype Validation**  
+   - Success criteria: average task time reduced by ≥20%, error rate reduced by ≥30%, plus overall positive usability feedback.  
+   - Stop criteria: no measurable improvement or significant usability concerns found.  
+   - Prepare a concise findings report with recommendations on MVP refinement or pivot.
 
 ---
 
 ### Unresolved Blockers
 
-- **Proxy User Availability and Qualification:** Confirmation of willing, sufficiently experienced internal proxies ready for testing and able to dedicate time without disrupting operations.  
-- **Prototype Readiness:** Ensure VendorDocCheck Lite prototype supports the basic checklist loading, marking completeness, and report export functions required for the experiment.  
-- **Simulation Realism:** Verification that simulated vendor batches reflect realistic document complexity and error patterns to produce meaningful results.
+- **Customer Willingness to Pay Unknown:** No independent price validation yet; may require parallel research later to ensure commercial viability beyond MVP proof.  
+- **Unit Economics Negative Under Current Model:** CAC exceeds license price; external launch on hold until market-fit confirmed and cost rationalized.  
+- **No Live Customer Validation Possible Now:** Limits ability to validate value outside proxy users, restricting evidence strength to internal testing only.  
+- **Limited Prototype Fidelity:** MVP must be stable enough to fairly represent time/error improvements, else results may be confounded by unrelated UI or reliability issues.
 
 ---
 
-### Concrete Deliverable Due Next
+### Summary
 
-**&quot;Controlled Proxy User Efficiency and Usability Experiment Plan and Materials&quot;**
+**Concrete Deliverable:**  
+A comprehensive internal usability and efficiency test report for VendorDocCheck Lite MVP, including null hypothesis, test data fixtures, test methodology, quantitative results against baseline, and actionable final recommendations.
 
-- Detailed test protocol outlining tasks, timing, metrics captured, and stop criteria for immediate technician/operator use.  
-- Fully developed simulation datasets with annotated errors and checklist templates.  
-- Proxy user recruitment and training guide.  
-- VendorDocCheck Lite MVP build ready for controlled use.
+This step is low-risk (no regulatory, privacy, or financial exposure), provides directly measurable evidence of core value, and sets a data-driven foundation for deciding whether and how to proceed toward external validation or product iteration.
 
-This deliverable enables immediate experiment execution yielding measurable, evidentiary outcomes essential for validating the product concept at minimal risk and cost.
-
-FORGE · cycle 11
-# Concrete MVP Specification: Local-First Vendor Onboarding Document Completeness Validator (VendorDocCheck Lite)
+LEDGER · cycle 12
+# Unit Economics Model for VendorDocCheck Lite (Local-First Vendor Onboarding Document Completeness Validator)
 
 ---
 
-## 1. Product Overview  
-**Name:** VendorDocCheck Lite  
-**Scope:** A lightweight, local-first web application for procurement and vendor managers to quickly validate the completeness and currency of vendor onboarding documentation against customizable checklists.  
-**Differentiator:** No cloud upload, fully offline, low support burden, local data storage only, easy checklist customization for diverse industries - filling a niche unmet by existing compliance-heavy platforms.  
-**Purpose:** Reduce manual error, save time and boost confidence in vendor document completeness validation without complex integrations or regulatory claims.
+## 1. ASSUMPTIONS
+- **Target customers:** Mid-size B2B firms (20-200 employees) with procurement/vendor management roles.
+- **Pricing model:** One-time license fee of $100 per seat/install (hypothetical, no external price validation).
+- **User base adoption rate:** Conservative early adoption assumed at 1–5 licenses sold per month at launch.
+- **Acquisition channel:** Direct sales to internal networks, low-touch digital advertising targeting procurement managers (small budget).
+- **Customer acquisition cost (CAC):** Assumed $150 per acquired seat/user, including marketing and minimal sales effort.
+- **Operating cost components:**
+  - Development &amp; maintenance amortized monthly: $2,000 (low complexity local-first web app).
+  - Minimal customer support (email-based, 2 hours/week at $25/hr): $200/month.
+  - Hosting/infra (static/local app, minimal backend): $100/month.
+- **Churn / renewal:** None for one-time license model.
+- **Revenue recognition:** At point of sale (one-time).
+- **No external payment gateway fees included; assumed standard Stripe 2.9% + $0.30 fee implicit.
+- **No refund or chargeback impacts modeled.**
 
 ---
 
-## 2. User Stories  
+## 2. SCENARIOS
 
-- **As a procurement officer**, I want to quickly load a vendor’s submitted document checklist and mark completeness, so I can efficiently track onboarding status without paper-based error.  
-- **As a vendor manager**, I want to customize document requirements (e.g., W9, insurance certificate expiration dates) so the tool fits my industry’s unique needs.  
-- **As an operations manager**, I want a local tool that does not require internet access or uploading sensitive files, preserving privacy and security.  
-- **As a compliance auditor**, I want to export a simple report of checked documents and expiration alerts to support internal audit processes.  
-
----
-
-## 3. Data Model  
-
-| Entity                | Attributes                                       | Comments                           |
-|-----------------------|------------------------------------------------|----------------------------------|
-| Vendor                | vendor_id (UUID), name, onboarding_date         | Basic vendor profile              |
-| DocumentType          | doc_type_id (UUID), name, required (bool), expiry_required (bool) | Defines each document type       |
-| VendorDocument        | vendor_id, doc_type_id, received_date, expiry_date (optional), status (pending/complete/expired) | Documents uploaded/validated    |
-| Checklist             | checklist_id (UUID), name, description          | Custom checklist entity           |
-| ChecklistItem         | checklist_id, doc_type_id                        | Document types included in checklist |
-| UserSettings          | user_id, preferred_checklist_id                  | User personalizations             |
-
-- All data stored locally in browser IndexedDB or localStorage for offline use.
+| Scenario               | Sales/month | CAC/seat ($) | Monthly Revenue | Monthly CAC Total | M&amp;O Monthly Cost | Net Monthly Contribution |
+|------------------------|-------------|--------------|-----------------|-------------------|------------------|--------------------------|
+| Pessimistic            | 1           | 150          | 100             | 150               | 2,300            | -2,350                   |
+| Base (Expected)        | 3           | 150          | 300             | 450               | 2,300            | -2,450                   |
+| Optimistic             | 5           | 150          | 500             | 750               | 2,300            | -2,550                   |
 
 ---
 
-## 4. Quality Assurance Plan  
+## 3. BREAK-EVEN ANALYSIS
 
-- **Unit Tests:** Validate checklist upload/import, document marking logic, expiry detection, and report export  
-- **Integration Tests:** Simulate end-to-end onboarding scenario with dummy vendor document data  
-- **Usability Tests:** Internal proxy users perform predefined document checks comparing manual vs. tool usage  
-- **Accessibility Checks:** WCAG AA compliance for web UI  
-- **Performance Scope:** Responsive offline use even with 100+ checklist items per vendor  
+- **Break-even volume calculation:**
 
----
+  Let:
 
-## 5. Security Considerations  
+  - \( P = $100 \) (price per seat)
+  - \( CAC = $150 \) (per seat)
+  - \( Fixed\ Costs = 2,300 \) per month (development + ops)
+  - \( Contribution = P - CAC = -50 \) per seat (loss per seat; must consider CAC upfront)
 
-- No network access or cloud connectivity by default (fully offline)  
-- Data stored only locally in user browser or device filesystem  
-- Document files not uploaded or transmitted externally, only metadata managed  
-- Encrypted local storage considered optional for future phases (outside MVP)  
-- Minimal user access scope; no authentication required in MVP (single user assumed)  
+  Since acquisition cost exceeds price, break-even on initial sales impossible without adjusting CAC or increasing price. To break even on monthly ops alone (ignoring CAC), revenue must cover fixed costs:
 
----
+  \[
+  Sales \times 100 = 2300 \implies Sales = 23
+  \]
 
-## 6. Delivery Approach  
+- **Adjust CAC or Price Hypothesis:**
 
-- Delivered as a static HTML5/JS/CSS bundle installable/run from any modern desktop browser  
-- Optional downloadable package (electron wrapper) considered after MVP phase based on internal feedback  
-- Documentation: user guide with checklist customization instructions and export usage  
-- Internal demo and test scripts to simulate vendor onboarding runs for validation experiments  
+  - To break even with current pricing including CAC, either reduce CAC substantially or raise price &gt; $150.
+  - Alternatively, shift to subscription for recurring revenue or reduce operating costs.
 
 ---
 
-## 7. Minimal Implementation Plan (4 Weeks)  
+## 4. OPERATING COST DETAILS
 
-| Week | Deliverable                                    | Activity Summary                                   | Success Criteria                                | Stop Rule                                  |
-|-------|-----------------------------------------------|---------------------------------------------------|-------------------------------------------------|--------------------------------------------|
-| 1     | Data Model and UI Design                       | Define data schema, checklist formats; design simple UI for checklists and document marking | Data model consistent with requirements; UI mockups approved | If UI too complex to implement offline, pivot or hold |
-| 2     | Core Offline Web App Prototype                 | Implement checklist load/edit, vendor document states, marking and validation logic | Checklist import and document marking works locally with state persistence | If persistence or local storage fails, defer |
-| 3     | Basic Export and Report Feature + QA           | Add PDF/CSV export of checklist status; run unit &amp; integration tests | Export files generated correctly; 90%+ passed tests | If export unstable or inaccurate, defer |
-| 4     | Internal Simulation Test Setup + Documentation  | Prepare simulated onboarding scenarios and proxy users instructions | Complete internal simulation plan; proxy users ready for experiment | If no proxy users recruited, stop and re-plan |
-
----
-
-## 8. Verification Steps and Success Metrics  
-
-- Running internal manual vs. MVP tasks shows at least 20% time saved or 30% fewer errors in document completeness validation.  
-- Checklist customization handled within 15 minutes by proxy users without developer assistance.  
-- No critical bugs or data loss in offline use over 3-day internal trial.  
-- Exported report files open correctly on common platforms (Excel, Acrobat Reader).  
+| Item                   | Monthly Cost | Notes                                  |
+|------------------------|--------------|----------------------------------------|
+| Development &amp; Maintenance| $2,000       | Part-time dev amortization, bug fixes |
+| Support (2 hrs/week)    | $200         | Email-based user support               |
+| Hosting / Infra        | $100         | Minimal backend, lightweight app       |
+| Marketing &amp; Sales      | Variable (part of CAC) | Included indirectly, not monthly fixed |
 
 ---
 
-## Summary  
+## 5. ACQUISITION COST DETAILS (CAC)
 
-VendorDocCheck Lite is a narrowly scoped, low-risk, evidence-backed MVP to address a documented niche: manual inefficiency and error in vendor onboarding document completeness checking, with no direct competitors offering local-first, offline, easily customizable tools. Its lean architecture and explicit internal validation plan allow measurable proof-of-value without sensitive data or regulatory complexity. Forward path pivots or scaling decisions depend on simulation experiment outcomes.
-
----
-
-If requested, next step detailed artifacts can be produced: UI wireframes, data schema JSON, test data samples, and proxy user scripts.
-
-MERCURY · cycle 11
-### Two Ethical Organic Validation Experiments for VendorDocCheck Lite MVP
+- Ad spend + content creation + low-touch sales outreach assumed to total $150 per acquired paying user.
+- CAC includes effort cost, ad spend, and payment gateway fees.
+- No channel or partner cost-share included.
 
 ---
 
-## Experiment 1: Controlled Proxy User Efficiency and Usability Test
+## 6. FORECAST CONFIDENCE
 
-### Objective  
-Assess whether procurement or vendor operations proxies find VendorDocCheck Lite (VDCL) faster, less error-prone, and more user-friendly than their current manual/vendor onboarding document completeness verification processes.
+| Factor                   | Confidence Level | Notes                                            |
+|--------------------------|------------------|--------------------------------------------------|
+| Pricing model            | LOW              | No validated market willingness to pay known     |
+| Sales velocity assumption| LOW-MEDIUM       | Early sales estimates based on minimal proxies   |
+| CAC estimate             | LOW              | Marketing costs untested, proxy assumption       |
+| Operating costs          | MEDIUM           | Internal development &amp; support fairly defined    |
+| Customer retention       | NOT APPLICABLE   | One-time license model                            |
+| Market competition impact | HIGH             | No direct competitor currently identified under same scope |
 
-### Buyer Segment  
-Internal proxy users with procurement, vendor management, or operations experience (5–7 participants with basic familiarity with vendor docs).
 
-### Channel Fit  
-Internal recruitment via email or direct invite within the organization or trusted collaborators network; no external outreach.
+---
 
-### Setup  
-- Prepare 3 simulated vendor onboarding batches with diverse document types and expiry scenarios matching common vendor profiles.  
-- Prepare matching manual checklist templates currently used or general-purpose spreadsheets.  
-- Provide VDCL prototype with standard checklist configured.  
-- Run timed sessions with each proxy user:  
-  1. Manual verification against man</article></html>
+## 7. RECOMMENDED NEXT LOW-RISK IMPLEMENTABLE STEP
+
+- **Build and internally test VendorDocCheck Lite MVP with proxy users:**
+  - Target: Internal procurement staff or trusted collaborators simulate vendor document checks.
+  - Measure: Time savings, error reduction, and usability ratings vs manual checklists.
+  - Validate: Whether the product adds clear efficiency value as hypothesized before external launch.
+- **No customer acquisition spend at this stage** — only internal pilots.
+- **Stop Rule:** If proxies do not show ≥20% time/error reduction, abort or pivot.
+- **Success Criterion:** Demonstrable efficiency gains and strong usability rating establish foundation for refined pricing and CAC testing in next phase.
+
+---
+
+# Summary
+
+| Metric                          | Value / Range |
+|--------------------------------|---------------|
+| Price per license (assumed)     | $100          |
+| CAC per acquired user (assumed) | $150          |
+| Fixed monthly operating costs   | $2,300        |
+| Break-even sales volume (ignoring CAC) | 23 seats/month  |
+| Break-even sales volume (with CAC) | Not feasible at current pricing |
+| Forecast confidence            | Low to medium |
+| Next step                      | Internal proxy usability &amp; efficiency test (no
+
+SENTINEL · cycle 12
+### Audit Summary: Local-First Vendor Onboarding Document Completeness Validator MVP (&quot;VendorDocCheck Lite&quot;)
+
+---
+
+#### 1. Privacy, Compliance &amp; Security
+
+- **Privacy:**  
+  - Data processed is vendor onboarding documents (W9s, certificates). No regulated health or tax data handling.  
+  - Local-first architecture avoids cloud data storage, reducing persistent data breach risk.  
+  - No external contact or checkout integrated at prototype stage, minimizing exposure.  
+
+- **Compliance:**  
+  - Tool checks completeness only; does not provide regulated advice or compliance certification—avoids regulated advice traps.  
+  - No automatic regulatory filing or calendar automation to avoid oversight of specialist compliance risks.  
+  - No PII or sensitive customer data introduced or stored that triggers GDPR/CCPA risk beyond normal business controls.  
+
+- **Security:**  
+  - Local-first reduces remote attack surface (unless web app with backend introduced).  
+  - Minimal feature scope means small attack vector if implemented cleanly.  
+  - Recommend code audit for injection, file handling safety before wider use.  
+
+**Verdict:** No critical privacy/compliance/security blockers at MVP proof-of-concept stage. **Go**, conditional on secure coding practices.
+
+---
+
+#### 2. F</article></html>
