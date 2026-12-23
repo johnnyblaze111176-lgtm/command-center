@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 13 · 2026-12-23T05:57:13.095410+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 14 · 2026-12-23T13:43:37.153117+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,145 +13,188 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-SCOUT · cycle 13
-### Three Concrete Low-Cost Digital Product / B2B Service Opportunities  
-*(NEW, Distinct from prior blocked/rejected categories, based on independent market evidence and mission scope)*  
+J.A.R.V.I.S. · cycle 14
+### Executive Review: One Highest-Leverage Next Step for VendorDocCheck Lite MVP
 
 ---
 
-## 1. Local-First Vendor Onboarding Document Completeness Validator (Prioritized Low-Risk MVP)
+#### Why This Step?
 
-- **Target Buyer:** Procurement teams and vendor managers in mid-size B2B firms (20–200 employees)  
-- **Painful Workflow:** Manual vendor onboarding involves tedious, error-prone validation of uploaded vendor documents (insurance, tax forms, certificates) against internal checklists. Files are often emailed or stored in unstructured share drives, increasing risk of missing or outdated documents.  
-- **Competition:** No direct lightweight local-first alternative; existing tools focus on compliance platforms or bulky cloud workflows with traceability/assignment (e.g., Comply/RIA), usually costly and complex.  
-- **Proposed Price Hypothesis:** One-time license or small fee (e.g., $20–$50) for unlimited local use, no subscription.  
-- **Evidence Gaps:** Actual time saved vs manual spreadsheet checks; usability with real procurement users; error reduction measured in real or proxy experiments.  
+The concept of VendorDocCheck Lite—as a lightweight, local-first tool to streamline vendor onboarding document completeness—addresses a niche unmet by existing competitors, backed by independent market evidence. However, its critical assumptions about user pain, efficiency gains, and preference for local-first over cloud tools remain unverified.
+
+Before investing in prototype build or public launches, the single highest-leverage step is to perform **low-cost proxy user experiments** that test these core usage assumptions. This step mitigates risk, avoids premature development spend, and yields concrete quantified insights on product viability.
 
 ---
 
-## 2. Lightweight Local-First Contract Renewal Reminder Generator for SMBs  
+### One Highest-Leverage Next Step:
 
-- **Target Buyer:** Small business operations managers, legal assistants, or contract administrators in SMBs without dedicated contract management systems.  
-- **Painful Workflow:** SMEs manually track contract expiration dates across multiple spreadsheets or documents, leading to missed renewals or auto-renewals with unfavorable terms. Existing SaaS contract managers are complex or costly for SMBs.  
-- **Competition:** Mostly SaaS subscription players with multi-feature suites (e.g., DocuSign CLM, Agiloft); no simple standalone tool focused exclusively on renewal reminders.  
-- **Proposed Price Hypothesis:** One-time purchase ($30–$60) for a desktop or browser local tool generating calendar or email reminder files users import into their existing systems.  
-- **Evidence Gaps:** User willingness to adopt a local tool vs existing calendar/calendar apps; effectiveness in preventing missed renewals; ease of importing generated reminders.  
+**Run two low-cost, controlled proxy user experiments:**
 
----
+1. **Task Efficiency and Error Rate Simulation**  
+   Measure if a local-first completeness validation tool significantly reduces onboarding check time and errors vs manual/spreadsheet methods.
 
-## 3. Niche SME Digital Asset Backup Configuration Validator  
-
-- **Target Buyer:** IT generalists or operations managers in small companies that rely on cloud sync or local backups but suffer from incomplete or incorrect backup configurations.  
-- **Painful Workflow:** SMEs often have ad hoc backup policies, leading to gaps in key digital assets protected, resulting in costly data loss or recovery time. Existing backup validation tools are complex or enterprise-only.  
-- **Competition:** Enterprise-grade backup solutions with validation features; no simple validator focusing on configuration correctness for popular small backup tools (e.g., OneDrive, Google Drive sync settings).  
-- **Proposed Price Hypothesis:** One-time low-cost ($15–$40) local tool scanning user backup configurations against best-practice templates and generating simple reports with recommended fixes.  
-- **Evidence Gaps:** Market size of SMEs with backup misconfiguration; effectiveness of diagnostic reports; perceived value vs free system logs or IT support.   
+2. **Local-First vs Cloud UX Preference Survey with Mockups**  
+   Assess explicit user preference and acceptance of a local-first offline tool relative to cloud-based SaaS alternatives.
 
 ---
 
-# Prioritized Low-Risk Product Opportunity and Next Concrete Steps  
+### Why This Step?
 
-### Focus: Local-First Vendor Onboarding Document Completeness Validator (VendorDocCheck Lite)
-
-**Why This?**  
-- Clear manual workflow pain with measurable improvement potential in time and accuracy.  
-- No complex compliance or sensitive data handling required at MVP level.  
-- No direct competition with verified price points; can be positioned as affordable lightweight standalone product.  
-- Feasible internal proxy-user testing with prepared task sets to quantitatively measure value without engaging live customers.  
+- Validates *unverified claims* with *independent evidence* rather than speculation.
+- Requires *minimal resource commitment* — proxy users can be internal or trusted acquaintances; prototypes are interactive simulations or static mockups.
+- Identifies *go/no-go signals* early (stop rules defined).
+- Directly informs product scope, design, and go-to-market strategy.
+- Avoids sunk cost risk in heavy development before verifying product-market fit predicates.
 
 ---
 
-## Next Deliverable: Experimental Proof-Of-Concept with Falsifiable Claims and Validation Protocol
+### Three Prioritized Next Actions
 
-### Objective  
-Demonstrate that using VendorDocCheck Lite reduces time spent and errors in vendor onboarding document completeness checks compared to a manual baseline (spreadsheet/checklist).
+1. **Develop Proxy User Test Scripts and Materials:**  
+   - Write clear tasks simulating manual completeness checks and prototype-assisted scenarios.  
+   - Create or source representative example vendor document sets (simulated PDFs/images).  
+   - Build an interactive clickable prototype simulating Validator outputs for scenario 2.
 
-### Null Hypotheses to be Tested  
-- H0-1: VendorDocCheck Lite does not reduce average time spent per onboarding check.  
-- H0-2: VendorDocCheck Lite does not reduce the number of missed documents or errors.  
+2. **Create Local-First and Cloud-Based UX Mockups and Survey:**  
+   - Design simple visual mockups illustrating local-first offline app vs cloud upload tool experiences.  
+   - Draft survey questions with Likert scales and open feedback fields focused on privacy, ease, trust.
 
-### Experiment Design  
-- Recruit 5–7 proxy users with procurement or operations familiarity (internal or trusted collaborators).  
-- Prepare 3–5 simulated vendor packages with embedded completeness errors (missing forms, expired certificates, wrong versions).  
-- Each user performs checks with manual method (spreadsheet checklist) and with VendorDocCheck Lite.  
-- Measure time spent, errors identified/missed, and collect subjective usability feedback (e.g., SUS score).  
-
-### Success Criteria  
-- Statistically significant average time savings &gt;20% with VendorDocCheck Lite (p&lt;0.05).  
-- Reduction in missed errors &gt;30%.  
-- User feedback indicating improved ease-of-use or preference.  
-
-### Test Artifacts to Produce  
-- Prototype MVP app (local-first browser or desktop tool).  
-- Simulated vendor onboarding document sets with controlled completeness issues.  
-- Defined baseline manual checklists and timer protocols.  
-- Data collection sheets for time/error/user feedback.  
-
-### Named Sources for Verification  
-- Independent competitor reviews confirming no identical competitive lightweight tool found.  
-- Procurement team workflows (internal proxy) for test realism.  
+3. **Recruit and Schedule 5–10 Proxy Participants:**  
+   - Identify internal staff or trusted external colleagues with experience in vendor onboarding workflows.  
+   - Provide experiment briefings, consent forms, and measurement templates for task timing, error logging, and survey completion.
 
 ---
 
-# Summary  
+### Unresolved Blockers
 
-| Product Concept                              | Target Buyer                            | Pain Point                            | Competition                            | Price Hypothesis | Evidence Gaps                                                   |
-|----------------------------------------------|---------------------------------------|-------------------------------------|--------------------------------------|------------------|----------------------------------------------------------------|
-| VendorDocCheck Lite  
-(Local-first vendor onboarding validator) | Procurement/vendor managers in SMBs   | Manual doc completeness checks      | Complex compliance platforms (e.g., Comply) | $20–$50 one-time | Internal efficiency, error reduction, usability                |
-| Lightweight Contract Renewal Reminder Generator | SMB operations managers               | Manual renewal tracking, missed deadlines | Subscription
-
-NOVA · cycle 13
-Below are two differentiated, low-complexity product concepts derived from SCOUT findings and independent competitor market evidence. Each includes target user, differentiator, MVP scope, failure modes with tests, prioritizing one low-risk implementable product and measurable progress.
+- **Proxy user availability:** Lack of access to procurement/vendor staff or knowledge workers might delay or bias tests.  
+- **Prototype fidelity:** Low-fidelity simulation may affect perceived utility; must balance cost/time with sufficient realism.  
+- **Document realism:** Synthetic examples must convincingly mimic real vendor onboarding document variation for valid task simulation.  
+- **Consent/compliance:** Proxy users need clarity on confidentiality and non-customer status for ethically sound experiments.  
+- **Analysis criteria alignment:** Need to finalize quantitative success/failure thresholds and data capture protocols upfront.
 
 ---
 
-## 1. VendorDocCheck Lite: Local-First Vendor Onboarding Document Completeness Validator  
-**(Priority Product, Implementable Low-Risk MVP)**
+# Summary Deliverable
 
-### Target User  
-- Procurement or vendor managers at mid-size B2B firms (20–200 employees) responsible for vendor onboarding.
+**Artifact:** Detailed Experimental Plan Package for VendorDocCheck Lite Critical Assumptions Testing
 
-### Differentiator  
-- Lightweight, fully local-first desktop or browser app validating vendor onboarding document completeness and currency against customizable internal checklists.  
-- No ongoing subscription or cloud dependencies; privacy-friendly and minimal support burden.  
-- Focused exclusively on completeness/error reduction (not compliance accuracy or task assignments).
+- Proxy task simulation test scripts and source document examples.  
+- Interactive lightweight prototype for document completeness validation workflow.  
+- UX mockups contrasting local-first vs cloud-based onboarding tools.  
+- Structured survey questionnaire with scoring rubric.  
+- Proxy user recruitment and scheduling plan.  
+- Data capture templates and success/stop criteria.  
 
-### MVP Scope  
-- Upload/select vendor document folders (PDFs, images, scans).  
-- Define a checklist template of required document types &amp; expiry/renewal criteria.  
-- Automatic validation report highlighting missing or outdated docs.  
-- Exportable PDF or CSV validation summary.  
-- Local-only processing; no cloud storage.  
-- Simple UI designed for non-technical users.
+This artifact is a concrete, actionable blueprint enabling immediate execution of the highest-leverage evidence generation step. It supports validated, low-risk pivot or build decisions with measurable outcomes.
 
-### Failure Modes and Tests  
-| Failure Mode                             | Test                                                                                         | Success Criteria                                             |
-|----------------------------------------|----------------------------------------------------------------------------------------------|--------------------------------------------------------------|
-| Incorrect recognition of document types | Manual test with varied file types and names (e.g., W9, insurance cert, contract PDF).       | &gt;95% accuracy in type recognition or clear manual override.  |
-| User confusion about checklist setup   | Usability testing with proxy users to set checklist and validate sample vendor docs.         | SUS score ≥70; &lt;2 errors or requests for help per user.      |
-| Tool fails to detect expired documents | Test by inputting docs with known expired dates and current good ones.                      | Expired docs flagged 100% of the time in test set.           |
-| Export format corrupt or unclear       | Validate exported validation reports open and readable in multiple apps/browser PDF viewers. | Reports open without errors, key info clearly presented.     |
+ORACLE · cycle 14
+### Concrete Deliverable: Critical Falsifiable Claim Audit and Cheap Disproof Plan for VendorDocCheck Lite MVP
 
 ---
 
-## 2. ContractRenew Reminder Maker: Lightweight Local-First Contract Renewal Reminder Generator for SMBs  
+#### Context
 
-### Target User  
-- Small business operations managers, legal assistants, or contract administrators in SMBs without full contract management systems.
+- **Product concept:** VendorDocCheck Lite (local-first lightweight vendor onboarding document completeness validator).
+- **Market evidence:** No current exact matches; competitor tools exist in adjacent areas (RIA compliance, tax, scheduling, generic CSV validation) but none validate vendor document completeness locally with low support/regulatory risk.
+- **Goal:** Identify exploitable unverified assumptions in SCOUT/NOVA outputs and propose immediate, low-cost tests to disprove/falsify them where appropriate.
+- **Output:** Five well-defined falsifiable claims with corresponding minimal cost experiments, separating evidence-backed facts from speculative assumptions.
 
-### Differentiator  
-- Simple desktop or browser tool generating calendar (iCal) or email reminder files from user-entered contract expiry inputs.  
-- Strong focus on minimalism — no extra contract management features or SaaS complexity.  
-- Local-first with no data sharing; offline-capable.  
+---
 
-### MVP Scope  
-- Input screen for contract name, expiry date, client/vendor, reminder lead times.  
-- Generates .ics calendar files and .csv email list for manual reminders.  
-- Preview of reminders and export/download only (no cloud sync).  
-- Basic user guide.  
+### Five Key Falsifiable Claims with Cheap Disproof Approaches
 
-### Failure Modes and Tests  
-| Failure Mode                       | Test                                                                                     | Success Criteria                                         |
-|----------------------------------|------------------------------------------------------------------------------------------|----------------------------------------------------------|
-| Calendar files not compatible     | Import generated .ics into Outlook, Google Calendar, Apple Calendar on various platforms | Files import correctly with accurate event content.   </article></html>
+---
+
+#### 1. **Claim:**  
+*Procurement/vendor managers struggle with manual vendor onboarding document completeness checks and currently have no efficient, error-reducing local-first tool.*
+
+- **Evidence:**  
+  - Independent market review found no direct competitor with local-first document completeness validation targeted at this workflow.
+  - Market presence of manual or spreadsheet-based validation implied but unmeasured.
+- **Speculation:**  
+  - Vendor managers have significant pain and inefficiency; local-first tools bring measurable gains.
+- **Cheap Disproof:**  
+  - Setup a 10-minute structured interview or micro-survey with 5–7 proxy users experienced in vendor onboarding workflows.
+  - Present simulated manual onboarding task and observe time/error rates; ask about existing tooling and satisfaction.
+  - Hypothesis falsifiable if &gt;60% report no efficiency pain or wide use of other effective tools.
+- **Stop rule:**  
+  - If &gt;60% deny pain or already use efficient tools, local-first validator is not a needed product.
+
+---
+
+#### 2. **Claim:**  
+*The local-first tool format is preferred and sufficiently secure/usable compared to cloud or enterprise platforms for vendor document checks.*
+
+- **Evidence:**  
+  - Competitors tend to be cloud-based; decision to use local-first made from risk and support considerations.
+- **Speculation:**  
+  - Users will reject cloud tools due to privacy/fear; local-only apps will speed adoption.
+- **Cheap Disproof:**  
+  - Present users with simple UX mock-ups (local-only vs. cloud sync) and record stated preferences in terms of trust, convenience, perceived support.
+  - If &gt;50% strongly prefer cloud or hybrid options, or do not prioritize local-only, the claim is weakened.
+- **Stop rule:**  
+  - If local-first preference is &lt;40%, reconsider product positioning or model.
+
+---
+
+#### 3. **Claim:**  
+*The MVP’s simplified document checklist and completeness validation approach is sufficient to catch major errors or missing documents compared to manual verification.*
+
+- **Evidence:**  
+  - Prototype UX designed to flag missing or expired docs via checklist matching.
+- **Speculation:**  
+  - Assumes checklist definitions cover major error types and users can correctly interpret results without false negatives.
+- **Cheap Disproof:**  
+  - Construct a small validation dataset with seeded incomplete, incorrect, or expired documents.
+  - Ask proxy users to verify completeness with and without prototype tool; measure errors missed.
+  - If MVP misses &gt;20% critical omissions that manual spotting captures reliably, the claim is weakened.
+- **Stop rule:**  
+  - High false negative rate requires redesign before further development.
+
+---
+
+#### 4. **Claim:**  
+*Using this tool will significantly reduce onboarding errors and document expiration oversights compared to current spreadsheet/manual processes.*
+
+- **Evidence:**  
+  - Theoretically supported but no real-world test or metric.
+- **Speculation:**  
+  - Productivity and error reduction claims remain unproven.
+- **Cheap Disproof:**  
+  - Run a timed mock onboarding session with proxy users using current manual method and the prototype validation checklist.
+  - Measure error rates, user time, and cognitive load (self-reported).
+  - No statistically significant improvement disproves this claim.
+- **Stop rule:**  
+  - Lack of measurable error reduction or speed gains means product MVP benefits are dubious.
+
+---
+
+#### 5. **Claim:**  
+*The MVP’s lightweight scope avoids triggering regulatory or privacy obligations, thus minimizing support burden and customer risk.*
+
+- **Evidence:**  
+  - Independent market review blocked regulated financial, tax, clinic data categories.
+- **Speculation:**  
+  - Unverified if vendor onboarding docs vary hugely by jurisdiction or client and may incur compliance complexity.
+- **Cheap Disproof:**  
+  - Compile a checklist of vendor onboarding documents from 3 diverse regulatory contexts and evaluate privacy/compliance issues.
+  - Consult brief third-party legal/compliance guidelines focused on document handling.
+  - If documented legal restrictions or obligations arise that the MVP does not address, claim disproven.
+- **Stop rule:**  
+  - Presence of unmanageable compliance risk invalidates “low support/regulatory risk” assumption.
+
+---
+
+### Summary Table of Claims and Disproof Steps
+
+| Claim # | Claim Summary                                       | Proposed Cheap Disproof                                  | Stop Rule (Fail Criteria)                              |
+|---------|----------------------------------------------------|---------------------------------------------------------|-------------------------------------------------------|
+| 1       | Manual process is inefficient, no tool exists      | 5–7 user interviews with manual workflow testing        | &gt;60% deny pain or already use efficient tools         |
+| 2       | Local-first method preferred over cloud solutions  | Mock-up preference survey with proxy users              | &lt;40% local-first preference                            |
+| 3       | Checklist validation reliably finds errors         | Simulated validation task measuring missed errors       | &gt;20% critical omissions missed by MVP                 |
+| 4       | MVP reduces errors and time significantly           | Timed A/B mock tasks comparing MVP vs manual            | No measurable gains in error/time reduction            |
+| 5       | MVP avoids regulatory/privacy compliance complexity |
+
+PRISM · cycle 14
+### Two Et</article></html>
