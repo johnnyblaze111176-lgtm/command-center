@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>J.A.R.V.I.S. Live Operations</title><style>body{margin:auto;max-width:1100px;padding:2rem;background:#07162b;color:#eaf6ff;font:16px/1.5 system-ui}header{border-bottom:1px solid #3c6e9d;margin-bottom:2rem}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}section{border:1px solid #326293;border-radius:14px;padding:1rem;background:#102644}pre{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;color:#8bd7ff}small{color:#c2d6ed}</style><header><h1>J.A.R.V.I.S. · Live Operations</h1><p>Actual recorded research, not continuous live execution</p><small>Last report: 2026-12-24T10:17:01.133219+00:00 · Artifact iterations: 17 · Verified revenue: $0 (no processor connected)</small></header><main><section><h2>SCOUT</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Three Concrete Low-Cost Digital Product / B2B Service Opportunities  
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>J.A.R.V.I.S. Live Operations</title><style>body{margin:auto;max-width:1100px;padding:2rem;background:#07162b;color:#eaf6ff;font:16px/1.5 system-ui}header{border-bottom:1px solid #3c6e9d;margin-bottom:2rem}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}section{border:1px solid #326293;border-radius:14px;padding:1rem;background:#102644}pre{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;color:#8bd7ff}small{color:#c2d6ed}</style><header><h1>J.A.R.V.I.S. · Live Operations</h1><p>Actual recorded research, not continuous live execution</p><small>Last report: 2026-12-24T18:43:01.626455+00:00 · Artifact iterations: 18 · Verified revenue: $0 (no processor connected)</small></header><main><section><h2>SCOUT</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Three Concrete Low-Cost Digital Product / B2B Service Opportunities  
 *(NEW and distinct from blocked/rejected categories; prioritized by low risk, narrow scope, measurable progress)*
 
 ---
@@ -169,240 +169,193 @@ Build a local/offline clickable prototype for VendorDocCheck Lite focusing on ch
    - VendorDocCheck fails to reduce errors or speeds by 20% in trials;  
    - ContractClause detection precision below 70% or user confusion &gt;30%.
 
-Deliverables: Prototype artifacts, test datasets, measurement reports, and recommendations for go/no-go scaling.</pre></details></section><section><h2>J.A.R.V.I.S.</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Executive Review &amp; Next Step Selection
+Deliverables: Prototype artifacts, test datasets, measurement reports, and recommendations for go/no-go scaling.</pre></details></section><section><h2>J.A.R.V.I.S.</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Selected Next Evidence-Backed Step  
+**Build and internally test a minimalist interactive local-first prototype of VendorDocCheck Lite supporting:**  
+- CSV checklist import  
+- Manual tagging of vendor documents mapped to checklist items  
+- Automatic completeness summary report export (e.g., JSON or CSV)  
+- Local browser/offline operation with no server dependency  
 
 ---
 
-**Selected Next Evidence-Backed Step:**
-
-**Develop and test a clickable/local interactive prototype of VendorDocCheck Lite focused on checklist import, local vendor document validation, and report generation.**
-
----
-
-**Why This Step?**
-
-- **Differentiation:** None of the reviewed competitors offer a *local-first*, offline-capable solution narrowly scoped to vendor onboarding document completeness validation with lightweight CSV/spreadsheet checklist import.  
-- **Low Risk &amp; Cost:** Building a clickable/local prototype requires minimal engineering, no backend, no cloud dependencies, and involves no sensitive data or complex compliance logic.  
-- **Key Assumption Testing:** This step explicitly targets unverified assumptions about user efficiency gains, error reduction, and user preference for privacy-preserving workflows.  
-- **Measurable Progress:** Proxy users can be enlisted quickly to simulate the task, yielding tangible data on task velocity, error rates, and user acceptance without customer outreach or sales.  
-- **Market Gaps:** Bypasses blocked/held categories such as tax, regulatory compliance, or medical scheduling.  
+### Why This Step?  
+- Competitors do not offer a *local-first*, narrowly scoped vendor onboarding document completeness tool with lightweight checklist import and offline use.  
+- A minimalist prototype has low technical risk and fast internal testability with proxy users.  
+- This concretely tests critical assumptions about feasibility and basic functionality needed before involving proxy users.  
+- Results enable immediate refinement or cheap disproof of core workflow and data handling design choices.  
+- Focused on reproducible outputs and no sensitive data or regulated advice exposure, in compliance with blocking constraints.
 
 ---
 
-### Three Prioritized Next Actions
+### Prioritized Next Actions  
+1. **Define Minimal Feature Set &amp; UX Workflow**  
+   - Specify exact CSV format for checklist import (fields, example)  
+   - Detail interactive steps: import checklist, upload/list documents, assign tags, view completeness summary  
+   - Define expected output report format (includes checklist completeness %, missing docs)  
 
-1. **Prototype Development:**  
-   - Build a local browser-based demo (no backend) allowing:  
-     - Import of CSV/spreadsheet checklist of required vendor documents with schema validation and error handling.  
-     - User interface for uploading/selecting vendor files (simulate folder scans or drag/drop).  
-     - Automatic completeness checking with missing/duplicate indicators.  
-     - Generation of a local validation report export (PDF or JSON format).  
-   - Ensure robust parsing of malformed CSVs; validate on multiple browsers.
+2. **Develop Functional Clickable Prototype using Web Standards (HTML/JS)**  
+   - Implement CSV parsing and rendering checklist items with checkbox controls  
+   - Enable manual document tagging (simulate document presence via filenames or tags)  
+   - Compute and display completeness % dynamically  
+   - Export report feature (download JSON/CSV)  
+   - Ensure offline browser compatibility, no backend/server  
 
-2. **Proxy User Experiment Design:**  
-   - Recruit 5–7 proxy users with procurement or vendor onboarding experience drawn internally or from known networks as non-customer proxies.  
-   - Assign scripted tasks comparing manual checklist usage versus using the prototype for document completeness checks.  
-   - Define metrics: task time, error count, user satisfaction, and qualitative feedback.
-
-3. **Experimental Data Collection and Analysis:**  
-   - Conduct sessions in controlled environments or remote screen-sharing.  
-   - Record quantitative outcomes and capture detailed user feedback emphasizing ease of checklist import, accuracy of validation, clarity of output reports, and offline usability preferences.  
-   - Identify usability hotspots or parsing failures.
-
----
-
-### Unresolved Blockers
-
-- **User Access to Proxy Participants:** Internal or known proxy users with relevant experience must be identified and scheduled without customer outreach.  
-- **Checklist Format Variability:** Potential variability in real-world checklists beyond CSV could cause parsing challenges—requires strict input format definition or flexible parsing logic.  
-- **Prototype Usability:** Risk that a minimal MVP UI may confuse users unless carefully designed; UI/UX skillsets required.  
-- **Metrics Validity:** Proxy users differ from real customers; observed behaviors may not fully translate to market demand but suffice for initial feasibility.  
+3. **Internal Smoke Test and Bugfix**  
+   - Use synthetic test fixtures (simulated checklist CSV + dummy document names)  
+   - Validate smooth workflow, accuracy of completeness calculation, and local export  
+   - Simulate basic edge cases (empty checklist, no documents, partial matches)  
+   - Prepare demo script and observation checklist for next phase proxy user tests  
 
 ---
 
-### Summary Deliverable
-
-**Concrete Deliverable:** A functioning clickable/local interactive prototype of VendorDocCheck Lite supporting checklist import, vendor file validation, and report export paired with a defined proxy user experimental protocol and data collection plan.
-
-**Verification Steps:**  
-- Prototype CSV import robustness test with malformed inputs.  
-- Simulated vendor folder validation with known missing/duplicate documents test cases.  
-- Proxy user task time and error rate measurement vs manual baseline.  
-- Qualitative usability feedback focused on local/offline workflow preference.  
-
-**Success Criteria:**  
-- Prototype handles &gt;90% of checklist import test cases without failure.  
-- Proxy users complete vendor document verification significantly faster and/or with fewer errors using prototype versus manual method.  
-- Feedback confirms local-first approach is clear and preferred by &gt;50% of proxies.  
-- Prototype export feature functional across latest browsers.
-
-**Stop Rule:** If users show no efficiency gains or strong preference for cloud/sync tools, or prototype usability is persistently poor despite iterations, pause further vendor document completeness tooling development.
+### Unresolved Blockers  
+- Precise CSV checklist schema alignment with real vendor onboarding requirements (to be resolved internally via document research or expert proxies).  
+- Definition of enough synthetic test data mimicking typical vendor documents to simulate tagging realistically.  
+- Verification that local browser environment supports required file operations and storage without user friction.  
 
 ---
 
-This approach enables precise hypothesis testing for a low-risk, narrow-scope product opportunity aligned with market evidence and current blocking constraints.</pre></details></section><section><h2>ORACLE</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Concrete Deliverable: Critical Falsifiable Claim Audit and Cheap Disproof Plan for VendorDocCheck Lite MVP
+### Concrete Deliverable:  
+**Specification Document + Clickable Local-First Prototype of VendorDocCheck Lite Core Workflow**  
+- Includes CSV schema definition and example files  
+- Interactive UI supporting checklist import, document tagging, completeness calculation, and report export  
+- Test script with synthetic data sets for internal trial runs and future proxy testing  
+
+---
+
+This step conclusively progresses toward low-stakes, measurable progress on a differentiated, privacy-safe product with minimal technical and support risk.</pre></details></section><section><h2>ORACLE</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Concrete Deliverable: Critical Falsifiable Claim Audit for VendorDocCheck Lite + Cheap Disproof Plan
 
 ---
 
 #### Context
-
-- **Product concept:** VendorDocCheck Lite (local-first lightweight vendor onboarding document completeness validator).
-- **Market evidence:** No current exact matches; competitor tools exist in adjacent areas (RIA compliance, tax, scheduling, generic CSV validation) but none validate vendor document completeness locally with low support/regulatory risk.
-- **Goal:** Identify exploitable unverified assumptions in SCOUT/NOVA outputs and propose immediate, low-cost tests to disprove/falsify them where appropriate.
-- **Output:** Five well-defined falsifiable claims with corresponding minimal cost experiments, separating evidence-backed facts from speculative assumptions.
-
----
-
-### Five Key Falsifiable Claims with Cheap Disproof Approaches
+- **Product Target:** VendorDocCheck Lite, a *local-first* offline-capable vendor onboarding document completeness checker that imports checklists as CSV/spreadsheets.
+- **Prior Claims (from SCOUT and NOVA):**  
+  1. Users will prefer a local-first, privacy-preserving offline tool over cloud/complex compliance suites.  
+  2. Importing checklists via CSV/spreadsheets and automatic completeness checking will significantly reduce errors and tasks time during vendor onboarding.  
+  3. The solution will require lower ongoing support and training compared to competitor products relying on expert compliance logic.  
+  4. There is a gap in market offerings for such a lightweight, local-first tool with no specialized regulatory automation.  
+  5. Proxy users/pilot testers can simulate the onboarding process sufficiently to validate efficacy without live customer data or sales.
 
 ---
 
-#### 1. **Claim:**  
-*Procurement/vendor managers struggle with manual vendor onboarding document completeness checks and currently have no efficient, error-reducing local-first tool.*
+### Identified Falsifiable Claims &amp; Cheap Disproof Methods
 
-- **Evidence:**  
-  - Independent market review found no direct competitor with local-first document completeness validation targeted at this workflow.
-  - Market presence of manual or spreadsheet-based validation implied but unmeasured.
-- **Speculation:**  
-  - Vendor managers have significant pain and inefficiency; local-first tools bring measurable gains.
-- **Cheap Disproof:**  
-  - Setup a 10-minute structured interview or micro-survey with 5–7 proxy users experienced in vendor onboarding workflows.
-  - Present simulated manual onboarding task and observe time/error rates; ask about existing tooling and satisfaction.
-  - Hypothesis falsifiable if &gt;60% report no efficiency pain or wide use of other effective tools.
-- **Stop rule:**  
-  - If &gt;60% deny pain or already use efficient tools, local-first validator is not a needed product.
+| Claim No. | Falsifiable Claim | Evidence (Independent Observations) | Cheap Disproof / Null Test | Success Criteria for Disproof |
+|---------|------------------|-------------------------------------|-----------------------------|-------------------------------|
+| 1 | Users will *prefer* a local-first offline tool for vendor document completeness checking over cloud solutions. | Existing compliance tools (e.g. Comply RIA, Greenboard) provide integrated SaaS with cloud-based assignment and tracking.| Conduct blind preference tests with proxy users comparing: (a) local-only prototype, (b) simple cloud tool demo (read-only). Measure preference and qualitative feedback.| If &gt;50% of proxy users prefer cloud or report no differential benefit, disconfirm preference for local-first. |
+| 2 | CSV/spreadsheet checklist import reduces onboarding document checking errors and completion time significantly vs manual/spreadsheet methods. | Basic CSV validators exist but not focused on onboarding completeness. Manual spreadsheet use is widespread. | Simulate onboarding task with proxy users under three conditions: (a) manual checklist+folder, (b) spreadsheet checklist manually checked, (c) VendorDocCheck Lite prototype automatic completeness check. Measure time and error rates.| If no statistically significant improvement in speed or error reduction found, disprove efficiency claim. |
+| 3 | The product requires less ongoing support and training relative to competitor tools with embedded compliance logic. | Competitors offer complex regulatory logic, which increases learning curve and support needs. | Perform heuristic evaluation to assess UI complexity and conduct minimal training session with proxy users. Track observed help requests or errors.| High incidence of user confusion or support simulating beginner users disproves low support claim. |
+| 4 | There is a unique market gap: no current exact local-first vendor document completeness validator exists. | Competitors cover calendar compliance, tax automation, scheduling, basic CSV validation, but no known offline local tools specifically for vendor document completeness. | Market reconfirmation via updated independent public competitor-page scans; search indirectly for offline Excel or local apps used in procurement.| Finding even one existing local-first vendor onboarding document completeness tool disproves uniqueness claim. |
+| 5 | Proxy users can produce valid efficacy data on vendor document checking without involving real customers or sensitive data. | Prior mocks use &quot;simulated vendor folders&quot; or synthetic datasets.| Run a demo test with proxy users performing checklist validation with no customer data, scoring task results versus expected. | If proxy users cannot complete realistic scenarios or insights are inconsistent, disprove proxy simulation validity.|
 
 ---
 
-#### 2. **Claim:**  
-*The local-first tool format is preferred and sufficiently secure/usable compared to cloud or enterprise platforms for vendor document checks.*
+### Prioritized Low-Risk Implementable Product to Test Claims
 
-- **Evidence:**  
-  - Competitors tend to be cloud-based; decision to use local-first made from risk and support considerations.
-- **Speculation:**  
-  - Users will reject cloud tools due to privacy/fear; local-only apps will speed adoption.
-- **Cheap Disproof:**  
-  - Present users with simple UX mock-ups (local-only vs. cloud sync) and record stated preferences in terms of trust, convenience, perceived support.
-  - If &gt;50% strongly prefer cloud or hybrid options, or do not prioritize local-only, the claim is weakened.
-- **Stop rule:**  
-  - If local-first preference is &lt;40%, reconsider product positioning or model.
+**VendorDocCheck Lite MVP (local-first clickable prototype)** with features:  
+- CSV checklist import and schema validation.  
+- UI for simulating vendor document upload or folder scanning.  
+- Automated completeness highlighting and missing item reports.  
+- Offline/browser-only operation with no backend or cloud dependency.
 
 ---
 
-#### 3. **Claim:**  
-*The MVP’s simplified document checklist and completeness validation approach is sufficient to catch major errors or missing documents compared to manual verification.*
+### Experimental Validation Plan (Using Proxy Users Only)
 
-- **Evidence:**  
-  - Prototype UX designed to flag missing or expired docs via checklist matching.
-- **Speculation:**  
-  - Assumes checklist definitions cover major error types and users can correctly interpret results without false negatives.
-- **Cheap Disproof:**  
-  - Construct a small validation dataset with seeded incomplete, incorrect, or expired documents.
-  - Ask proxy users to verify completeness with and without prototype tool; measure errors missed.
-  - If MVP misses &gt;20% critical omissions that manual spotting captures reliably, the claim is weakened.
-- **Stop rule:**  
-  - High false negative rate requires redesign before further development.
+| Step | Action | Measurement | Acceptance Threshold | Stop Rule |
+|-------|--------|-------------|----------------------|-----------|
+| 1 | Develop local prototype (HTML/JS) enabling checklist import and completeness checks on dummy data sets. | Functional prototype working offline. | Checklist import handles 95% of common schema variants with clear error messages. | Fail if unable to parse 60% of test schemas. |
+| 2 | Recruit 5–7 proxy users with basic procurement experience; conduct three scenario tests (manual, spreadsheet, prototype). | Time to task completion, accuracy of completeness checks, qualitative user feedback. | Prototype reduces average task time by &gt;20% and error rate by &gt;25% compared to manual/spreadsheet methods. | Stop if no time or error improvement found. |
+| 3 | Conduct preference survey between prototype and simple cloud demo tools. | % preferring local-first vs cloud | &gt;50% preference for local-first to validate assumption. | Stop if preference below 50%. |
+| 4 | Run brief support simulation—observe help questions and training time for prototype vs hypothetical compliant SaaS. | Training time minutes and help requests count. | Training time &lt;30 mins/session; help requests &lt;2 per user. | Stop if many users unable to perform basic tasks or extensive help needed. |
+| 5 | Validate proxy simulation fidelity by comparing synthetic simulated vendor data tasks with available independent procurement document samples if any. | Qualitative alignment of proxy task difficulty with real vendor onboarding pain points.| Proxy performance consistent with real-world reports or literature.| Stop if proxy tasks fail to approximate real scenarios.|
 
 ---
 
-#### 4. **Claim:**  
-*Using this tool will significantly reduce onboarding errors and document expiration oversights compared to current spreadsheet/manual processes.*
+### Sources To Manually Verify and Reconfirm Prior Assumptions
 
-- **Evidence:**  
-  - Theoretically supported but no real-world test or metric.
-- **Speculation:**  
-  - Productivity and error reduction claims remain unproven.
-- **Cheap Disproof:**  
-  - Run a timed mock onboarding session with proxy users using current manual method and the prototype validation checklist.
-  - Measure error rates, user time, and cognitive load (self-reported).
-  - No statistically significant improvement disproves this claim.
-- **Stop rule:**  
-  - Lack of measurable error reduction or speed gains means product MVP benefits are dubious.
+- Competing compliance tools’ product pages: https://www.comply.com/products/comply-ria/, https://www.greenboard.com/solutions/small-firms  
+- Pricing &amp; feature set for cloud scheduling and tax tools: https://cal</pre></details></section><section><h2>PRISM</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Two Ethical Low-Cost Experiments for VendorDocCheck Lite MVP
 
 ---
 
-#### 5. **Claim:**  
-*The MVP’s lightweight scope avoids triggering regulatory or privacy obligations, thus minimizing support burden and customer risk.*
-
-- **Evidence:**  
-  - Independent market review blocked regulated financial, tax, clinic data categories.
-- **Speculation:**  
-  - Unverified if vendor onboarding docs vary hugely by jurisdiction or client and may incur compliance complexity.
-- **Cheap Disproof:**  
-  - Compile a checklist of vendor onboarding documents from 3 diverse regulatory contexts and evaluate privacy/compliance issues.
-  - Consult brief third-party legal/compliance guidelines focused on document handling.
-  - If documented legal restrictions or obligations arise that the MVP does not address, claim disproven.
-- **Stop rule:**  
-  - Presence of unmanageable compliance risk invalidates “low support/regulatory risk” assumption.
-
----
-
-### Summary Table of Claims and Disproof Steps
-
-| Claim # | Claim Summary                                       | Proposed Cheap Disproof                                  | Stop Rule (Fail Criteria)                              |
-|---------|----------------------------------------------------|---------------------------------------------------------|-------------------------------------------------------|
-| 1       | Manual process is inefficient, no tool exists      | 5–7 user interviews with manual workflow testing        | &gt;60% deny pain or already use efficient tools         |
-| 2       | Local-first method preferred over cloud solutions  | Mock-up preference survey with proxy users              | &lt;40% local-first preference                            |
-| 3       | Checklist validation reliably finds errors         | Simulated validation task measuring missed errors       | &gt;20% critical omissions missed by MVP                 |
-| 4       | MVP reduces errors and time significantly           | Timed A/B mock tasks comparing MVP vs manual            | No measurable gains in error/time reduction            |
-| 5       | MVP avoids regulatory/privacy compliance complexity |</pre></details></section><section><h2>PRISM</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Two Ethical Low-Cost Experiments for VendorDocCheck Lite MVP
-
----
-## Experiment 1: Proxy User Task Efficiency and Error Rate Simulation
+## Experiment 1: Proxy User Task Efficiency and Error Rate Reduction Simulation
 
 **Objective:**  
-Quantify whether a lightweight local-first vendor document completeness validator prototype reduces time and errors in a simulated onboarding check versus manual or spreadsheet methods.
+Measure whether using VendorDocCheck Lite (local-first checklist import + automated completeness verification) significantly reduces time and errors compared to existing manual or spreadsheet methods when checking vendor onboarding documents.
 
-**Setup:**  
-- Recruit 5–7 proxy users with procurement/vendor onboarding experience (internal or known collaborators acting as proxies).  
-- Provide each proxy two scenarios:
-  1. Manual completeness check using a checklist and folder of example vendor docs (simulated PDFs, images).  
-  2. Simulated use of a clickable prototype representing VendorDocCheck Lite validation output for the same documents/checklist.  
-- Measure task time and number/type of completeness or currency errors missed in both conditions.
+**Design:**  
+- Recruit 5-7 proxy users with prior procurement or vendor management experience (internal collaborators).  
+- Provide each proxy user with 3 scenarios using the same vendor document set and checklist:  
+  1. Manual process: printed checklist + folder of documents, manual ticking off.  
+  2. Spreadsheet checklist: digital spreadsheet with manual ticking, no auto-validation.  
+  3. VendorDocCheck Lite prototype: local-first web app that imports checklist CSV and scans document folder for completeness.  
+- Randomize order of scenarios across testers to reduce learning effect.  
+- Measure:  
+  - Time to complete each task.  
+  - Number of errors (missed required docs, false positives).  
+  - User qualitative preference rating.
 
-**Validation Criteria (Success):**  
-- Average task time reduces by ≥25% using prototype simulation.  
-- Average error count reduces by ≥30% using the prototype.  
-- ≥60% of proxies prefer the prototype’s approach.
+**Null Hypothesis:**  
+VendorDocCheck Lite does not reduce task time or errors compared to manual or spreadsheet methods.
+
+**Success Criteria:**  
+- VendorDocCheck Lite reduces average task time by ≥20% over manual/spreadsheet.  
+- VendorDocCheck Lite reduces error count by ≥30%.  
+- ≥70% of proxies indicate preference for VendorDocCheck Lite in qualitative feedback.
 
 **Stop Criteria:**  
-- If ≥60% of proxies show no improvement or prefer manual/spreadsheet approach.  
-- Or if average error rate is not meaningfully lower with the prototype.
+- If time or error reduction is &lt;10%, or  
+- Fewer than half of proxies prefer the prototype,  
+then cease further resource allocation on this feature without redesign.
 
-**Deliverable Artifact:**  
-- Structured proxy test script  
-- Task timing and error logging template  
-- Analysis plan for time/error improvements
+**Verification Steps:**  
+- Prepare a fixed set of synthetic vendor documents and corresponding checklist CSV aligned with real onboarding requirements.  
+- Develop simple clickable/local prototype supporting checklist import and completeness scan simulation.  
+- Script task instructions and results collection templates for time and error logging.
 
 ---
-## Experiment 2: Local-First vs Cloud-Preference UX Acceptance Survey with Mockups
+
+## Experiment 2: Local-First Workflow Usability and Privacy Perception Survey
 
 **Objective:**  
-Validate the assumption that target users prefer a local-first (offline, no cloud upload) tool for vendor document completeness checking over cloud-based or hybrid solutions.
+Assess whether potential users perceive a local-first, offline-capable tool as easier, safer, and more privacy-respecting than cloud alternatives for onboarding document checks.
 
-**Setup:**  
-- Create simple UX mockups of:
-  - A local-first desktop/web app validating documents locally.  
-  - A cloud-based SaaS solution requiring document upload and online processing.  
-- Prepare a short structured preference survey for 10 proxies with procurement/vendor experience, including trade-offs (privacy, ease of use, support).  
-- Include Likert-scale questions and open-ended feedback.
+**Design:**  
+- Create two short demos for proxy users (5-7):  
+  - A local-only prototype (clickable demo emphasizing offline operation).  
+  - A mock cloud-based interface demo (view-only, simplified to match complexity).  
+- Provide a survey comparing perceived ease of use, privacy/security, and support effort expectations.  
+- Collect open-ended feedback on preferences and concerns.
 
-**Validation Criteria (Success):**  
-- ≥70% of respondents rate local-first solution as more preferable or equally preferable given privacy and support considerations.  
-- Clear qualitative praise of local-first simplicity or privacy advantages.
+**Null Hypothesis:**  
+Users do not distinguish or prefer local-first over cloud-based onboarding document tools in usability or privacy perception.
+
+**Success Criteria:**  
+- ≥60% of proxies rate local-first demo higher on privacy/security.  
+- ≥60% rate local-first demo as equal or easier to use.  
+- Qualitative feedback identifies local/offline privacy as a meaningful benefit.
 
 **Stop Criteria:**  
-- If ≥60% prefer cloud-based or show no preference for local-first due to usability or support reasons.
+- If &lt;50% perceive privacy benefit or ease of use advantage,  
+- Or local demo receives substantial usability criticism,  
+then deprioritize local-first emphasis.
 
-**Deliverable Artifact:**  
-- UX mockup screens (image files or clickable prototype) of both approaches.  
-- Survey instrument including quantifiable and qualitative questions.  
-- Analysis framework to interpret preference distribution and comments.
+**Verification Steps:**  
+- Script demo walkthroughs highlighting local-only operation vs cloud concept.  
+- Develop clear survey with Likert scale questions and comment boxes.  
+- Schedule proxy demo sessions with standardized facilitation.
 
 ---
 
-### Summary  
-These two experiments require no actual external outreach or use of sensitive data, relying only on simulated proxy testing and offline mockups. They produce concrete, measurable success/fail criteria and minimal cost setups to verify core assumptions underpinning the VendorDocCheck Lite MVP before any real prototyping or development investment.</pre></details></section><section><h2>FORGE</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre># Concrete MVP Specification: VendorDocCheck Lite Local-First Vendor Onboarding Document Completeness Validator
+### Summary
+
+| Experiment              | Measurable Outputs                  | Falsifiable Null Hypothesis                       | Stop Criteria Summary                       |
+|-------------------------|-----------------------------------|-------------------------------------------------|--------------------------------------------|
+| 1. Task Efficiency       | Task time, error count, preference | No significant time or error improvement         | &lt;10% improvements, &lt;50% preference         |
+| 2. Usability &amp; Privacy   | Survey ratings and qualitative feedback | No perceptible local-first advantage vs cloud   | &lt;50% perceive advantage or poor usability  |
+
+These experiments generate concrete data on the core value propositions and user perceptions without external outreach or sales, enabling validated iterative decisions before resource-intensive builds or launches.</pre></details></section><section><h2>FORGE</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre># Concrete MVP Specification: VendorDocCheck Lite Local-First Vendor Onboarding Document Completeness Validator
 
 ---
 
