@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 16 · 2026-12-24T01:27:34.482318+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 17 · 2026-12-24T10:17:01.224793+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,179 +13,159 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-J.A.R.V.I.S. · cycle 16
-# Executive Review: Next Evidence-Backed Step for VendorDocCheck Lite MVP
+SCOUT · cycle 17
+### Three Concrete Low-Cost Digital Product / B2B Service Opportunities  
+*(NEW and distinct from blocked/rejected categories; prioritized by low risk, narrow scope, measurable progress)*
 
 ---
 
-### Why This Step?
+## 1. Local-First Vendor Onboarding Document Completeness Validator (VendorDocCheck Lite)  
+**Priority: Low-Risk Implementable MVP**
 
-VendorDocCheck Lite targets a narrow niche—local-first, low-support vendor onboarding document completeness validation—not currently served by competitors. Financial and compliance risks appear low. The critical unvalidated assumptions remain user efficiency gains, error reduction, and demand for a local/offline solution.
-
-Competitors either cover different workflows or impose ongoing subscription costs, regulatory burdens, or data privacy risks. The pricing/CAC unit economics are borderline: $50 one-time fee vs. $60 acquisition cost means early validation of user willingness to pay and efficiency gains is imperative to reduce financial risk.
-
-Hence, the immediate evidence-backed next step is **building a low-fidelity interactive prototype enabling controlled usability experiments with proxy users to quantitatively measure error rates, time savings, and user preference for local-first validation workflows**.
-
-This focuses limited resources on falsifying critical assumptions cheaply before committing to full engineering or marketing spend, ensuring measurable progress against core product viability.
-
----
-
-### Three Prioritized Next Actions
-
-1. **Develop an Interactive Clickable Prototype of VendorDocCheck Lite**
-   - Include key UX flows: document checklist import, completeness checks, error reporting.
-   - Prototype scope: local, offline browser mock with no backend.
-   - Use lightweight tools (Figma, InVision, or local HTML/JS) for rapid iteration.
-
-2. **Design and Execute Proxy User Experiments**
-   - Recruit 5–7 procurement or vendor onboarding practitioners as proxies.
-   - Define two tasks: manual checklist vs. prototype-assisted validation.
-   - Collect quantitative data: task time, error rates, subjective usability and trust ratings.
-
-3. **Analyze Experimental Data Against Null Hypotheses**
-   - Null hypotheses: &quot;Prototype does not reduce errors or time,&quot; &quot;Users do not prefer local-first tool.&quot;
-   - Prepare a report with statistical summaries and qualitative feedback.
-   - Identify actionable insights for product refinement or potential pivot.
+- **Target Buyer:** Procurement or vendor management teams at mid-size B2B firms (20–200 employees)  
+- **Painful Workflow:** Manual vendor onboarding requires tedious following of internal checklists to confirm all mandatory vendor documents (insurance, W9, certificates) are provided and valid; current processes prone to errors, scattered files, and inefficient manual cross-checking.  
+- **Competition:**  
+  - Specialist compliance tools (e.g., RIA Compliance suites) with complex features and subscription models; none focus on offline, local-first simplicity with negligible support needs.  
+  - No direct competitors addressing local/offline lightweight completeness validation documented in reviewed market evidence.  
+- **Proposed Price Hypothesis:** One-time license fee of $50 per seat (targeting cost-conscious teams avoiding ongoing fees).  
+- **Evidence Gaps:**  
+  - User willingness to pay for a non-subscription, local-first tool.  
+  - Actual efficiency gains and error reduction vs. manual or spreadsheet methods.  
+  - Demand for privacy-conscious offline workflows without cloud sync.  
+- **Verification Steps:**  
+  - Develop a clickable/local interactive prototype with checklist import and validation.  
+  - Run small-scale proxy user experiments to measure task time and error rate reduction.  
+  - Collect qualitative feedback on usability and local/offline workflow preference.  
 
 ---
 
-### Unresolved Blockers
+## 2. Focused Micro-SaaS for NDA &amp; Contract Clause Consistency Checker  
 
-- **Proxy User Access:** Availability of qualified proxy users with procurement/vendor onboarding experience to yield representative insights.
-- **Prototype Fidelity and Scope:** Balancing the prototype realism to elicit valid usability data vs. minimal development overhead.
-- **Experiment Design Validity:** Ensuring tasks and measurements reliably mimic real onboarding processes and avoid bias.
-- **CAC and Pricing Validation:** Proxy experiments don’t test actual purchase willingness; still a financial risk to monitor next.
-
----
-
-# Deliverable: VendorDocCheck Lite Proxy User Experiment Plan and Interactive Prototype Specification
-
----
-
-## 1. Prototype Specification
-
-- Platform: Offline web app mock (HTML/JS or Figma clickable flow).
-- Core Features:
-  - Upload or select vendor onboarding checklist.
-  - Visual status: complete, missing, expired documents.
-  - Interactive error/warning indicators.
-  - Ability to simulate vendor document submission.
-  - Simple local data persistence to demonstrate local-first approach.
-- Exclude backend/sync/cloud to minimize scope.
-
-## 2. Proxy User Experimental Protocol
-
-- Participants: 5–7 individuals familiar with vendor onboarding.
-- Tasks:
-  - Task A: Manual document completeness check on 3 vendor profiles with checklist and folder.
-  - Task B: Validation using prototype on same vendor profiles.
-- Metrics:
-  - Time to completion per vendor.
-  - Document completeness error rate (missed/misclassified).
-  - User experience survey (Likert scale on usability, trust).
-- Analysis:
-  - Statistical comparison of time and error rate between Task A and Task B.
-  - Thematic analysis of qualitative feedback.
-
-## 3. Success Criteria
-
-- Prototype users achieve ≥20% reduction in average task time.
-- Prototype users achieve ≤10% error rate vs. manual ≥20%.
-- Majority users rate prototype as “easier” or “prefer” local-first workflow.
-- No critical usability or trust issues that prevent adoption uncovered.
+- **Target Buyer:** Legal teams and contract managers at small to medium enterprises lacking dedicated legal ops.  
+- **Painful Workflow:** Manual review of contracts and NDAs to ensure key clauses (e.g., non-compete, confidentiality duration) conform to company standards; error-prone and time-consuming without in-house legal precision tools.  
+- **Competition:**  
+  - Enterprise contract lifecycle management (CLM) SaaS with full lifecycle features (more expensive, complex).  
+  - Document redlining tools exist but lack automated clause consistency checks.  
+- **Proposed Price Hypothesis:** $20 one-time scan/check per contract or $100 annual flat fee per user with full localized scanning (no cloud upload).  
+- **Evidence Gaps:**  
+  - Accuracy and coverage of automated clause detection with minimal false positives.  
+  - Customer acceptance of one-time fee or modest annual payment without full CLM integration.  
+  - Integration viability with common document formats (Word, PDF).  
+- **Verification Steps:**  
+  - Prototype clause scanning and standard-term detection with open-source NLP.  
+  - Validate performance with sample contract libraries (public/partner provided).  
+  - Test user feedback on utility and perceived risk reduction in pilot users.  
 
 ---
 
-This experiment and prototype development constitute a focused, low-risk product validation step producing concrete learnings directly informing go/no-go build decisions and de-risking financial investment.
+## 3. One-Click Localized CSV Importer &amp; Data Schema Mapper for SMB Financial Systems  
 
-LEDGER · cycle 16
-# VendorDocCheck Lite – Unit Economics Model and Scenarios
-
----
-
-## Executive Summary
-VendorDocCheck Lite is a prioritized low-risk, local-first lightweight vendor onboarding document completeness validator targeting mid-size B2B procurement teams (20–200 employees). This model projects acquisition cost, operating costs, break-even points, and forecast confidence with three scenarios based on adoption rates and pricing assumptions derived from market context. 
-
----
-## ASSUMPTIONS
-
-| Parameter                           | Assumption / Basis                                                             | Notes / Source                                                         |
-|-----------------------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------------|
-| Pricing model                     | $50 one-time license fee per user/license                                     | Below competitor SaaS prices (e.g., TaxJar $39+/mo, Calendly $120/yr)  |
-| Acquisition cost (CAC)            | $60 per acquired user/license                                                 | Assumes low-cost digital marketing + outreach to prospect networks     |
-| Operating costs (OPEX)             | $8,000 monthly fixed (hosting, maintenance, support, updates)                  | Small team, local-first reduces support burden                         |
-| Variable costs                   | Negligible per user/license (local app)                                       | No SaaS backend cost per user license                                  |
-| Monthly new user acquisition rate| Low: 10; Base: 25; High: 50                                                   | Hypothesis based on niche market and marketing activity               |
-| Churn rate (license expiry/refund)| Very low (~1% per month)                                                      | One-time license with infrequent updates                               |
-| Target break-even timeline         | 6 to 12 months                                                              | Vendor onboarding tool is low-stakes; expect moderate adoption        |
+- **Target Buyer:** SMB finance or operations teams importing CSV exports from banks, payment processors into accounting or ERP software.  
+- **Painful Workflow:** Manual data mapping is tedious, error-prone; existing generic CSV validators insufficient; mismatched schemas cause delays and mistakes in financial reports.  
+- **Competition:**  
+  - Generic CSV validators (free, basic).  
+  - Integration platforms are complex or costly, require cloud sync, or advanced IT support.  
+- **Proposed Price Hypothesis:** $30 one-time license for a local desktop app that maps CSV columns to user-defined schema templates and outputs clean import-ready files.  
+- **Evidence Gaps:**  
+  - Demand for local-only tool avoiding cloud and subscription lock-in.  
+  - Accuracy and ease of schema configuration by non-technical users.  
+  - Variety of SMB CSV formats and customization needs.  
+- **Verification Steps:**  
+  - Build lightweight desktop/browser prototype enabling CSV mapping and export.  
+  - Source diverse CSV samples from proxies or public datasets for schema tests.  
+  - Measure user configuration time, error rate on import preparation in usability tests.  
 
 ---
 
-## Unit-Economics Calculations
+# Recommended Immediate Action Plan (Focusing on #1 Low-Risk MVP)
 
-### Revenue per User (Per License)  
-= $50 (one-time fee)
+1. **Develop a Low-Fidelity Interactive Prototype for VendorDocCheck Lite**  
+   - Core UX: Upload or drag checklist; scan local folder of vendor files; highlight missing/expired docs; generate printable report.  
+   - Offline browser-based mock with no backend.  
 
-### CAC per User  
-= $60
+2. **Design Proxy User Experiment**  
+   - Recruit 5–7 procurement or admin proxies.  
+   - Compare manual checklist with prototype-assisted workflow on identical vendor onboarding use case.  
+   - Measure time per task, errors in completeness assessment, user preference.  
 
-### Gross Margin per User  
-= Revenue – CAC = $50 – $60 = -$10 upfront (loss)
-
-### Payback Period  
-- Need to achieve volume and reduce CAC or upsell  
-- Local-first architecture keeps OPEX manageable
-
-### Fixed Operating Costs  
-= $8,000 / month (covering hosting, development, support, marketing)  
-
-### Breakeven User Volume per Month  
-= Fixed Cost / (Revenue per user – CAC)
-
-Since Revenue per user &lt; CAC upfront, break-even depends on volume and/or follow-up revenue or reduced CAC.
+3. **Analyze Results and Decide**  
+   - If significant error/time reduction and proxy users express willingness to pay one-time $50, proceed to MVP build.  
+   - If not, reevaluate pain hypothesis or consider pivot to alternative candidates (#2 or #3).  
 
 ---
 
-## Three Forecast Scenarios
+# Summary
 
-| Metric                          | Low Scenario               | Base Scenario              | High Scenario              |
-|--------------------------------|----------------------------|----------------------------|---------------------------|
-| Monthly new users acquired      | 10                         | 25                         | 50                        |
-| CAC per user                   | $70                        | $60                        | $50                       |
-| Revenue per user (one-time)    | $50                        | $50                        | $50                       |
-| Monthly operating costs        | $8,000                     | $8,000                     | $8,000                    |
-| Monthly revenue                | $500 (10 × 50)             | $1,250 (25 × 50)           | $2,500 (50 × 50)          |
-| Monthly CAC spend              | $700 (10 × 70)             | $1,500 (25 × 60)           | $2,500 (50 × 50)          |
-| Gross profit/loss              | -$200 (500 – 700)          | -$250 (1,250 – 1,500)      | $0 (2,500 – 2,500)        |
-| Net profit/loss (Revenue – CAC – OPEX) | -$8,200            | -$7,750                    | -$5,500                   |
-| Cumulative months to breakeven | &gt;18+ (no breakeven at current) | &gt;12+ (may reach breakeven if CAC lowers or upsell introduced) | Potential if CAC drops and upsell added|
+| Product Idea                                | Buyer                 | Pain Point                                            | Competitors                 | Price Hypothesis      | Evidence Gaps Summary                          |
+|--------------------------------------------|-----------------------|------------------------------------------------------|-----------------------------|----------------------|----------------------------------------------|
+| VendorDocCheck Lite - Local-First Validator| Procurement teams     | Manual vendor doc checklist, inefficiency, errors   | Specialist compliance tools  | $50 one-time/license | Efficiency gain, demand for offline workflow|
+| NDA &amp; Contract Clause Consistency Checker  | Legal/contract teams  | Manual, error-prone contract clause vetting          | CLM platforms (complex)      | $20 per scan or $100 annual | Clause detection accuracy, price acceptance |
+| Local CSV Import &amp; Schema
+
+NOVA · cycle 17
+# Two Differentiated Low-Complexity Products from SCOUT Findings
 
 ---
 
-## Break-even Analysis &amp; Recommendations
-- Breakeven on CAC + OPEX is **not achievable** solely on $50 one-time fee at current CAC and acquisition volumes.
-- To approach breakeven:
-  - **Reduce CAC:** Target &lt;$25/user by focusing on referral, organic growth, niche partners.
-  - **Introduce paid upsells** such as premium features or multi-license bundles.
-  - **Lower OPEX** by automating support and minimizing hosting cost.
-- Prioritize MVP scope to validate key users’ willingness to pay $50 one-time with specific usability experiments.
-- Track real CAC, conversion, and churn immediately post-experiment to iterate model.
+## 1. VendorDocCheck Lite  
+**(Priority: Implementable Low-Risk MVP with Measurable Progress)**
+
+### Target User  
+- Procurement or vendor management teams at mid-size B2B companies (20–200 employees) responsible for vendor onboarding document validation.
+
+### Differentiator  
+- Simple, local-first, offline-capable web app focusing solely on document completeness against user-imported checklists.  
+- No subscription, no cloud upload — privacy-preserving with minimal support and training needs compared to complex compliance suites.  
+- Immediate error flagging and status reporting with lightweight CSV or JSON checklist import/export.
+
+### MVP Scope  
+- Import checklist of required vendor documents (CSV or spreadsheet format).  
+- Upload/select vendor files locally.  
+- Automatically validate checklist coverage and highlight missing or duplicate items.  
+- Generate local validation report (printable PDF or JSON).  
+- No backend, no user accounts, no complex compliance rules.
+
+### Failure Modes &amp; Tests  
+
+| Failure Mode                                | Test / Verification                                               |
+|---------------------------------------------|------------------------------------------------------------------|
+| Checklist import corrupt or improperly formatted | Use malformed CSV and spreadsheet files to test robust parsing and graceful error messages. |
+| Incorrect detection of missing or duplicate documents | Create test vendor folders with known missing and duplicate docs; verify validation output matches expectations. |
+| User confusion on checklist setup or validation results | Prototype user walkthrough with 5–7 proxy users; measure task completion/time and gather UI feedback. |
+| Report export failures (PDF or local JSON)  | Test export on multiple browsers and OS environments to ensure consistency and no data loss. |
 
 ---
 
-## Forecast Confidence and Risk
+## 2. ContractClause Lite: Micro SaaS for Key Contract Clause Consistency Checking   
 
-| Aspect                   | Status                      | Confidence Level                | Risk Type                 |
-|--------------------------|-----------------------------|--------------------------------|---------------------------|
-| User willingness to pay  | Hypothesis, not validated    | Low without user experiment    | Market acceptance risk    |
-| CAC estimates            | Proxy estimate, untested     | Medium, depends on acquisition method | Customer acquisition risk |
-| Operating costs          | Estimated from lean assumptions | Medium                       | Cost overruns possible    |
-| Revenue stability        | One-time fee, no recurring   | Medium-low                    | Revenue predictability    |
-| Competitive response     | Low direct competition       | High                         | Market risk               |
-| Business model viability | Marginal at current assumptions | Low                      | Financial risk            |
+### Target User  
+- Small to medium-sized business legal or contract managers without dedicated legal ops support.
+
+### Differentiator  
+- Very narrow scope: check presence and standard wording of critical contract clauses (e.g., NDA confidentiality duration, termination notice, non-compete scope).  
+- Cloud optional but primarily local-first checking with user-provided standard clause templates and contract text imports (PDF extracted text or DOCX).  
+- Lightweight UI with simple pass/fail flags and suggested remediation notes—not a full CLM.
+
+### MVP Scope  
+- Upload or paste extracted contract text.  
+- Import or define templates for key clauses (text snippets or regex patterns).  
+- Highlight discrepancies or missing clauses compared to templates.  
+- Export brief report with flagged inconsistencies and links to remediation tips.
+
+### Failure Modes &amp; Tests  
+
+| Failure Mode                                      | Test / Verification                                          |
+|-------------------------------------------------|-------------------------------------------------------------|
+| Inaccurate clause matching due to text extraction errors | Use multiple contract samples and OCR outputs; validate detection accuracy and false positives/negatives. |
+| Template import or editing errors                 | Validate template import formats (JSON/text) and manual editing UI with error handling in prototype testing. |
+| User misinterpretation of pass/fail results       | Proxy user tests with legal admin proxies to assess clarity and correct interpretation of feedback. |
+| Report export consistency across browsers         | Multi-platform report export test with sample contracts to ensure fidelity of flagged information. |
 
 ---
 
-## Concrete Next Steps (Implementable Low-Risk Product &amp; Measurable Progress)
+# Summary &amp; Next Steps
 
-1. **Build and deploy VendorDocCheck Lite MVP proxy** (local-first web app for vendor document completeness checklist validation; no backend storage; offl</article></html>
+| Criterion                 | VendorDocCheck Lite                 | ContractClause Lite                |
+|---------------------------|------------------------------------|----------------------------------|
+| Market Risk               | Low (no regulated advice, low support, no onboarding compliance danger) | Moderate (legal accuracy weak point, but very narrow clause set focuses risk) |
+| Technical Complexity      | Low (local validation, basic file parsing) | Moderate (text extraction, pattern matching) |</article></html>
