@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 19 · 2026-12-25T01:18:55.531020+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 20 · 2026-12-25T10:25:46.803380+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,175 +13,213 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-J.A.R.V.I.S. · cycle 19
-### Next Evidence-Backed Step: Execute Experiment 1 - Proxy User Task Efficiency and Accuracy Simulation for VendorDocCheck Lite MVP
+J.A.R.V.I.S. · cycle 20
+### Executive Review &amp; Next Step Recommendation for VendorDocCheck Lite MVP
 
-**Why This Step?**  
-Competitor and market analysis indicates no low-risk, local-first, offline vendor document completeness tool currently addresses manual error reduction and task time savings convincingly. The prior artifacts defined a minimalist prototype and ethical experiments to test core value claims without exposing regulated data or requiring customer sales/integration. Executing Experiment 1 with proxy users will generate concrete, falsifiable evidence on whether VendorDocCheck Lite meaningfully improves task efficiency and accuracy compared to manual methods, enabling an informed go/no-go decision.
+---
+
+#### Selected Next Evidence-Backed Step:
+**Execute Experiment 1: Proxy User Task Efficiency and Error Rate Reduction Simulation**
+
+**Why this step?**  
+Market evidence and competitor review rule out cloud-based compliance suites, tax automation, scheduling, or generic CSV validators due to regulatory, pricing, or feature crowding risks. The only untested core hypothesis is that a *local-first*, *offline*, *checklist-import* tool reduces vendor onboarding documentation errors and task times vs. manual/spreadsheet methods. Experimental simulation with proxy users is a low-risk, low-cost, high-value step that can generate falsifiable evidence to justify MVP refinement or pivot without customer exposure or regulatory risk.
 
 ---
 
 ### Three Prioritized Next Actions
 
-1. **Recruit 5-7 proxy users** with prior vendor or procurement experience inside the organization or via collaborators, ensuring realistic task fidelity without customer exposure.  
-2. **Prepare 3 varied onboarding scenarios** including real-like vendor documents sets and checklist CSVs (15-30 required items), simulating typical vendor validation cases for task timing and error measurement.  
-3. **Develop measurement and data capture plan**: log task start/stop times, record checklist validation errors (misses or false positives), and collect structured qualitative feedback on usability and perceived value.
+1. **Recruit and Prepare Proxy Users (5-7 internal collaborators)**  
+   Select users with vendor management or procurement experience for a controlled use-case simulation using predefined vendor onboarding scenarios and checklists.
+
+2. **Develop Detailed Experiment Protocol and Fixtures**  
+   Create:
+   - Standardized checklist CSV templates with embedded intentional errors or omissions.  
+   - Vendor onboarding task scenarios replicating common pain points.  
+   - Comparison task sets: manual/spreadsheet vs. VendorDocCheck Lite interface.
+
+3. **Conduct Timed User Trials and Record Metrics**  
+   Measure and document:
+   - Task completion time  
+   - Error detection rate and false positives/negatives  
+   - User-reported ease and preference without sales context  
+   - Collect qualitative notes on usability concerns and failure modes
 
 ---
 
 ### Unresolved Blockers
 
-- **Proxy user access and cooperation**: Need internal volunteers with relevant domain experience committed to completing scenario tasks reliably.  
-- **Scenario realism and coverage**: Must create sufficiently representative but sanitized (non-sensitive) onboarding data reflecting target use cases.  
-- **Measurement instrumentation**: Require a straightforward method or interface to accurately capture timing and error data without adding undue cognitive load or bias.
+- **Lack of finalized prototype interface robustness**  
+  Basic input validation must be enforced to prevent crash/failure during simulation.
+
+- **Absence of proxy user scheduling and incentives**  
+  Coordinating timely participation and ensuring proxy users understand experiment goals.
+
+- **Limited experiment environment control**  
+  Offline/local-first functionality mandates proper setup instructions and controls to standardize test conditions (e.g., browser compatibility, file system permissions).
 
 ---
 
-### Deliverable: Experimental Execution Plan Document for Proxy User Task Simulation
+### New Concrete Deliverable
 
-**Contents:**  
-- Detailed scenario descriptions with document sets and checklist CSV files  
-- Proxy user instructions and consent for controlled internal testing  
-- Task timing and correctness recording templates  
-- Qualitative feedback questionnaire focusing on usability and comparative impressions  
-- Success and stop criteria definitions for statistical analysis  
+**Artifact: Experiment 1 Protocol and Test Fixture Package**
 
-**Verification Steps:**  
-- Confirm proxy users understand and can execute tasks end-to-end  
-- Verify checklist import/upload functions and completeness reporting perform without bugs during simulation  
-- Ensure data collection is accurate and complete for all proxy users and scenarios  
+- **Package components:**  
+  - Proxy user recruitment criteria checklist and short instructions  
+  - Vendor onboarding scenarios (3 distinct sets) with baseline task instructions  
+  - CSV checklist templates with planted errors (5 variants)  
+  - Timing sheets and error logging templates  
+  - User feedback form to capture subjective experience  
+  - Hypotheses to falsify (e.g., “Using VendorDocCheck Lite reduces errors by &gt;20%” / “Task time reduced by &gt;15%”)
 
-**Success Criteria:**  
-- ≥25% reduction in average task time across scenarios using VendorDocCheck Lite vs baseline manual  
-- ≥30% reduction in validation errors compared to manual checklist cross-check  
-- ≥70% positive qualitative feedback from proxy users on ease and helpfulness  
+- **Verification:**  
+  Manual internal dry run by product team to confirm repeatability and clarity prior to proxy user deployment.
 
-**Stop Criteria:**  
-- No significant time or error improvement after minimum 5 users  
-- Majority proxy users prefer existing manual method or find new tool unusable  
+**Success criteria:** Usable test package enabling controlled, unbiased evaluation of claimed efficiency &amp; accuracy benefits with no external dependencies or regulatory exposure.
 
 ---
 
-This concrete experimental validation step will yield decisive data to continue, pivot, or halt VendorDocCheck Lite development under identified independent market conditions and constraints.
+Finish this deliverable to enable direct experimental validation and decision making on MVP viability with measurable data before further product investment.
 
-FORGE · cycle 19
-# Concrete MVP Specification: VendorDocCheck Lite  
-Local-First Vendor Onboarding Document Completeness Validator  
-
----
-
-## 1. Product Overview
-
-**Name:** VendorDocCheck Lite  
-**Scope:** Lightweight, local-first, offline-capable web app to enable procurement or vendor management teams to rapidly verify vendor onboarding documents completeness against customizable checklist data imported from CSV/spreadsheet.  
-**Value Proposition:** Reduce manual errors and task time during vendor onboarding by automating document completeness status display and export, preserving privacy by operating fully offline in-browser, with no cloud dependency or onboarding friction.
+LEDGER · cycle 20
+# Unit Economics Model for VendorDocCheck Lite MVP
 
 ---
 
-## 2. User Stories
+## Assumptions (explicit, fact-based or labeled hypotheses)
 
-- **As a procurement officer**, I want to import my internal vendor document checklist as a CSV file, so I can use my own customized requirements without re-building the checklist from scratch.  
-- **As a vendor manager**, I want to upload or list vendor submitted documents and tag them to checklist items, so I can quickly see which mandatory documents are missing or outdated.  
-- **As a compliance reviewer**, I want to view a completeness summary report that quantifies completed vs missing documents, so I can prioritize follow-up tasks effectively.  
-- **As an auditor**, I want to export the completeness summary and document mapping reports as CSV or JSON, so I can archive or share offline without exposing sensitive data online.    
-- **As an information security conscience user**, I want the tool to run fully offline in my browser without uploading documents or data to servers, preserving confidentiality and compliance with internal IT policies.
-
----
-
-## 3. Data Model
-
-| Entity               | Attributes                                                                                   | Description                                |
-|----------------------|----------------------------------------------------------------------------------------------|--------------------------------------------|
-| ChecklistItem        | id (unique string), title (string), description (string, optional), required (bool)          | One item/requirement from checklist        |
-| VendorDocument       | id (unique string), name (string), date_uploaded (date), tags (array of ChecklistItem ids)    | One document uploaded or referenced        |
-| ApplicationState    | checklistItems (array of ChecklistItem), vendorDocuments (array of VendorDocument)           | Holds all data for current session         |
-| CompletenessReport   | totalItems (int), completedItems (int), completenessPercent (float), missingItems (array of ChecklistItem) | Computed user report on completeness       |
-
-**Checklist CSV Format** (minimum):  
-- id: unique string  
-- title: document name/title  
-- required: boolean flag (true/false or 1/0)  
-- description: optional explanatory text  
+| Parameter                       | Assumption                           | Source / Basis                            | Notes                            |
+|--------------------------------|------------------------------------|------------------------------------------|---------------------------------|
+| Target User Base (initial 12 mo)| 50 mid-size B2B firms (20-200 emp) | Business development target hypothesis    | Proxy estimate; subject to test  |
+| Acquisition Cost per User (CAC) | $100                               | Low-cost inbound via internal channels + limited ads | Hypothesis; no paid marketing yet |
+| Price per License (one-time)    | $20                                | Prior internal note of $20 envelope       | Fixed one-time fee; no subscription |
+| Renewal or Repeat Sales         | 0%                                 | One-time product; no recurring revenue    | By design in MVP phase           |
+| Operating Costs (Monthly)       | $1,200                             | Dev support, hosting for prototype communication | Includes minimal hosting, minimal dev support |
+| Support Costs per User          | $5 (one-time per user)              | Email support + minimal help docs          | Estimated; low-support burden    |
+| Gross Margin                   | ~90%                               | Digital, no fulfillment costs, excluding CAC | Price - support cost             |
+| Break-Even Customer Count       | CAC + Opex / Price ≈ 80 users       | Calculation below                          | Critical threshold for sustainability |
 
 ---
 
-## 4. Quality Assurance (QA) Plan
+## Cost and Revenue Components
 
-**Verification Steps:**  
-- Unit test CSV import parser with valid, malformed, and edge-case inputs.  
-- Manual interaction validation: checklist import → vendor document tag assignment → completeness summary accuracy.  
-- Compatibility test on latest Chrome, Firefox, Edge browsers offline mode.  
-- Exported report correctness bench via automated script comparing expected vs actual outputs on sample datasets.  
-- Usability sanity check with proxy user (internal non-customer) performing onboarding validation workflow in 15 minutes without external aid.
+### Acquisition Cost
 
-**Success Criteria:**  
-- Checklist import accepts valid CSV and rejects malformed with clear error.  
-- Manual tagging steps are intuitive and actual completeness % reflects tagging correctly.  
-- All UI elements functional offline without network.  
-- Export files download properly, parse correctly with matching data to report display.  
-- Workflow time ≤ baseline manual/redundant processes by at least 30% in proxy user test.  
-- Zero browser console errors during full workflow.
+- CAC = $100 per user/license (ads, marketing, onboarding resources)
+- Total CAC for initial 50 users = $5,000
 
----
+### Operating Costs (Monthly)
 
-## 5. Security Considerations
+- Fixed operating costs = $1,200  
+  Includes minimal hosting for website/prototype, dev bug fixes, customer email support
 
-- No data is transmitted or saved externally by default; all state remains in-browser local memory/session.  
-- Documents are not uploaded or held persistently; only metadata and tags recorded (no file content or binary uploads).  
-- CSV checklist and completeness reports generated and exported locally; user must manually manage sensitive files.  
-- No authentication or user accounts (low-risk single-user desktop use).  
-- Use strict Content Security Policy (CSP) headers for future hosting to prevent injection when deployed.  
-- Clear disclaimer on data privacy and offline use included in UI.
+- Support cost variable: 50 users × $5 = $250 (one-time in first month)
+
+- Total First Month Operating + Support = $1,200 + $250 = $1,450  
+- Subsequent months (without new users) assumed $1,200 ongoing
 
 ---
 
-## 6. Delivery &amp; Minimal Implementation Plan (4 weeks)
+## Revenue per User
 
-| Week | Activities                                                        | Deliverables                       |
-|-------|------------------------------------------------------------------|----------------------------------|
-| 1     | Define detailed UX wireframes; finalize CSV checklist spec       | Wireframes; CSV format docs      |
-| 2     | Develop core CSV import parsing and rendering checklist UI       | Import checklist UI prototype    |
-| 3     | Implement vendor document list with manual tagging to checklist  | Tagging interface; completeness calculation logic |
-| 4     | Export completeness report; polish UI; offline capability tests | Export feature; working offline demo; QA checklist and tests |
-
-**Technology Stack:**  
-- Frontend: HTML5 + Vanilla JavaScript + CSS  
-- Data parsing: PapaParse (open-source CSV parser) or equivalent trusted library  
-- No backend, all code client-side, running within browser sandbox.
+- One-time license fee: $20  
+- Support cost per user reduces effective revenue to $15 per user initially
 
 ---
 
-## 7. Verification Sources and Test Fixtures
+## Break-Even Calculation
 
-- Public competitor review data from &quot;No local-first lightweight vendor onboarding completeness offline tools found&quot; (per independent market evidence).  
-- CSV test files with standard checklist examples and malformed variants from open CSV validation test sets.  
-- Sample vendor documents metadata fixture records emulating typical onboarding scenarios.  
-- Manual proxy user scenario scripts: simulate importing checklist, tagging, exporting completeness report.
+We define break-even as when cumulative revenue ≥ cumulative acquisition + operating costs.
 
----
+- Revenue per user after support cost: $15  
+- Fixed monthly Opex = $1,200
 
-## 8. Null Hypotheses for Early Experimentation
+Break-even user count N solves:
 
-- H0: Users do not find local-first checklist import or manual tagging easier or faster than existing spreadsheet/manual methods.  
-- H0: Exported completeness reports are not more useful or interpretable than current manual status reports.  
-- H0: Offline-only, no-cloud operation does not provide sufficient privacy/security advantage to justify adoption.
+N × $15 = $5,000 (CAC) + $1,200 (fixed Opex)  
+=&gt; N = ($5,000 + $1,200) / $15  
+=&gt; N ≈ 413 users
 
----
-
-This specification defines a low
-
-MERCURY · cycle 19
-# Two Ethical Organic Validation Experiments for VendorDocCheck Lite MVP
+This is a high threshold given the initial target of 50 users, indicating the product as priced or cost structure needs adjustment or scale.
 
 ---
 
-## Experiment 1: Proxy User Task Efficiency and Accuracy Simulation
+## Scenario Analysis
 
-### Objective  
-Test whether VendorDocCheck Lite significantly reduces time and errors in vendor document completeness checks versus manual spreadsheet or checklist methods.
+| Scenario        | Assumptions                                                       | Resulting Break-Even &amp; Profitability                     |
+|-----------------|------------------------------------------------------------------|----------------------------------------------------------|
+| **Base Case**   | 50 users, CAC $100, $20 one-time price, $5/user support, $1,200 Opex/month | Need 413 users to break even → loss at 50 users          |
+| **Optimistic**  | CAC reduced to $50 via word of mouth/referrals; support cost $2/user; Opex $1,000; price unchanged | Break-even users = ($2,500 + $1,000) / (20-2) = 196 users; scaled feasible longer term |
+| **Pessimistic** | CAC $150 (paid ads), support cost $8/user, Opex $1,500 monthly, price unchanged | Break-even users = ($7,500 + $1,500) / (20-8) = 750+ users; not feasible in pilot    |
 
-### Buyer Segment  
-Procurement officers or vendor managers in mid-size B2B companies (20–200 employees) responsible for vendor onboarding.
+---
 
-### Channel Fit  
-Internal pilot with known procurement professionals or collaborators simulating realistic onboarding validation tasks</article></html>
+## Forecast Confidence
+
+- **Uncertainties:** Customer acquisition cost, actual user demand, real support burden  
+- **Evidence limitations:** No live sales or customer payments approved yet; assumed costs and pricing need experimental validation  
+- **Confirms:** Local-first product reduces support complexity (unverified); one-time price model simplifies billing  
+- **Priority next step:** Validate CAC via low-cost customer outreach, run proxy user experiment to test pricing willingness, log support requests in test deploy.
+
+---
+
+## Concrete Proposals for Progress Measurement and Risk Control
+
+### 1. Acquisition Cost Validation Experiment
+
+- **Artifact:** Run limited user recruitment campaign via internal networks; track leads, conversion, and acquisition effort cost  
+- **Success Criteria:** Achieve CAC under $100 with plausible scaling path  
+- **Stop Rule:** If CAC exceeds $150 after 3 attempts, halt paid acquisition trials
+
+### 2. Operating Cost and Support Demand Monitoring
+
+- **Artifact:** Deploy MVP prototype internally; log monthly engineering/support hours, email volume per user  
+- **Success Criteria:** Maintain per-user support under $5, ideally &lt;$3  
+- **Stop Rule:** Exceeding $8/user support cost triggers scope and process revision
+
+### 3. Pricing and Revenue Model Experiment
+
+- **Artifact:** Offer MVP to proxy users at $20 one-time; solicit willingness-to-pay feedback and purchase intent via simulated payment flows  
+- **Success Criteria:** Minimum 30% conversion of engaged proxies to paid purchasers  
+- **Stop Rule:** Conversion below 10% after multiple scenario adjustments
+
+---
+
+# Summary
+
+| Metric                    | Base Case | Optimistic | Pessimistic |
+|---------------------------|-----------|------------|-------------|
+| CAC ($)                   | 100       | 50         | 150         |
+| Price ($)                 | 20        | 20         | 20          |
+| Support cost / user ($)   | 5         | 2          | 8           |
+| Monthly
+
+SENTINEL · cycle 20
+### Audit of Proposed Work (VendorDocCheck Lite MVP)
+
+---
+
+#### Privacy
+- Data stays local-first/offline on user devices; no cloud uploads.  
+- No sensitive customer data collection or transmission.  
+- Compliant with standard data minimization best practices.  
+- **Go:** Meets privacy principles; low risk.
+
+#### Compliance
+- No regulated financial, tax, RIA, or medical advice functions included.  
+- Tool supports internal checklist validation only—no official regulatory filing or certification claims.  
+- Avoids prior rejected areas: no compliance calendar/task automation, tax filing, or medical scheduling.  
+- **Go:** Conceptual compliance risk low; no known regulatory triggers.
+
+#### Security
+- Local-first operation reduces surface for data breach.  
+- Minimal online communication (only for licensing/support) implied—should ensure HTTPS for any web interactions.  
+- No user authentication or cloud storage reduces identity attack risk but requires integrity checks for uploaded checklists to avoid malformed inputs causing app failure.  
+- **Conditional Go:** Apply basic input sanitization and static code analysis before release.
+
+#### Financial Exposure
+- One-time license about $20 with low support cost; very limited financial commitment and exposure.  
+- Acquisition cost estimated low; break-even requires scale (~80 users).  
+- No subscriptions or ongoing liabilities reduce financial risk.  
+- **Go:** Low financial exposure; manageable fixed costs and CAC make MVP reasonable.
+
+#### Unsup</article></html>
