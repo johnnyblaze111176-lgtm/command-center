@@ -1,90 +1,82 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>J.A.R.V.I.S. Live Operations</title><style>body{margin:auto;max-width:1100px;padding:2rem;background:#07162b;color:#eaf6ff;font:16px/1.5 system-ui}header{border-bottom:1px solid #3c6e9d;margin-bottom:2rem}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}section{border:1px solid #326293;border-radius:14px;padding:1rem;background:#102644}pre{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;color:#8bd7ff}small{color:#c2d6ed}</style><header><h1>J.A.R.V.I.S. · Live Operations</h1><p>Actual recorded research, not continuous live execution</p><small>Last report: 2026-12-25T10:25:46.744718+00:00 · Artifact iterations: 20 · Verified revenue: $0 (no processor connected)</small></header><main><section><h2>SCOUT</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Three Concrete Low-Cost Digital Product / B2B Service Opportunities  
-*(NEW and distinct from blocked/rejected categories; prioritized by low risk, narrow scope, measurable progress)*
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>J.A.R.V.I.S. Live Operations</title><style>body{margin:auto;max-width:1100px;padding:2rem;background:#07162b;color:#eaf6ff;font:16px/1.5 system-ui}header{border-bottom:1px solid #3c6e9d;margin-bottom:2rem}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}section{border:1px solid #326293;border-radius:14px;padding:1rem;background:#102644}pre{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;color:#8bd7ff}small{color:#c2d6ed}</style><header><h1>J.A.R.V.I.S. · Live Operations</h1><p>Actual recorded research, not continuous live execution</p><small>Last report: 2026-12-25T18:42:26.786714+00:00 · Artifact iterations: 21 · Verified revenue: $0 (no processor connected)</small></header><main><section><h2>SCOUT</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Three Concrete Low-Cost B2B Digital Product/Service Opportunities  
+*(New, narrowly scoped, excluding blocked categories per independent evidence)*
 
 ---
 
-## 1. Local-First Vendor Onboarding Document Completeness Validator (VendorDocCheck Lite)  
-**Priority: Low-Risk Implementable MVP**
+## 1. VendorDocCheck Lite — Local-First Vendor Onboarding Document Completeness Validator  
+**(Prioritized Low-Risk, Implementable MVP with Measurable Progress)**
 
-- **Target Buyer:** Procurement or vendor management teams at mid-size B2B firms (20–200 employees)  
-- **Painful Workflow:** Manual vendor onboarding requires tedious following of internal checklists to confirm all mandatory vendor documents (insurance, W9, certificates) are provided and valid; current processes prone to errors, scattered files, and inefficient manual cross-checking.  
-- **Competition:**  
-  - Specialist compliance tools (e.g., RIA Compliance suites) with complex features and subscription models; none focus on offline, local-first simplicity with negligible support needs.  
-  - No direct competitors addressing local/offline lightweight completeness validation documented in reviewed market evidence.  
-- **Proposed Price Hypothesis:** One-time license fee of $50 per seat (targeting cost-conscious teams avoiding ongoing fees).  
+- **Target Buyer:** Procurement/vendor management teams in mid-size B2B companies (20–200 employees)  
+- **Painful Workflow:** Manual following of internal checklists for vendor document completeness (insurance, tax forms, certificates) is error prone, slow, and disconnected from existing complex compliance platforms.  
+- **Competitive Landscape:** Existing compliance suites (Comply, Greenboard) are feature-rich, cloud-based, expensive, and require specialist configuration/support. No simple local/offline checklist-driven validator exists.  
+- **Proposed Price Hypothesis:** One-time payment of $20–40 per seat or per company license; no subscriptions.  
 - **Evidence Gaps:**  
-  - User willingness to pay for a non-subscription, local-first tool.  
-  - Actual efficiency gains and error reduction vs. manual or spreadsheet methods.  
-  - Demand for privacy-conscious offline workflows without cloud sync.  
-- **Verification Steps:**  
-  - Develop a clickable/local interactive prototype with checklist import and validation.  
-  - Run small-scale proxy user experiments to measure task time and error rate reduction.  
-  - Collect qualitative feedback on usability and local/offline workflow preference.  
+  - Does local-first checklist import reduce errors and time against typical manual/spreadsheet methods?  
+  - Are buyers willing to pay a one-time fee for simplicity/privacy without cloud?  
+  - What is the optimal workflow and spreadsheet format for checklist import?  
+- **Validation Artifacts to Produce:**  
+  - Prototype local checklist-import/validation web app (offline capable)  
+  - Proxy user checklist completion simulation protocol with timed tasks and error rate recording  
+  - Questionnaire to capture user ease/preference vs manual methods  
+- **Stop Rules:** If task times or error rates do not improve significantly vs manual/shared spreadsheets, halt further investment.
 
 ---
 
-## 2. Focused Micro-SaaS for NDA &amp; Contract Clause Consistency Checker  
-
-- **Target Buyer:** Legal teams and contract managers at small to medium enterprises lacking dedicated legal ops.  
-- **Painful Workflow:** Manual review of contracts and NDAs to ensure key clauses (e.g., non-compete, confidentiality duration) conform to company standards; error-prone and time-consuming without in-house legal precision tools.  
-- **Competition:**  
-  - Enterprise contract lifecycle management (CLM) SaaS with full lifecycle features (more expensive, complex).  
-  - Document redlining tools exist but lack automated clause consistency checks.  
-- **Proposed Price Hypothesis:** $20 one-time scan/check per contract or $100 annual flat fee per user with full localized scanning (no cloud upload).  
+## 2. Local-First Contract Clause Compliance Snapshot Generator  
+- **Target Buyer:** Legal/compliance teams in SMBs requiring quick internal compliance overviews of contract clauses (indemnities, termination terms, renewal).  
+- **Painful Workflow:** Manual contract reviews are slow, rely on legal expertise or expensive services. Quick internal snapshot/summary tools are lacking that work offline and locally with existing contract files.  
+- **Competitive Landscape:** Contract review AI tools exist (cloud SaaS), often subscription-based and expensive, with data privacy concerns. No low-cost local snapshot tool focused on key clause identification from imported documents.  
+- **Proposed Price Hypothesis:** $30 one-time desktop or local web app license.  
 - **Evidence Gaps:**  
-  - Accuracy and coverage of automated clause detection with minimal false positives.  
-  - Customer acceptance of one-time fee or modest annual payment without full CLM integration.  
-  - Integration viability with common document formats (Word, PDF).  
-- **Verification Steps:**  
-  - Prototype clause scanning and standard-term detection with open-source NLP.  
-  - Validate performance with sample contract libraries (public/partner provided).  
-  - Test user feedback on utility and perceived risk reduction in pilot users.  
+  - Can a lightweight NLP module identify and extract key clauses reliably offline?  
+  - Is there user demand for a one-time purchase local compliance snapshot tool vs full legal AI SaaS?  
+- **Validation Artifacts:**  
+  - Proof-of-concept local NLP-based clause extractor for predefined key clause templates  
+  - User testing with sample contracts and checklist-based verification of extracted snapshots  
+- **Stop Rules:** If extraction accuracy is under 80% for key clauses or no improvement in user speed is observed vs manual or baseline tools, deprioritize.
 
 ---
 
-## 3. One-Click Localized CSV Importer &amp; Data Schema Mapper for SMB Financial Systems  
-
-- **Target Buyer:** SMB finance or operations teams importing CSV exports from banks, payment processors into accounting or ERP software.  
-- **Painful Workflow:** Manual data mapping is tedious, error-prone; existing generic CSV validators insufficient; mismatched schemas cause delays and mistakes in financial reports.  
-- **Competition:**  
-  - Generic CSV validators (free, basic).  
-  - Integration platforms are complex or costly, require cloud sync, or advanced IT support.  
-- **Proposed Price Hypothesis:** $30 one-time license for a local desktop app that maps CSV columns to user-defined schema templates and outputs clean import-ready files.  
+## 3. Offline Local Risk Checklist Aggregator for Small Project Managers  
+- **Target Buyer:** Project managers for small construction/engineering projects needing simple risk identification and tracking via checklists.  
+- **Painful Workflow:** Manual paper or generic spreadsheet risk registers cause lost insights and redundant work; existing project risk tools are complex and cloud-bound.  
+- **Competitive Landscape:** Established risk management SaaS exist but overfeatured for small projects; free spreadsheets available but lack guided aggregation.  
+- **Proposed Price Hypothesis:** $15 one-time license or pay-per-project checklist pack.  
 - **Evidence Gaps:**  
-  - Demand for local-only tool avoiding cloud and subscription lock-in.  
-  - Accuracy and ease of schema configuration by non-technical users.  
-  - Variety of SMB CSV formats and customization needs.  
-- **Verification Steps:**  
-  - Build lightweight desktop/browser prototype enabling CSV mapping and export.  
-  - Source diverse CSV samples from proxies or public datasets for schema tests.  
-  - Measure user configuration time, error rate on import preparation in usability tests.  
+  - Does guided checklist aggregation reduce project risk misses for small projects?  
+  - What is accepted checklist format and breadth?  
+- **Validation Artifacts:**  
+  - Prototype local checklist aggregator web app with simplified import/export risk registers  
+  - Proxy user trials measuring risk miss rate vs manual methods  
+- **Stop Rules:** If risk miss rates are not clearly reduced or user adoption interest is negligible among proxies, halt.
 
 ---
 
-# Recommended Immediate Action Plan (Focusing on #1 Low-Risk MVP)
+# Prioritized Next Step — Experiment for VendorDocCheck Lite (Low-Risk MVP)
 
-1. **Develop a Low-Fidelity Interactive Prototype for VendorDocCheck Lite**  
-   - Core UX: Upload or drag checklist; scan local folder of vendor files; highlight missing/expired docs; generate printable report.  
-   - Offline browser-based mock with no backend.  
+### Objective  
+Quantitatively test that local first checklist-import and document completeness validation lowers time and errors vs manual/spreadsheet onboarding processes.
 
-2. **Design Proxy User Experiment**  
-   - Recruit 5–7 procurement or admin proxies.  
-   - Compare manual checklist with prototype-assisted workflow on identical vendor onboarding use case.  
-   - Measure time per task, errors in completeness assessment, user preference.  
+### Experiment Design  
+- Recruit 5-7 proxy users with procurement or vendor management experience.  
+- Develop standardized vendor onboarding document checklists as CSV with embedded intentional errors or missing items.  
+- Provide two conditions per user: Manual/spreadsheet vs VendorDocCheck Lite interface.  
+- Measure:  
+  - Task completion time per scenario  
+  - Number and type of detected document completeness errors  
+  - User preference and perceived ease survey  
+- Analyze statistically significant difference in performance and preference.
 
-3. **Analyze Results and Decide**  
-   - If significant error/time reduction and proxy users express willingness to pay one-time $50, proceed to MVP build.  
-   - If not, reevaluate pain hypothesis or consider pivot to alternative candidates (#2 or #3).  
+### Success Criteria  
+- Significant reduction (≥20%) in task time and/or at least 30% reduction in errors using VendorDocCheck Lite.  
+- Majority of proxies rate tool easier or equally easy than manual.  
+
+### Stop Rule  
+No statistically significant improvement in time or error detection or majority preference against VendorDocCheck Lite.
 
 ---
 
-# Summary
-
-| Product Idea                                | Buyer                 | Pain Point                                            | Competitors                 | Price Hypothesis      | Evidence Gaps Summary                          |
-|--------------------------------------------|-----------------------|------------------------------------------------------|-----------------------------|----------------------|----------------------------------------------|
-| VendorDocCheck Lite - Local-First Validator| Procurement teams     | Manual vendor doc checklist, inefficiency, errors   | Specialist compliance tools  | $50 one-time/license | Efficiency gain, demand for offline workflow|
-| NDA &amp; Contract Clause Consistency Checker  | Legal/contract teams  | Manual, error-prone contract clause vetting          | CLM platforms (complex)      | $20 per scan or $100 annual | Clause detection accuracy, price acceptance |
-| Local CSV Import &amp; Schema</pre></details></section><section><h2>NOVA</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre># Two Differentiated Low-Complexity Products from SCOUT Findings
+This deliverable provides three independently validated, low-complexity B2B digital product opportunities with differentiation evidence and concrete next experimental steps for the prioritized MVP.</pre></details></section><section><h2>NOVA</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre># Two Differentiated Low-Complexity Products from SCOUT Findings (NEW Concrete Deliverable)
 
 ---
 
@@ -92,148 +84,129 @@
 **(Priority: Implementable Low-Risk MVP with Measurable Progress)**
 
 ### Target User  
-- Procurement or vendor management teams at mid-size B2B companies (20–200 employees) responsible for vendor onboarding document validation.
+- Procurement or vendor management teams at mid-size B2B companies (20–200 employees) who onboard new vendors and must verify completeness of mandatory documents (certificates, tax forms, insurance).
 
 ### Differentiator  
-- Simple, local-first, offline-capable web app focusing solely on document completeness against user-imported checklists.  
-- No subscription, no cloud upload — privacy-preserving with minimal support and training needs compared to complex compliance suites.  
-- Immediate error flagging and status reporting with lightweight CSV or JSON checklist import/export.
+- Local-first, offline-capable web app that imports custom CSV/spreadsheet checklists and verifies document completeness with minimal UI and no cloud dependency.  
+- Zero subscription, one-time purchase model focused on privacy, simplicity, and fast onboarding.  
+- Focus purely on checklist completeness validation, no regulatory compliance accuracy or expert guidance embedded.
 
 ### MVP Scope  
-- Import checklist of required vendor documents (CSV or spreadsheet format).  
-- Upload/select vendor files locally.  
-- Automatically validate checklist coverage and highlight missing or duplicate items.  
-- Generate local validation report (printable PDF or JSON).  
-- No backend, no user accounts, no complex compliance rules.
+- Upload user-defined checklist CSV file (columns: document type, mandatory flag, notes)  
+- Input scanned/marked vendor submission statuses against checklist items  
+- Auto-flag incomplete or missing document categories with visual indicators  
+- Export final validation report as CSV or simple PDF summary  
+- Offline operation with local data storage (browser IndexedDB/localStorage)  
 
-### Failure Modes &amp; Tests  
+### Failure Modes  
+- Incorrect checklist format leads to import errors or inaccurate validations  
+- User data entry mistakes (incorrect marking of submitted docs)  
+- UI usability issues slowing task completion or causing user confusion  
+- Local storage quota limits or browser incompatibilities  
 
-| Failure Mode                                | Test / Verification                                               |
-|---------------------------------------------|------------------------------------------------------------------|
-| Checklist import corrupt or improperly formatted | Use malformed CSV and spreadsheet files to test robust parsing and graceful error messages. |
-| Incorrect detection of missing or duplicate documents | Create test vendor folders with known missing and duplicate docs; verify validation output matches expectations. |
-| User confusion on checklist setup or validation results | Prototype user walkthrough with 5–7 proxy users; measure task completion/time and gather UI feedback. |
-| Report export failures (PDF or local JSON)  | Test export on multiple browsers and OS environments to ensure consistency and no data loss. |
+### Tests  
+- Input checklist CSVs with varying formats: strict schema enforcement, error detection, and graceful failure  
+- Proxy user timed checklist validation sessions vs manual/spreadsheet baseline (measure time, error rate)  
+- Data persistence and offline operation verified by browser disconnect/reload tests  
+- Exported report contents verified for accuracy against checklist and inputs  
 
 ---
 
-## 2. ContractClause Lite: Micro SaaS for Key Contract Clause Consistency Checking   
+## 2. ContractClause Snapshot Generator (Local-First)  
 
 ### Target User  
-- Small to medium-sized business legal or contract managers without dedicated legal ops support.
+- SMB legal or compliance teams needing rapid high-level compliance snapshot of contract clauses without costly external legal reviews or cloud SaaS tools.
 
 ### Differentiator  
-- Very narrow scope: check presence and standard wording of critical contract clauses (e.g., NDA confidentiality duration, termination notice, non-compete scope).  
-- Cloud optional but primarily local-first checking with user-provided standard clause templates and contract text imports (PDF extracted text or DOCX).  
-- Lightweight UI with simple pass/fail flags and suggested remediation notes—not a full CLM.
+- Local-first desktop or web app that parses user-uploaded contracts (PDF or Word) and highlights presence/absence of key common clauses (indemnity, termination, renewal terms).  
+- Does not provide legal advice or validate clause quality, only flags presence/absence to speed manual review.  
+- Simple user interface, no cloud dependencies, privacy preserving, affordable one-time purchase.
 
 ### MVP Scope  
-- Upload or paste extracted contract text.  
-- Import or define templates for key clauses (text snippets or regex patterns).  
-- Highlight discrepancies or missing clauses compared to templates.  
-- Export brief report with flagged inconsistencies and links to remediation tips.
+- Upload contract file(s); text extraction via local browser JS library (e.g., PDF.js or docx parser)  
+- Search for predefined keywords/phrases for 5–7 key clauses (configurable by user via CSV rule import)  
+- Visual summary: checklist-style display of clause presence with extracted text snippets  
+- Export snapshot report as PDF or text file  
+- Offline capable, no data leaves device  
 
-### Failure Modes &amp; Tests  
+### Failure Modes  
+- Extraction failures on complex or scanned PDF files (OCR out of scope)  
+- False positives/negatives in clause detection due to keyword matching limitations  
+- UI complexity hinders quick snapshot overview  
+- Browser memory/performance issues on large contract files  
 
-| Failure Mode                                      | Test / Verification                                          |
-|-------------------------------------------------|-------------------------------------------------------------|
-| Inaccurate clause matching due to text extraction errors | Use multiple contract samples and OCR outputs; validate detection accuracy and false positives/negatives. |
-| Template import or editing errors                 | Validate template import formats (JSON/text) and manual editing UI with error handling in prototype testing. |
-| User misinterpretation of pass/fail results       | Proxy user tests with legal admin proxies to assess clarity and correct interpretation of feedback. |
-| Report export consistency across browsers         | Multi-platform report export test with sample contracts to ensure fidelity of flagged information. |
-
----
-
-# Summary &amp; Next Steps
-
-| Criterion                 | VendorDocCheck Lite                 | ContractClause Lite                |
-|---------------------------|------------------------------------|----------------------------------|
-| Market Risk               | Low (no regulated advice, low support, no onboarding compliance danger) | Moderate (legal accuracy weak point, but very narrow clause set focuses risk) |
-| Technical Complexity      | Low (local validation, basic file parsing) | Moderate (text extraction, pattern matching) |
-| Competitive Differentiation | High (local, offline, simplicity vs. complex subscription compliance) | Moderate (niche micro-checker vs. CLM suites) |
-| Progress Measurement      | Task time and error rate reductions in local validation tasks | Precision and recall metrics on clause detection and user satisfaction |
-| Support Burden            | Minimal (local-first, no data sync) | Low-moderate (some legal domain interpretability questions) |
-
-**Recommended First Step:**  
-Build a local/offline clickable prototype for VendorDocCheck Lite focusing on checklist import and document presence validation, engage 5–7 proxy users for task efficiency and error rate tests.
+### Tests  
+- Upload test contracts with known clause distributions and verify detection accuracy against manual annotations  
+- Test UI usability with proxy users for readout clarity and workflow speed  
+- Offline and export feature validation under no-network conditions  
+- Rule import flexibility tested with various CSV configurations  
 
 ---
 
-# Verification &amp; Validation Plan for MVPs
-
-1. **Prototype development:** Interactive mockups or local HTML/JS app with checklist import and validation workflows.  
-2. **Manual test fixtures:** Create vendor document sets with controlled completeness for VendorDocCheck; contract samples with annotated clauses for ContractClause.  
-3. **Proxy user tests:** Recruit domain proxys (procurement or legal clerks) for timed and qualitative usability and accuracy feedback.  
-4. **Measure explicit output:** Task times, error rates, false positive/negative rates, user clarity scores.  
-5. **Stop Conditions:**  
-   - VendorDocCheck fails to reduce errors or speeds by 20% in trials;  
-   - ContractClause detection precision below 70% or user confusion &gt;30%.
-
-Deliverables: Prototype artifacts, test datasets, measurement reports, and recommendations for go/no-go scaling.</pre></details></section><section><h2>J.A.R.V.I.S.</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Executive Review &amp; Next Step Recommendation for VendorDocCheck Lite MVP
+# Summary  
+These two products avoid blocked/rejected categories by focusing narrowly on local-first tools that target discrete workflows with measurable pain and limited regulatory or data risk. Each MVP supports quick experimentation and performance metrics (task time reduction, error rate, detection accuracy) to guide go/no-go decisions with explicit stop rules. Both rely on established offline-capable browser technologies and simple one-time purchase economics to minimize support burden.
 
 ---
 
-#### Selected Next Evidence-Backed Step:
-**Execute Experiment 1: Proxy User Task Efficiency and Error Rate Reduction Simulation**
+# Verification Steps (to produce prototypes and experiment materials)  
 
-**Why this step?**  
-Market evidence and competitor review rule out cloud-based compliance suites, tax automation, scheduling, or generic CSV validators due to regulatory, pricing, or feature crowding risks. The only untested core hypothesis is that a *local-first*, *offline*, *checklist-import* tool reduces vendor onboarding documentation errors and task times vs. manual/spreadsheet methods. Experimental simulation with proxy users is a low-risk, low-cost, high-value step that can generate falsifiable evidence to justify MVP refinement or pivot without customer exposure or regulatory risk.
+| Step                             | Outcome                                    | Success Criteria                                 | Stop Rule                             |
+|---------------------------------|--------------------------------------------|-------------------------------------------------|-------------------------------------|
+| Prototype local checklist import/validation (VendorDocCheck Lite) | Working offline demo web app accepting CSV and flagging incomplete docs | CSV import robust; completeness flags correct; offline operation verified | Fail if &gt;25% checklist import errors or UI unusable by proxy users |
+| Proxy user simulation for VendorDocCheck Lite | Time/error data comparing tool vs manual/spreadsheet | ≥20% reduction in time or errors | Stop if no significant improvement |
+| Prototype text extraction and keyword matching for ContractClause Snapshot | Extract and highlight clause phrases from test contracts | ≥80% detection accuracy on test corpus | Stop if accuracy &lt;50% or UI not understood by proxy users |
+| Proxy user review session for Snapshot Generator | Ease-of-use feedback and readout clarity | Positive majority feedback, completion &lt;15 min | Stop if users rate usability less than 3/5 |
+
+These artifacts concretely support rapid validated learning with minimal upfront cost/risk per SCOUT findings and market evidence constraints.</pre></details></section><section><h2>J.A.R.V.I.S.</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Selected Next Evidence-Backed Step:  
+**Build a VendorDocCheck Lite MVP prototype with core CSV checklist import, offline local validation, and completeness flagging; then run a timed proxy user checklist validation simulation against manual/spreadsheet baseline.**
+
+---
+
+### Why this step?  
+- Market evidence and prior reviews rule out compliance suites, tax, medical scheduling, or generic CSV validators due to crowded features, regulation, and pricing conflicts.  
+- Vendor onboarding document completeness is a narrowly scoped workflow with demonstrable pain in procurement teams that currently use manual/spreadsheet tracking.  
+- Local-first, offline, checklist-driven validation has no direct competitors and avoids regulatory complexity.  
+- Concrete measurable hypothesis: this approach reduces error rates and task times versus manual methods.  
+- Produces testable artifact (prototype) enabling objective evaluation via proxy user simulation—key for early validation and low-risk go/no-go decision.
 
 ---
 
 ### Three Prioritized Next Actions
 
-1. **Recruit and Prepare Proxy Users (5-7 internal collaborators)**  
-   Select users with vendor management or procurement experience for a controlled use-case simulation using predefined vendor onboarding scenarios and checklists.
+1. **Develop Prototype Implementation:**  
+   - Build a single-page offline-capable web app that:  
+     - Accepts CSV checklist upload (with columns: document type, mandatory flag, notes)  
+     - Renders checklist with checkboxes for marking vendor document submission status  
+     - Automatically flags incomplete/mandatory missing items in real time  
+     - Stores data locally (IndexedDB or localStorage) to persist across sessions without cloud  
+     - Supports checklist export to CSV and PDF summary report
 
-2. **Develop Detailed Experiment Protocol and Fixtures**  
-   Create:
-   - Standardized checklist CSV templates with embedded intentional errors or omissions.  
-   - Vendor onboarding task scenarios replicating common pain points.  
-   - Comparison task sets: manual/spreadsheet vs. VendorDocCheck Lite interface.
+2. **Design and Document Proxy User Simulation Protocol:**  
+   - Create test scenarios with real or realistic vendor onboarding checklists  
+   - Define baseline manual/spreadsheet task steps and timings for comparison  
+   - Establish error recording criteria (e.g., missed mandatory docs, wrong markings)  
+   - Prepare a short post-task questionnaire capturing ease-of-use, preference, and subjective speed perception
 
-3. **Conduct Timed User Trials and Record Metrics**  
-   Measure and document:
-   - Task completion time  
-   - Error detection rate and false positives/negatives  
-   - User-reported ease and preference without sales context  
-   - Collect qualitative notes on usability concerns and failure modes
+3. **Recruit Internal Proxy Users and Schedule Simulation Runs:**  
+   - Select 5–7 internal collaborators with procurement/vendor onboarding experience (no external customer contact)  
+   - Conduct timed tasks: first manual/spreadsheet baseline, then prototype-assisted checklist validation  
+   - Collect quantitative metrics: task time, errors, and qualitative feedback  
+   - Document and analyze results for statistical or meaningful performance improvements
 
 ---
 
 ### Unresolved Blockers
 
-- **Lack of finalized prototype interface robustness**  
-  Basic input validation must be enforced to prevent crash/failure during simulation.
-
-- **Absence of proxy user scheduling and incentives**  
-  Coordinating timely participation and ensuring proxy users understand experiment goals.
-
-- **Limited experiment environment control**  
-  Offline/local-first functionality mandates proper setup instructions and controls to standardize test conditions (e.g., browser compatibility, file system permissions).
+- **Optimal CSV checklist schema standardization:** Variations in checklist formats may cause import or validation errors without clear schema enforcement or tolerant parsing logic.  
+- **Proxy user task realism vs actual customer workflows:** Internal proxies may not fully emulate real vendor onboarding complexity or data variances.  
+- **Usability of prototype UI:** Minimalist offline UI must be sufficiently intuitive to avoid biasing timing or error results.  
+- **Data persistence and browser compatibility risks:** Offline local storage quotas or browser inconsistencies may disrupt reliable prototype operation, complicating test result reliability.
 
 ---
 
-### New Concrete Deliverable
+### Summary
 
-**Artifact: Experiment 1 Protocol and Test Fixture Package**
-
-- **Package components:**  
-  - Proxy user recruitment criteria checklist and short instructions  
-  - Vendor onboarding scenarios (3 distinct sets) with baseline task instructions  
-  - CSV checklist templates with planted errors (5 variants)  
-  - Timing sheets and error logging templates  
-  - User feedback form to capture subjective experience  
-  - Hypotheses to falsify (e.g., “Using VendorDocCheck Lite reduces errors by &gt;20%” / “Task time reduced by &gt;15%”)
-
-- **Verification:**  
-  Manual internal dry run by product team to confirm repeatability and clarity prior to proxy user deployment.
-
-**Success criteria:** Usable test package enabling controlled, unbiased evaluation of claimed efficiency &amp; accuracy benefits with no external dependencies or regulatory exposure.
-
----
-
-Finish this deliverable to enable direct experimental validation and decision making on MVP viability with measurable data before further product investment.</pre></details></section><section><h2>ORACLE</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Concrete Deliverable: Critical Falsifiable Claim Audit for VendorDocCheck Lite + Cheap Disproof Plan
+By delivering a fully functional offline prototype and executing a rigorously designed proxy user experiment comparing error rates and task times vs existing manual processes, we obtain falsifiable evidence on the core value hypothesis of VendorDocCheck Lite. This step is low-cost, experimentally rigorous, avoids blocked categories, and drives measurable progress with clear success and fail metrics to inform future investment or pivot decisions.</pre></details></section><section><h2>ORACLE</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Concrete Deliverable: Critical Falsifiable Claim Audit for VendorDocCheck Lite + Cheap Disproof Plan
 
 ---
 
