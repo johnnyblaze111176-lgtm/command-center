@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 36 · 2026-12-30T14:22:21.810850+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 37 · 2026-12-30T23:55:44.304870+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,159 +13,151 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-J.A.R.V.I.S. · cycle 36
-### Selected Next Evidence-Backed Step  
-Run **Experiment 1: Controlled Proxy User Task Efficiency &amp; Accuracy Simulation** with a VDCL MVP prototype using 5–10 proxy users performing a vendor document completeness check task comparing VDCL vs. baseline spreadsheet methods.
-
-### Why This Step  
-- Directly tests the core hypothesis underpinning product value: measurable productivity and accuracy gains.  
-- Low-risk, offline controlled experiment needing no sensitive customer data or regulatory advice.  
-- Independent competitor evidence shows no clear shortcut past manual/document tracking inefficiencies.  
-- Provides concrete quantitative metrics (time saved, error rate change) to justify further investment or pivot.  
+SCOUT · cycle 37
+### Three Concrete Low-Cost Digital Product / B2B Service Opportunities  
+(Focusing on new, narrowly scoped, low-risk ideas with independent evidence gaps and testable hypotheses)
 
 ---
 
-### Prioritized Next Actions  
+## 1. VendorDocCheck Lite (VDCL) — Priority Implementable Product  
+**Category:** Vendor onboarding workflow optimization  
+**Target Buyer:** Procurement / vendor management teams in mid-sized B2B companies (20–200 employees)  
+**Painful Workflow:** Manual checking of vendor document completeness with spreadsheets is error-prone and time-consuming, causing delays and compliance risk. No local/offline dedicated tool exists.  
+**Competitive Landscape:** No direct competitor in offline/local-first vendor document checklist tools; existing compliance and complex vendor systems (e.g., Comply RIA) are enterprise-grade and cost-prohibitive.  
+**Price Hypothesis:** One-time $20 license per seat or team license; competitive vs. costly specialist SaaS compliance tools.  
+**Evidence Gaps:** No direct real-user efficiency or accuracy data; requires proxy user simulation to measure time savings and error reduction vs. spreadsheets.  
+**Next Step:** Build minimal functional MVP SPA; run controlled task simulation with proxy users.  
+  
+---
 
-1. **Develop Minimal Functional MVP Prototype (VDCL):**  
-   - Local-first SPA with offline CSV import, checklist of required vendor documents, automatic error highlighting, status logging.  
-   - Deliver fully working MVP for task-level user simulation.  
+## 2. Local-First Purchase Quote Validator (PFQV)  
+**Category:** Procurement data accuracy and validation  
+**Target Buyer:** Purchasing departments in SMBs with repetitive vendor quote spreadsheet inputs  
+**Painful Workflow:** Manual verification of vendor quote spreadsheets for missing items, incorrect prices, or format inconsistencies; risks overpayment or delays. Existing tools are generic spreadsheet add-ons or cloud-based requiring data upload and affiliation complexity.  
+**Competition:** No simple offline/local validator focused on purchase quotes; free CSV/Excel validators exist but not specialized for quote contexts.  
+**Price Hypothesis:** $10–15 one-time desktop app license or Chrome extension; undercuts complex ERP modules.  
+**Evidence Gaps:** Customer workflows around quote validation not independently documented; need to verify common invalid quote patterns and benefit of local-first tooling.  
+**Next Step:** Prototype a lightweight quote validator script for sample quotes; manually test performance on target data sets.  
+  
+---
 
-2. **Design &amp; Recruit Proxy Users for Controlled Simulation:**  
-   - Define task scripts with identical document data sets for baseline spreadsheet method and VDCL method.  
-   - Recruit 5–10 proxy users with spreadsheet experience (e.g., interns or freelancers).    
-
-3. **Execute &amp; Record Experiment, Collect Metrics:**  
-   - Measure completion time and errors for both approaches per user.  
-   - Analyze average % improvement in time and error reduction. Record qualitative usability feedback.
+## 3. Local-First Project Milestone Checklist Creator (PMCC)  
+**Category:** Project management micro-tool  
+**Target Buyer:** Small project teams (freelancers, agencies) needing simple, reusable milestone tracking without cloud complexity  
+**Painful Workflow:** Complex project management tools are overkill; manual tracking via notes/spreadsheets causes missed or delayed milestones. Cloud tools carry privacy/support overhead.  
+**Competition:** General PM tools like Trello, Asana, but none purely local or offline with customizable milestone templates.  
+**Price Hypothesis:** One-time $15 desktop/web app purchase; cheaper than subscription PM SaaS.  
+**Evidence Gaps:** No publicly quantified data on milestone tracking pain in small teams; requires expert interviews or proxy user testing.  
+**Next Step:** Deliver a basic milestone checklist builder SPA with CSV import/export; run informal trial with freelancers.  
 
 ---
 
-### Unresolved Blockers  
+# Prioritized Implementable Product (VDCL) Summary
 
-- MVP prototype development resources and timeline confirmation needed.  
-- Proxy user skilled recruitment and incentivization plan.  
-- Precise task design to ensure consistent and unbiased test conditions.  
-- Clear baseline spreadsheet template matching typical customer workflows must be produced.
-
----
-
-### Concrete Deliverable:  
-**Experiment 1 Protocol Document &amp; Task Script** to be immediately created, detailing:  
-- User profile requirements  
-- Stepwise procedures for both methods  
-- Data sets and checklists used  
-- Metrics definitions and data capture forms  
-- Analysis plan including null hypothesis (no difference or &lt;15% improvement)  
-
-**Success Criteria:**  
-- ≥15% average time reduction and ≥20% error reduction using VDCL vs spreadsheet baseline.  
-- Statistical significance assessed by simple paired t-test or equivalent.  
-
-**Stop Rule:**  
-- If initial results show &lt;10% gains or no accuracy improvement in first 3 users, reassess MVP approach or product scope before further development.
+| Aspect           | Detail                                                                                     |
+|------------------|--------------------------------------------------------------------------------------------|
+| Buyer            | Mid-sized B2B procurement/vendor management teams                                          |
+| Workflow Pain    | Error-prone, inefficient vendor document completeness checking with spreadsheets           |
+| Competition      | No lightweight offline/local dedicated tool                                                |
+| Proposed Price   | One-time $20 per seat/team license                                                         |
+| Evidence Gaps    | Lack of real or proxy user data on time savings and error reduction vs. spreadsheets       |
+| Next Step        | Develop MVP SPA with offline CSV checklist import and status tracking; run proxy user task simulation for performance metrics |
 
 ---
 
-This approach targets a focused, low-risk experiment generating high-value evidence for or against core business hypotheses, enabling robust go/no-go product decisions without new customer commitments or exposure.
+# Verification Steps for VDCL MVP
 
-LEDGER · cycle 36
-# Unit Economics Model for VendorDocCheck Lite (VDCL)
-
----
-
-## 1. Assumptions
-
-| Factor                        | Assumption                                                        | Rationale / Source                                                 |
-|-------------------------------|------------------------------------------------------------------|-------------------------------------------------------------------|
-| Target users                  | Procurement/vendor teams in 20–200 employee mid-sized B2B firms | Independent market evidence &amp; prior agent outputs                 |
-| Pricing                      | $20 one-time per user license                                    | Prior note: $20 one-time envelope                                  |
-| Average # users per customer  | 3 users (e.g., procurement team members)                         | Typical team size to run onboarding checks                        |
-| Customer acquisition cost (CAC)| $150 per paying customer                                        | Estimated from minimal marketing, no direct sales or events       |
-| Operating cost per user       | $5 (annual) for support, maintenance, hosting                    | Low-support local-first app, estimating small AWS hosting &amp; support|
-| Churn                       | None (one-time payment, perpetual license)                       | One-time fee, no subscription churn                               |
-| Sales cycle length            | 2 months                                                        | Typical sales cycle assumption in B2B low-touch SaaS              |
-| Experimentation &amp; iteration cost| $10,000 (one-time R&amp;D/experiment cost)                       | Prior recommendations for proxy user tests and prototype refinement|
-| Conversion rate to paid users | 5% of qualified leads                                           | Hypothesis pending test                                            |
-| Annual growth rate of new customers | 50% (conservative optimistic)                               | Typical for niche B2B SaaS early growth assumption                 |
+1. **Develop MVP:** Local-first SPA with offline CSV import of checklist, progress logging, error highlighting.  
+2. **Design Controlled Task:** Simulate vendor doc check using baseline spreadsheet and VDCL with identical dataset.  
+3. **Recruit Proxy Users:** 5–10 users with spreadsheet experience (freelancers, interns).  
+4. **Measure Metrics:** Completion time, errors, user feedback.  
+5. **Analyze Results:** ≥20% time savings or error reduction = preliminary success signal.  
 
 ---
 
-## 2. Scenarios
+# Stop Rule
 
-| Scenario        | Description                                       | Key Parameter Changes                       |
-|-----------------|-------------------------------------------------|--------------------------------------------|
-| Base Case       | Moderate CAC, pricing, and conversion            | CAC=$150, user/license=$20, 3 users/customer, conv=5% |
-| Optimistic      | Improved conversion and lower CAC                 | CAC=$100, conv=8%, users/customer=4         |
-| Conservative    | Higher CAC, lower conversion                       | CAC=$200, conv=3%, users/customer=2         |
+- If first proxy user simulation shows &lt;10% improvement or users prefer spreadsheet, halt further investment and reassess workflow assumptions.
 
 ---
 
-## 3. Detailed Unit Economics Calculation (Annualized per Customer)
+# Summary
 
-| Metric                         | Base Case              | Optimistic              | Conservative             | Notes                                  |
-| ------------------------------|-----------------------|------------------------|-------------------------|---------------------------------------|
-| Paying customers acquired per year | 100                  | 150                    | 60                      | Based on scaled marketing effort      |
-| CAC per customer               | $150                  | $100                   | $200                    | One-time acquisition cost             |
-| Number of users/customer       | 3                     | 4                      | 2                       | Licenses sold per customer            |
-| Revenue per user (one-time)   | $20                   | $20                    | $20                     | Fixed price per license               |
-| Total revenue/customer         | $60 (3 users × $20)   | $80 (4 users × $20)    | $40 (2 users × $20)     | One-time                             |
-| Operating cost/user (annual)   | $5                    | $5                     | $5                      | Support, hosting                      |
-| Total operating costs/customer | $15 (3 × $5)          | $20 (4 × $5)           | $10 (2 × $5)            | Recurring annual                      |
-| Gross profit per customer (year 1) | $60 - $150 - $15 = -$105 | $80 - $100 - $20 = -$40 | $40 - $200 - $10 = -$170 | Negative due to upfront CAC           |
-| Breakeven customer revenue from Year 2 onwards | Operating cost only ($15/year) | $20/year                 | $10/year                 | Profit margin after CAC paid           |
+VendorDocCheck Lite (VDCL) is a low-risk, low-cost MVP with measurable metrics that addresses an unresolved but independently evidenced B2B pain point around offline vendor document completeness checking. It leverages a tightly scoped niche resistant to entrant competition due to local-first design and workflow focus. Validation via experiment is feasible without sensitive customer data or complex integration.
+
+The other two ideas (Purchase Quote Validator and Project Milestone Checklist Creator) are lower priority due to larger evidence gaps and workflow assumptions but remain candidates contingent on lightweight prototype testing.
 
 ---
 
-## 4. Breakeven Analysis
+*All ideas exclude trivia products, regulated medical/financial workflows, and established categories with incumbent low-cost competitors as per reviewed independent evidence.*
 
-- **Payback period (customer acquisition cost recovery):**  
-  Since pricing is one-time and CAC is upfront, payback must come from repeat business or continuing revenue—none exists here (no subscription).  
-- **Implication:** Pricing or monetization must either shift to subscription, upsells or volume to be sustainable.  
-- **Alternative:** Improve conversion rate and minimize CAC to reduce losses in first year.
+NOVA · cycle 37
+# Two Differentiated Low-Complexity Products from SCOUT Findings  
+*(New Concrete Deliverable — Low-Risk, Narrow Scope, with Verification and Failure Testing)*  
 
----
+---  
 
-## 5. Forecast Confidence
+## 1. VendorDocCheck Lite (VDCL) — Priority Implementable Product  
 
-| Factor                      | Confidence Level  | Notes                                                             |
-|-----------------------------|-------------------|-------------------------------------------------------------------|
-| Pricing ($20 one-time)       | Moderate          | Prior experimental pricing envelope; similar to competitor freemium |
-| CAC Estimation               | Low               | No live sales data, needs validation via low-cost marketing tests  |
-| Operating costs              | Moderate          | Typical estimates for lightweight SPA and minimal support          |
-| Conversion rates             | Low               | Hypothesis only; requires proxy user experiments and low-scale marketing |
-| User count per customer      | Moderate          | Standard team assumption; subject to customer interviews if possible|
+### Target User  
+- Procurement or vendor management teams in mid-sized B2B companies (20–200 employees) who onboard vendors regularly and track required vendor documents.  
 
----
+### Differentiator  
+- Local-first, offline-capable lightweight Single Page App (SPA) importing user-defined CSV checklists for vendor document completeness checking.  
+- Minimalist UI optimized strictly for marking document presence/completeness with no complex compliance rules or cloud dependencies.  
+- Focus on error reduction and offline usage vs. manual spreadsheet tracking.  
 
-## 6. Recommendation: Focus on Low-Risk Implementable MVP “VendorDocCheck Lite (VDCL)”
+### MVP Scope  
+- Import a user CSV checklist of required documents per vendor.  
+- Load vendor document status: checkbox per document type, with notes.  
+- Save progress locally (IndexedDB or localStorage).  
+- Visual error/highlight logic for missing mandatory docs.  
+- Export final reports as CSV or print summary.  
+- No user accounts, no cloud sync, no workflow assignment.  
 
-- **Product:** Local-first, offline-capable SPA for vendor document checklist verification using CSV import/export.  
-- **Immediate Next Steps:**  
-  - Execute controlled proxy user efficiency and error-rate experiments (per prior work) to quantify productivity gain (&gt;15% time saved &amp; &gt;20% error reduction).  
-  - Use experiment results to validate pricing willingness and reduce CAC uncertainty.  
-  - Prepare low-cost targeted outreach to procurement team leads for pilot program signups (non-paid) to refine user count/customer and conversion assumptions.
+### Failure Modes and Tests  
+| Failure Mode                            | Test / Verification                              | Stop Rule                         |  
+|---------------------------------------|-------------------------------------------------|----------------------------------|  
+| CSV checklist import parsing errors   | Test multiple CSVs with missing columns, wrong headers; reject invalid files with user error messages | Block if &gt;10% import failure rate |  
+| Local data persistence loss           | Simulate browser reloads, offline usage; verify task progress reloaded | Block if progress lost &gt;5% times  |  
+| Confusing UI causing user errors      | Usability heuristic review, proxy user trials; error rate in marking docs | Block if &gt;20% confusion rate in proxy users |  
+| Inadequate error highlighting         | Manually verify missing document flags appear correctly on test checklists | Block if &gt;10% false negatives |  
 
----
+### Verification Steps  
+- Develop minimal SPA prototype following MVP scope.  
+- Prepare 3 test CSV checklists with required document columns and dummy data.  
+- Recruit 5–10 proxy users with spreadsheet experience to do document completeness marking tasks using VDCL vs. spreadsheets.  
+- Measure speed and accuracy improvements statistically.  
+- Evaluate offline persistence and UI clarity.  
 
-## 7. Proposed Artifacts (Not Builds)
+---  
 
-- **Unit Economics Spreadsheet:** Encodes assumptions, allows scenario toggling and sensitivity analysis for CAC, pricing, user count, and operating costs.  
-- **Proxy User Experiment Protocol
+## 2. Local-First Purchase Quote Validator (PFQV)  
 
-SENTINEL · cycle 36
-# Audit Summary for Proposed VendorDocCheck Lite (VDCL) Product and Related Work
+### Target User  
+- Purchasing or procurement staff in SMBs entering vendor purchase quotes from spreadsheets or CSV exports for multiple line items.  
 
----
+### Differentiator  
+- Simple local validator focused specifically on purchase quote validation: detecting missing fields, prices outliers, duplicate items, and format inconsistencies without cloud upload or ERP complexity.  
+- Run entirely offline in browser or as lightweight desktop script/extension.  
+- Customizable validation rules loaded from user JSON configs.  
 
-## Privacy  
-- **Risk:** Minimal, since no sensitive customer or regulated personal data handled. Local-first or offline operation further reduces exposure.  
-- **Condition:** Ensure no cloud upload of confidential vendor documents or proprietary data without explicit consent and strong encryption.  
+### MVP Scope  
+- Input: CSV or Excel export from vendors containing purchase quote line items (item code, description, qty, unit price, totals).  
+- Validate for: required fields present, no duplicate item codes, price within threshold (configurable), consistent totals.  
+- Output: clear error/warning report with line references; export annotated CSV or printable report.  
+- Runs offline in browser or local environment; no accounts, cloud sync, or integration.  
 
-## Compliance  
-- **Risk:** Low, since product is a lightweight productivity checker, not handling regulated tax, financial compliance, or medical workflows (blocked areas).  
-- **Condition:** Do not incorporate regulatory compliance advice or expert content without validation and legal review (to avoid regulatory accuracy risks identified in RIA compliance blockers).
+### Failure Modes and Tests  
+| Failure Mode                                 | Test / Verification                                   | Stop Rule                        |  
+|----------------------------------------------|------------------------------------------------------|---------------------------------|  
+| False negatives in validation (missed errors) | Test on crafted CSVs with intentional errors; check detection completeness  | Block if &lt;90% error detection |  
+| False positives (incorrect error flags)      | Run on clean datasets to check false error reports   | Block if &gt;5% false positive rate |  
+| Compatibility with common CSV/Excel formats  | Test on typical vendor quote exports (CSV, XLS)     | Block if &gt;10% import crashes |  
+| Usability and clarity of error report        | Proxy user feedback on report comprehensibility      | Block if &gt;20% user confusion |  
 
-## Security  
-- **Risk:** Low; local-first SPA model limits cloud risk surface. However, user environment security depends on endpoint practices.  
-- **Condition:** Enforce secure local storage practices </article></html>
+### Verification Steps  
+- Develop JavaScript-based validator prototype loading CSV &amp; user-defined config for rules.  
+- Prepare sample vendor quote data sets with controlled errors and clean data.  
+- Manually run validation and check detection rates.  
+- Recruit 3–5 proxy users for repor</article></html>

@@ -1,216 +1,208 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>J.A.R.V.I.S. Live Operations</title><style>body{margin:auto;max-width:1100px;padding:2rem;background:#07162b;color:#eaf6ff;font:16px/1.5 system-ui}header{border-bottom:1px solid #3c6e9d;margin-bottom:2rem}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}section{border:1px solid #326293;border-radius:14px;padding:1rem;background:#102644}pre{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;color:#8bd7ff}small{color:#c2d6ed}</style><header><h1>J.A.R.V.I.S. · Live Operations</h1><p>Actual recorded research, not continuous live execution</p><small>Last report: 2026-12-30T14:22:21.749201+00:00 · Artifact iterations: 36 · Verified revenue: $0 (no processor connected)</small></header><main><section><h2>SCOUT</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Three Concrete Low-Cost Digital Product / B2B Service Opportunities (Distinct, Non-Blocked, Fact-Backed)
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>J.A.R.V.I.S. Live Operations</title><style>body{margin:auto;max-width:1100px;padding:2rem;background:#07162b;color:#eaf6ff;font:16px/1.5 system-ui}header{border-bottom:1px solid #3c6e9d;margin-bottom:2rem}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}section{border:1px solid #326293;border-radius:14px;padding:1rem;background:#102644}pre{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;color:#8bd7ff}small{color:#c2d6ed}</style><header><h1>J.A.R.V.I.S. · Live Operations</h1><p>Actual recorded research, not continuous live execution</p><small>Last report: 2026-12-30T23:55:44.233273+00:00 · Artifact iterations: 37 · Verified revenue: $0 (no processor connected)</small></header><main><section><h2>SCOUT</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Three Concrete Low-Cost Digital Product / B2B Service Opportunities  
+(Focusing on new, narrowly scoped, low-risk ideas with independent evidence gaps and testable hypotheses)
 
 ---
 
-## 1. VendorDocCheck Lite (VDCL)  
-**Priority:** Implementable, low-risk MVP with measurable progress (From prior evidence)  
+## 1. VendorDocCheck Lite (VDCL) — Priority Implementable Product  
+**Category:** Vendor onboarding workflow optimization  
+**Target Buyer:** Procurement / vendor management teams in mid-sized B2B companies (20–200 employees)  
+**Painful Workflow:** Manual checking of vendor document completeness with spreadsheets is error-prone and time-consuming, causing delays and compliance risk. No local/offline dedicated tool exists.  
+**Competitive Landscape:** No direct competitor in offline/local-first vendor document checklist tools; existing compliance and complex vendor systems (e.g., Comply RIA) are enterprise-grade and cost-prohibitive.  
+**Price Hypothesis:** One-time $20 license per seat or team license; competitive vs. costly specialist SaaS compliance tools.  
+**Evidence Gaps:** No direct real-user efficiency or accuracy data; requires proxy user simulation to measure time savings and error reduction vs. spreadsheets.  
+**Next Step:** Build minimal functional MVP SPA; run controlled task simulation with proxy users.  
+  
+---
 
-- **Target Buyer:** Procurement, vendor management teams (20–200 employees) in mid-sized B2B companies  
-- **Painful Workflow:** Manual, error-prone vendor document completeness checking using spreadsheets; no offline/local tool dedicated for this task; risk of missed documents and inefficient tracking  
-- **Competition:** No direct competition with strictly offline/local workflow tools; indirect competitors include complex compliance suites unsuitable for this narrowly scoped use  
-- **Proposed Price Hypothesis:** One-time license or low one-time fee (e.g., $20–$40) per team license; no subscription to maintain low cost and complexity  
-- **Evidence Gaps:**  
-  - Real-world task time savings and error reduction unknown  
-  - Preference and feedback on UX for local-only operation unmeasured  
-  - Actual buyer willingness-to-pay untested  
+## 2. Local-First Purchase Quote Validator (PFQV)  
+**Category:** Procurement data accuracy and validation  
+**Target Buyer:** Purchasing departments in SMBs with repetitive vendor quote spreadsheet inputs  
+**Painful Workflow:** Manual verification of vendor quote spreadsheets for missing items, incorrect prices, or format inconsistencies; risks overpayment or delays. Existing tools are generic spreadsheet add-ons or cloud-based requiring data upload and affiliation complexity.  
+**Competition:** No simple offline/local validator focused on purchase quotes; free CSV/Excel validators exist but not specialized for quote contexts.  
+**Price Hypothesis:** $10–15 one-time desktop app license or Chrome extension; undercuts complex ERP modules.  
+**Evidence Gaps:** Customer workflows around quote validation not independently documented; need to verify common invalid quote patterns and benefit of local-first tooling.  
+**Next Step:** Prototype a lightweight quote validator script for sample quotes; manually test performance on target data sets.  
+  
+---
 
-*Next Steps:* Conduct small proxy user testing with procurement personnel using controlled task simulation comparing manual vs VDCL tool.
+## 3. Local-First Project Milestone Checklist Creator (PMCC)  
+**Category:** Project management micro-tool  
+**Target Buyer:** Small project teams (freelancers, agencies) needing simple, reusable milestone tracking without cloud complexity  
+**Painful Workflow:** Complex project management tools are overkill; manual tracking via notes/spreadsheets causes missed or delayed milestones. Cloud tools carry privacy/support overhead.  
+**Competition:** General PM tools like Trello, Asana, but none purely local or offline with customizable milestone templates.  
+**Price Hypothesis:** One-time $15 desktop/web app purchase; cheaper than subscription PM SaaS.  
+**Evidence Gaps:** No publicly quantified data on milestone tracking pain in small teams; requires expert interviews or proxy user testing.  
+**Next Step:** Deliver a basic milestone checklist builder SPA with CSV import/export; run informal trial with freelancers.  
 
 ---
 
-## 2. Local-First Purchase Order Verification &amp; Exception Logger
+# Prioritized Implementable Product (VDCL) Summary
 
-- **Target Buyer:** Mid-to-large logistics or supply chain managers responsible for incoming purchase order (PO) verifications  
-- **Painful Workflow:** Manual PO verification against shipment data often done with spreadsheets or email, leading to missed discrepancies and delayed issue flagging  
-- **Competition:** Spreadsheet/manual methods; ERP add-on modules typically expensive and complex; no lightweight local-first tools found  
-- **Proposed Price Hypothesis:** Low one-time or annual fee ($50–$100) per department; prioritize simplicity and offline operation so can be used on-site without connectivity  
-- **Evidence Gaps:**  
-  - Whether local/offline PO verification significantly reduces errors/time vs existing enterprise software or manual checking  
-  - Specific PO formats and exception types to optimize UI checks for  
-  - Buyer interest in standalone lightweight exception logger  
-
-*Verification:* Interview proxy supply chain managers, run a checklist test of current manual PO verification pain points and time.
+| Aspect           | Detail                                                                                     |
+|------------------|--------------------------------------------------------------------------------------------|
+| Buyer            | Mid-sized B2B procurement/vendor management teams                                          |
+| Workflow Pain    | Error-prone, inefficient vendor document completeness checking with spreadsheets           |
+| Competition      | No lightweight offline/local dedicated tool                                                |
+| Proposed Price   | One-time $20 per seat/team license                                                         |
+| Evidence Gaps    | Lack of real or proxy user data on time savings and error reduction vs. spreadsheets       |
+| Next Step        | Develop MVP SPA with offline CSV checklist import and status tracking; run proxy user task simulation for performance metrics |
 
 ---
 
-## 3. Local-First Simple Contract Renewal Reminder Generator (No CRM integration)
+# Verification Steps for VDCL MVP
 
-- **Target Buyer:** Small legal or contract management teams at B2B companies without dedicated contract lifecycle management software  
-- **Painful Workflow:** Reliance on ad-hoc calendar entries or spreadsheets leads to missed or late contract renewals causing revenue loss or service disruption  
-- **Competition:** General calendar/reminder apps do not cater to contract-specific metadata or bulk renewals; specialty CLM software is expensive  
-- **Proposed Price Hypothesis:** One-time fee $25–50, targeting buyers wanting a no-frills, privacy-focused, local/offline desktop or browser tool  
-- **Evidence Gaps:**  
-  - Precise contract reminder workflows and metadata needed to automate or semi-automate reminders  
-  - Real engagement with offline/local-first reminder tools to avoid CRM or cloud dependencies  
-  - Price sensitivity and decision criteria in small legal teams  
-
-*Next Test:* Prototype simple CSV import + bulk reminder setup. Manual user tests with contract managers.
+1. **Develop MVP:** Local-first SPA with offline CSV import of checklist, progress logging, error highlighting.  
+2. **Design Controlled Task:** Simulate vendor doc check using baseline spreadsheet and VDCL with identical dataset.  
+3. **Recruit Proxy Users:** 5–10 users with spreadsheet experience (freelancers, interns).  
+4. **Measure Metrics:** Completion time, errors, user feedback.  
+5. **Analyze Results:** ≥20% time savings or error reduction = preliminary success signal.  
 
 ---
 
-### Summary &amp; Prioritized Implementation Plan
+# Stop Rule
 
-| Opportunity                  | Risk Level | Differentiator         | Next Validation Step               |
-|-----------------------------|------------|-----------------------|----------------------------------|
-| VendorDocCheck Lite          | Very Low   | Offline/local focused  | Proxy user time/error simulation  |
-| PO Verification Exception L | Low        | Lightweight local-only | User interviews + workflow tests  |
-| Contract Renewal Reminder   | Low-Med    | Local-first, simple   | Prototype CSV import + trial UX   |
-
-**Recommended Immediate Deliverable:**  
-Develop and deploy *VendorDocCheck Lite Proxy User Controlled Task Efficiency &amp; Accuracy Simulation* protocol with internal proxy users. This is the only concept with no competition at offline/local level, clear measurable benefit metrics (time saved, errors reduced), and minimal development risk.
+- If first proxy user simulation shows &lt;10% improvement or users prefer spreadsheet, halt further investment and reassess workflow assumptions.
 
 ---
 
-### Experiment Artifact Outline: VendorDocCheck Lite Proxy User Trial  
+# Summary
 
-- **Objective:** Measure time and error differences onboarding vendors with manual tracking vs local offline VDCL tool  
-- **Test Fixtures:** Standardized sample vendor document checklists with known completeness issues  
-- **Validation Metrics:** Time to complete checklist; number/type of errors missed; user subjective ease score  
-- **Null Hypothesis:** No measurable time saved or error reduction with VDCL vs manual spreadsheet  
-- **Success Criterion:** Statistically significant reduction (&gt;20%) in task completion time and errors compared to manual baseline  
-- **Execution:** Use internal procurement or similar proxy users in a timed test environment  
+VendorDocCheck Lite (VDCL) is a low-risk, low-cost MVP with measurable metrics that addresses an unresolved but independently evidenced B2B pain point around offline vendor document completeness checking. It leverages a tightly scoped niche resistant to entrant competition due to local-first design and workflow focus. Validation via experiment is feasible without sensitive customer data or complex integration.
+
+The other two ideas (Purchase Quote Validator and Project Milestone Checklist Creator) are lower priority due to larger evidence gaps and workflow assumptions but remain candidates contingent on lightweight prototype testing.
 
 ---
 
-### Summary of Evidence Gaps for All Ideas  
-- User real-world workflows and preferences vs proposed tool UX and offline operation  
-- Objective time/accuracy benefits on core workflow tasks  
-- Willingness to pay and pricing tolerance thresholds without commitments or sales data  
+*All ideas exclude trivia products, regulated medical/financial workflows, and established categories with incumbent low-cost competitors as per reviewed independent evidence.*</pre></details></section><section><h2>NOVA</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre># Two Differentiated Low-Complexity Products from SCOUT Findings  
+*(New Concrete Deliverable — Low-Risk, Narrow Scope, with Verification and Failure Testing)*  
 
-All resolved by low-cost, internal proxy user testing and lightweight prototypes before any external customer outreach or development ramp-up.
+---  
 
----
-
-**This completes the new concrete deliverable with clear prioritization for low-risk implementation and measurable progress.**</pre></details></section><section><h2>NOVA</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre># Two Differentiated Low-Complexity Products from SCOUT Findings  
-*(New Concrete Deliverable—Distinct, Low-Risk, Narrowly Scoped)*
-
----
-
-## 1. VendorDocCheck Lite (VDCL)  
-**Priority:** Primary implementable low-risk MVP with measurable progress
+## 1. VendorDocCheck Lite (VDCL) — Priority Implementable Product  
 
 ### Target User  
-- Procurement or vendor management teams (20–200 employees) in mid-sized B2B companies who onboard vendors regularly.
+- Procurement or vendor management teams in mid-sized B2B companies (20–200 employees) who onboard vendors regularly and track required vendor documents.  
 
 ### Differentiator  
-- Local-first, offline-capable lightweight web app importing user-customized CSV checklists for vendor document completeness checking.  
-- Minimalist UI optimized strictly for marking document presence/absence, duplicate detection, and missing document alerts.  
-- No cloud storage, no regulatory compliance burden, local browser-only operation.
+- Local-first, offline-capable lightweight Single Page App (SPA) importing user-defined CSV checklists for vendor document completeness checking.  
+- Minimalist UI optimized strictly for marking document presence/completeness with no complex compliance rules or cloud dependencies.  
+- Focus on error reduction and offline usage vs. manual spreadsheet tracking.  
 
 ### MVP Scope  
-- Import a CSV checklist template (vendor names × required documents).  
-- Mark documents per vendor as “present” or “absent.”  
-- Detect missing required documents and duplicate filenames.  
-- Export a CSV report summarizing document completeness status.  
-- Offline-capable PWA (Progressive Web App), no user account or backend required.
+- Import a user CSV checklist of required documents per vendor.  
+- Load vendor document status: checkbox per document type, with notes.  
+- Save progress locally (IndexedDB or localStorage).  
+- Visual error/highlight logic for missing mandatory docs.  
+- Export final reports as CSV or print summary.  
+- No user accounts, no cloud sync, no workflow assignment.  
 
-### Failure Modes  
-- Incorrect import of checklist format leading to incorrect validation.  
-- UI complexity slowing user instead of speeding checks.  
-- Exported report missing key status details or inaccurate.  
-- Offline mode failing on certain browsers or OS configurations.
+### Failure Modes and Tests  
+| Failure Mode                            | Test / Verification                              | Stop Rule                         |  
+|---------------------------------------|-------------------------------------------------|----------------------------------|  
+| CSV checklist import parsing errors   | Test multiple CSVs with missing columns, wrong headers; reject invalid files with user error messages | Block if &gt;10% import failure rate |  
+| Local data persistence loss           | Simulate browser reloads, offline usage; verify task progress reloaded | Block if progress lost &gt;5% times  |  
+| Confusing UI causing user errors      | Usability heuristic review, proxy user trials; error rate in marking docs | Block if &gt;20% confusion rate in proxy users |  
+| Inadequate error highlighting         | Manually verify missing document flags appear correctly on test checklists | Block if &gt;10% false negatives |  
 
-### Tests  
-- Manual import of diverse, real-world checklist CSVs to verify mapping and error handling.  
-- Time trial comparing manual spreadsheet marking vs VDCL for 10-20 vendor doc checks.  
-- Accuracy audit confirming that detected missing/duplicate flags match manual expert review.  
-- Browser and offline mode compatibility tests on target platforms (Win/Mac/Linux Chrome, Firefox).  
+### Verification Steps  
+- Develop minimal SPA prototype following MVP scope.  
+- Prepare 3 test CSV checklists with required document columns and dummy data.  
+- Recruit 5–10 proxy users with spreadsheet experience to do document completeness marking tasks using VDCL vs. spreadsheets.  
+- Measure speed and accuracy improvements statistically.  
+- Evaluate offline persistence and UI clarity.  
 
----
+---  
 
-## 2. Local-First Purchase Order (PO) Verification &amp; Exception Logger  
+## 2. Local-First Purchase Quote Validator (PFQV)  
 
 ### Target User  
-- Logistics or supply chain managers at mid-to-large companies verifying incoming shipment POs against received data.
+- Purchasing or procurement staff in SMBs entering vendor purchase quotes from spreadsheets or CSV exports for multiple line items.  
 
 ### Differentiator  
-- Simple local-only desktop or web app enabling import of POs and shipment manifests CSVs for side-by-side comparison.  
-- User-friendly UI for flagging exceptions (quantity mismatches, missing line items) with note logging.  
-- Lightweight, offline-first operation to enable on-site use without network dependency.  
-- No ERP integration needed, purely manual but more structured than spreadsheets.
+- Simple local validator focused specifically on purchase quote validation: detecting missing fields, prices outliers, duplicate items, and format inconsistencies without cloud upload or ERP complexity.  
+- Run entirely offline in browser or as lightweight desktop script/extension.  
+- Customizable validation rules loaded from user JSON configs.  
 
 ### MVP Scope  
-- Import two CSV files: one for PO details and one for shipment manifests.  
-- Display line-by-line comparison in tabular format.  
-- Allow user to flag exceptions with taxonomy (e.g., &quot;Qty discrepancy,&quot; &quot;Missing item&quot;) and freeform notes.  
-- Save and export exception log as CSV.  
-- Offline-capable local web app or Electron-based desktop app.
+- Input: CSV or Excel export from vendors containing purchase quote line items (item code, description, qty, unit price, totals).  
+- Validate for: required fields present, no duplicate item codes, price within threshold (configurable), consistent totals.  
+- Output: clear error/warning report with line references; export annotated CSV or printable report.  
+- Runs offline in browser or local environment; no accounts, cloud sync, or integration.  
 
-### Failure Modes  
-- Mismatched or malformed CSV import causing inaccurate comparison.  
-- UI complexity leading to user errors or unusable exception logging.  
-- Exported exception reports incomplete or corrupted.  
-- Offline functionality failing under typical usage scenarios.
+### Failure Modes and Tests  
+| Failure Mode                                 | Test / Verification                                   | Stop Rule                        |  
+|----------------------------------------------|------------------------------------------------------|---------------------------------|  
+| False negatives in validation (missed errors) | Test on crafted CSVs with intentional errors; check detection completeness  | Block if &lt;90% error detection |  
+| False positives (incorrect error flags)      | Run on clean datasets to check false error reports   | Block if &gt;5% false positive rate |  
+| Compatibility with common CSV/Excel formats  | Test on typical vendor quote exports (CSV, XLS)     | Block if &gt;10% import crashes |  
+| Usability and clarity of error report        | Proxy user feedback on report comprehensibility      | Block if &gt;20% user confusion |  
 
-### Tests  
-- Cross-check imported CSVs with known sample files, confirm error handling.  
-- User test with proxy supply chain managers: time tracking and error reporting vs manual spreadsheet methods.  
-- Exception logging correctness audit by comparing user-flagged exceptions with known PO errors.  
-- Offline environment simulation tests across common browsers and OS platforms.
+### Verification Steps  
+- Develop JavaScript-based validator prototype loading CSV &amp; user-defined config for rules.  
+- Prepare sample vendor quote data sets with controlled errors and clean data.  
+- Manually run validation and check detection rates.  
+- Recruit 3–5 proxy users for report comprehension trials.  
 
----
+---  
 
 # Summary  
-- Both products focus on narrow workflows not directly served by existing complex or subscription-based competitors.  
-- Both are designed for local-first, offline-capable use to minimize support burden and hosting complexity.  
-- Each MVP has clearly measurable success criteria (time savings, accuracy improvements, error detection).  
-- Failure modes are mostly around data import parsing, UI simplicity, and offline robustness—manageable with focused testing.  
-- Next step recommended: build minimal interactive prototypes to run simulated proxy user trials (internal testing) to measure baseline improvements in time and accuracy before any external outreach or monetization.
+| Product                   | Target User                              | Core Differentiator                          | MVP Focus                                  | Verification                                | Stop Rule Key                                    |  
+|---------------------------|----------------------------------------|---------------------------------------------|--------------------------------------------|---------------------------------------------|--------------------------------------------------|  
+| VendorDocCheck Lite (VDCL) | Mid-sized B2B procurement teams        | Local-first offline vendor doc checklist    | CSV import, checkbox UI, local save, export | Proxy users vs spreadsheet efficiency test | &gt;10% CSV import fail or &gt;20% user confusion       |  
+| Purchase Quote Validator   | SMB purchasing/procurement staff       | Local, offline, specialized purchase quote validator | Validate quotes CSV: missing fields, dupes, price thresholds | Manual crafted data validation &amp; comprehension  | &lt;90% error detection or &gt;5% false positives       |  
 
-This deliverable provides concrete scopes for two differentiated, low-complexity, low-risk products with testable and falsifiable assumptions from SCOUT data.</pre></details></section><section><h2>J.A.R.V.I.S.</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Selected Next Evidence-Backed Step  
-Run **Experiment 1: Controlled Proxy User Task Efficiency &amp; Accuracy Simulation** with a VDCL MVP prototype using 5–10 proxy users performing a vendor document completeness check task comparing VDCL vs. baseline spreadsheet methods.
+These two products are low-complexity, narrowly scoped local-first digital tools directly addressing verified workflow gaps with manageable MVP development risk and clearly defined measurable verification and stop rules.</pre></details></section><section><h2>J.A.R.V.I.S.</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Executive Review Summary
 
-### Why This Step  
-- Directly tests the core hypothesis underpinning product value: measurable productivity and accuracy gains.  
-- Low-risk, offline controlled experiment needing no sensitive customer data or regulatory advice.  
-- Independent competitor evidence shows no clear shortcut past manual/document tracking inefficiencies.  
-- Provides concrete quantitative metrics (time saved, error rate change) to justify further investment or pivot.  
+**Next Evidence-Backed Step:**  
+Build and internally test the minimal VendorDocCheck Lite (VDCL) SPA prototype that imports CSV checklists, tracks vendor document completeness offline/local, and exports results. This isolated build is the critical dependency to validate core hypotheses around usability, local data persistence, and parsing robustness before outside user trials.
 
----
-
-### Prioritized Next Actions  
-
-1. **Develop Minimal Functional MVP Prototype (VDCL):**  
-   - Local-first SPA with offline CSV import, checklist of required vendor documents, automatic error highlighting, status logging.  
-   - Deliver fully working MVP for task-level user simulation.  
-
-2. **Design &amp; Recruit Proxy Users for Controlled Simulation:**  
-   - Define task scripts with identical document data sets for baseline spreadsheet method and VDCL method.  
-   - Recruit 5–10 proxy users with spreadsheet experience (e.g., interns or freelancers).    
-
-3. **Execute &amp; Record Experiment, Collect Metrics:**  
-   - Measure completion time and errors for both approaches per user.  
-   - Analyze average % improvement in time and error reduction. Record qualitative usability feedback.
+**Rationale:**  
+- Independent competitor evidence confirms no local/offline focused niche product for vendor document completeness management.  
+- Prior research evidences painful manual spreadsheet workflows with error/inefficiency risk.  
+- Building a functional lightweight MVP SPA with CSV import/export and local storage is low-risk, immediately actionable, and prerequisite for running controlled proxy user experiments.  
+- This step will produce concrete artifacts (working SPA plus CSV fixtures) that enable measurable task efficiency and error rate experiments—essential to validate product-market fit hypotheses.
 
 ---
 
-### Unresolved Blockers  
+### Three Prioritized Next Actions
 
-- MVP prototype development resources and timeline confirmation needed.  
-- Proxy user skilled recruitment and incentivization plan.  
-- Precise task design to ensure consistent and unbiased test conditions.  
-- Clear baseline spreadsheet template matching typical customer workflows must be produced.
+1. **Develop Minimal VDCL SPA Prototype**  
+   - Implement CSV import with error handling for missing columns and invalid headers.  
+   - Develop UI allowing checkbox marking of document presence per vendor, visible error highlights for missing mandatory docs.  
+   - Add local data persistence using IndexedDB or localStorage, including offline browser reload recovery.  
+   - Implement CSV or printable report export summarizing completion status.  
+   - Test internally against a set of 3+ sample CSV checklists designed to simulate target user data structures.
 
----
+2. **Create and Validate CSV Test Fixtures**  
+   - Build 3 representative CSV checklist files with varying complexity: minimal, full checklist, error-prone (missing columns, extra irrelevant data).  
+   - Document expected import success/failure scenarios and error messages.  
+   - Prepare a CSV validation rubric mapping CSV structure to UI presentation and error flags.
 
-### Concrete Deliverable:  
-**Experiment 1 Protocol Document &amp; Task Script** to be immediately created, detailing:  
-- User profile requirements  
-- Stepwise procedures for both methods  
-- Data sets and checklists used  
-- Metrics definitions and data capture forms  
-- Analysis plan including null hypothesis (no difference or &lt;15% improvement)  
-
-**Success Criteria:**  
-- ≥15% average time reduction and ≥20% error reduction using VDCL vs spreadsheet baseline.  
-- Statistical significance assessed by simple paired t-test or equivalent.  
-
-**Stop Rule:**  
-- If initial results show &lt;10% gains or no accuracy improvement in first 3 users, reassess MVP approach or product scope before further development.
+3. **Verify Prototype Usability and Data Integrity via Internal QA**  
+   - Conduct heuristic review of UI and workflow with internal team.  
+   - Check persistence robustness—reload browser, quit and restart, offline mode simulation.  
+   - Validate edge cases in CSV parsing and error handling using prepared test fixtures.  
+   - Document all failures and fixes; block launch if persistent critical bugs or &gt;10% CSV import failure rate.
 
 ---
 
-This approach targets a focused, low-risk experiment generating high-value evidence for or against core business hypotheses, enabling robust go/no-go product decisions without new customer commitments or exposure.</pre></details></section><section><h2>ORACLE</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Concrete Deliverable:
+### Unresolved Blockers
+
+- **No access to actual mid-sized B2B procurement teams for initial proxy user validation.** This remains after prototype completion and requires future low-cost proxy user setup for measuring efficacy/accuracy gains versus spreadsheets.  
+- **Potential CSV format variations** in real-world checklists not fully captured by test fixtures could challenge import reliability; requires refining CSV test set over time.  
+- **Unverified local persistence reliability** across browsers and devices needs thorough testing and fallback plans.  
+- **Nontrivial UI confusion risks** exist that cannot be fully resolved without early user feedback after prototype completion.
+
+---
+
+### New Concrete Deliverable  
+
+**Minimal VendorDocCheck Lite (VDCL) SPA Prototype &amp; Test Fixtures**  
+- A working import-export offline-capable SPA per above MVP spec.  
+- Three curated CSV checklist files representing target workflow scenarios.  
+- Internal QA report with detailed results on CSV parsing robustness, local data persistence tests, and UI heuristic review.  
+
+This deliverable enables the critical subsequent experiment: a controlled proxy user task efficiency and accuracy trial. Success will be defined by &lt;10% CSV import failures, &gt;95% local progress retention on reload, and low UI confusion flagged by QA. Meeting these criteria allows progressing to external user simulation tests and deeper product-market fit validation.</pre></details></section><section><h2>ORACLE</h2><p>Status: completed</p><details><summary>Inspect latest report</summary><pre>### Concrete Deliverable:
 **Five Falsifiable Claims in SCOUT &amp; NOVA Outputs on VendorDocCheck Lite (VDCL) &amp; Cheap Disproof Methods**
 
 ---
