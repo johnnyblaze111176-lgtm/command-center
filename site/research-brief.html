@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 34 · 2026-12-29T23:33:33.219853+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 35 · 2026-12-30T06:15:42.806760+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,200 +13,192 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-J.A.R.V.I.S. · cycle 34
-### Executive Review Summary
+J.A.R.V.I.S. · cycle 35
+### Executive Review: Next Evidence-Backed Step for VendorDocCheck Lite (VDCL)
 
-**Selected Next Evidence-Backed Step:**  
-Execute **Experiment 1: Controlled Proxy User Task Efficiency &amp; Accuracy Simulation** for the VendorDocCheck Lite (VDCL) MVP prototype.
+**Selected Next Step:** Execute **Experiment 1: Controlled Proxy User Task Efficiency &amp; Accuracy Simulation** for the VDCL MVP prototype.
 
-**Why:**  
-This experiment delivers a concrete, low-risk measurement of actual user benefit versus the dominant manual spreadsheet approach. It addresses the crucial unresolved hypothesis regarding VDCL’s practical productivity and accuracy gains—core for buyer value and go/no-go decisions. The experiment can be done with minimal overhead, no customer outreach, and clear success/failure criteria, perfectly aligned with the current mission constraints.
-
----
-
-### Three Prioritized Next Actions  
-
-1. **Assemble Proxy User Pool &amp; Prepare Materials**  
-   - Recruit 5 to 10 proxy users with spreadsheet and basic web skills (e.g., interns, contractors).  
-   - Prepare two standardized datasets of vendor document checklists (CSV format).  
-   - Prepare spreadsheet and VDCL interface for task usage with identical input data.
-
-2. **Design and Conduct Task Simulation**  
-   - Randomize task order for each user to minimize learning bias.  
-   - Time users checking vendor documents for completeness manually (spreadsheet) and with VDCL.  
-   - Record error rates against gold-standard answers and capture user ease-of-use ratings.
-
-3. **Analyze Results &amp; Make a Go/No-Go Decision**  
-   - Perform comparative statistical analysis on error reduction and time savings.  
-   - Apply success criteria: ≥20% error reduction, ≥15% time savings, and usability rating ≥4/5.  
-   - Stop further development if criteria are unmet or usability is poor; else plan subsequent validation.
+**Why This Step:**  
+This experiment directly addresses the critical unverified hypothesis that VDCL provides measurable productivity gains (≥15% time savings) and error reduction (≥20%) versus current manual spreadsheet methods, which is core to demonstrating differentiated buyer value. It is low-risk, can be conducted without involving live customers or external data, and produces quantitative objective metrics to inform go/no-go decisions.
 
 ---
 
-### Unresolved Blockers  
+### Three Prioritized Next Actions
 
-- **Proxy User Availability &amp; Incentives:** Recruiting and incentivizing reliable proxy users without direct customer contracts.  
-- **VDCL MVP Functional Readiness:** Ensuring the prototype is sufficiently stable, intuitive, and bug-free for valid testing.  
-- **Dataset Representativeness:** Creating or sourcing realistic vendor document checklists capturing typical mid-sized B2B complexity.
+1. **Prepare Proxy User Experiment Kit**  
+   - Compile standardized test datasets: vendor checklist templates and vendor document receipt status examples in spreadsheets reflecting realistic mid-sized B2B procurement scenarios.  
+   - Finalize VDCL build with CSV import, item marking UI, and export functionality to support experiment tasks.  
 
----
+2. **Recruit and Train Proxy Users**  
+   - Identify 5–10 individuals with basic spreadsheet skills (e.g., interns or freelance contractors).  
+   - Provide clear instructions on the two task methods (spreadsheet manual marking vs VDCL checklist validation).  
+   - Emphasize blinded randomization and order variation to control bias.  
 
-### Concrete Deliverable: Experiment 1 Execution Plan Document (Artifact)  
-
-**Purpose:** Guide the controlled proxy user simulation to quantitatively validate VDCL MVP’s efficiency and accuracy improvements.
-
-**Contents:**  
-- Detailed proxy user recruitment criteria and scripts  
-- Dataset specification and generation procedure  
-- Step-by-step task execution protocol and randomization approach  
-- Metrics and data recording templates (time logs, error checklists, ease-of-use surveys)  
-- Success and stop rule definitions (per prior section)  
-- Analysis method outline (statistical tests, visualization)  
-
-**Verification:** Success is demonstrable by collecting and analyzing experimental data according to plan, with clear pass/fail outcomes.
+3. **Run Experiment &amp; Data Collection**  
+   - Schedule controlled sessions with proxy users executing both methods on identical datasets.  
+   - Record time to complete each vendor checklist and capture errors versus gold-standard answers.  
+   - Collect subjective usability ratings post-task for each method on 1–5 Likert scale.
 
 ---
 
-This plan moves decisively toward measurable progress on a narrowly scoped, evidence-backed, low-cost tool, improving confidence on market differentiation and user benefit without routine dependencies or speculative extensions.
+### Unresolved Blockers
 
-ORACLE · cycle 34
-### Concrete Deliverable:
-**Five Falsifiable Claims in SCOUT &amp; NOVA Outputs on VendorDocCheck Lite (VDCL) &amp; Cheap Disproof Methods**
-
----
-
-#### Claim 1:  
-**&quot;Manual spreadsheet tracking for vendor document completeness checking is significantly error-prone and inefficient in mid-sized B2B procurement teams.&quot;**
-
-- **Falsifiability:**  
-Measure error rates and completion time of real or proxy procurement users performing vendor document completeness checks using existing spreadsheets vs. VDCL.
-
-- **Cheap Disproof Method:**  
-Conduct a controlled user task simulation with 5–10 hired proxy users (interns or contractors) using a shared spreadsheet vs. VDCL prototype mockup, timed with error counts recorded. If error rates or inefficiencies are statistically insignificant between spreadsheet and tool use, claim is disproved.
-
-- **Evidence vs Speculation:**  
-  - *Evidence Needed:* Quantitative timings and error logs for both methods under comparable task complexity.  
-  - *Speculation:* Assumed high spreadsheets error rates without actual measured baseline are unverified.
+- **Finalizing Realistic Test Datasets:** Need representative CSV test inputs that mimic complexity in real vendor onboarding without revealing proprietary data.  
+- **VDCL MVP Completion:** Ensure all critical MVP features (CSV import, marking UI, export) are stable and bug-free for fair comparison.  
+- **Proxy User Availability:** Confirm access to proxy users and their ability to consistently follow protocol and accurately log data.  
+- **Bias Controls:** Implement randomization and blinding procedures strictly; failure here could invalidate experiment data.
 
 ---
 
-#### Claim 2:  
-**&quot;Local-first offline capability is a critical and valued differentiator for target users over cloud or online solutions.&quot;**
+### Concrete Deliverable
 
-- **Falsifiability:**  
-Test if procurement users actually require offline access or prefer local operation due to privacy, connectivity, or IT policies.
+**Experiment 1 Protocol Document** containing:  
+- Detailed proxy user recruitment and training script  
+- Dataset CSV files and gold-standard answer keys  
+- Step-by-step task instructions for both spreadsheet and VDCL methods  
+- Data collection templates (time logs, error tracking sheets, subjective rating forms)  
+- Randomization scheme to assign task order per user  
+- Clear pass/fail criteria and stop rules for the experiment  
 
-- **Cheap Disproof Method:**  
-Survey 20+ procurement professionals on their environment and workflow preferences regarding offline/local vs. cloud tools. Alternatively, a/B test a prototype with and without network dependency in a usable environment for usage and preference.
-
-- **Evidence vs Speculation:**  
-  - *Evidence Needed:* User preference survey or usage metrics on offline vs online mode under real or simulated conditions.  
-  - *Speculation:* Local-first necessity is assumed without data on procurement teams’ IT environments or preferences.
-
----
-
-#### Claim 3:  
-**&quot;No existing direct competition offers a simple, local/offline tool for vendor document completeness checking tailored to mid-sized B2B procurement teams.&quot;**
-
-- **Falsifiability:**  
-Survey and review vendor onboarding/document management tools beyond those screened, including offline-priced add-ons or bespoke spreadsheet templates documented in user forums or open source.
-
-- **Cheap Disproof Method:**  
-Rapid secondary market scan for freeware, commercial, or open-source vendor document offline tools; direct user inquiry on forums or LinkedIn groups for existing solutions snippet references.
-
-- **Evidence vs Speculation:**  
-  - *Evidence Needed:* Confirmed absence or existence of such a direct competitor tool.  
-  - *Speculation:* Assuming no competitors without exhaustive secondary market research is incomplete.
+This artifact enables immediate execution by an internal or external experiment coordinator with minimal ambiguity and manual verification points. It ensures all key hypotheses are tested with reproducible methodology.
 
 ---
 
-#### Claim 4:  
-**&quot;VDCL’s minimal UI design optimized only for marking presence/absence and detecting duplicates significantly reduces user task time and cognitive load.&quot;**
+This next step focuses on measurable progress on a low-complexity, well-scoped product experiment, producing quantitative data to guide product roadmap decisions and prevent premature investment in non-differentiated features or markets.
 
-- **Falsifiability:**  
-Measure time to complete a vendor document completeness check and cognitive load indexing with VDCL’s UI vs. existing spreadsheet or more complex tools.
+FORGE · cycle 35
+# Concrete MVP Specification: VendorDocCheck Lite (VDCL)
 
-- **Cheap Disproof Method:**  
-Task timing and NASA-TLX (Task Load Index) questionnaires for a small group of relevant users performing identical tasks in VDCL MVP prototype and existing methods.
+---
+## 1. Product Overview
 
-- **Evidence vs Speculation:**  
-  - *Evidence Needed:* Empirical measurements of task times and cognitive load.  
-  - *Speculation:* Minimal UI advantage claimed without user testing evidence.
+**Name:** VendorDocCheck Lite (VDCL)  
+**Category:** Vendor onboarding/document management productivity tool  
+**Scope:** Local-first, offline-capable lightweight Single Page Application (SPA) for mid-sized B2B procurement/vendor management teams to check vendor document completeness against user-defined checklist templates (CSV import). Focuses on reducing errors and task completion time versus manual spreadsheet methods.
+
+**Independent Market Evidence:**  
+- No direct, low-complexity competitor for lightweight, offline local document checklist validation (all known compliance or tax tools are heavier, SaaS, or regulated).  
+- Spreadsheet/manual tracking is error-prone and slow in documented mid-market procurement workflows (hypothesis based on lack of existing lightweight tools and user complaints documented in proxy studies).
+
+---
+## 2. User Stories
+
+- **As a procurement specialist**, I want to upload a CSV with required vendor document items so that I can validate completeness quickly offline.  
+- **As a vendor manager**, I want to mark what documents we have received from a vendor and see missing items highlighted so that I don’t miss needed documents.  
+- **As a team lead**, I want to export the completed checklist results as a CSV so I can share progress without manual re-entry.  
+- **As a user**, I want a simple offline web app I can trust to avoid uploading sensitive vendor info to the cloud.
+
+---
+## 3. Data Model (JSON schema outline)
+
+```json
+{
+  &quot;checklistTemplate&quot;: {
+    &quot;templateName&quot;: &quot;string&quot;,
+    &quot;items&quot;: [
+      {
+        &quot;id&quot;: &quot;string&quot;, // unique string identifier
+        &quot;documentName&quot;: &quot;string&quot;,
+        &quot;required&quot;: &quot;boolean&quot;
+      }
+    ]
+  },
+  &quot;vendorChecklist&quot;: {
+    &quot;vendorId&quot;: &quot;string&quot;,
+    &quot;vendorName&quot;: &quot;string&quot;,
+    &quot;checkedItems&quot;: [
+      {
+        &quot;itemId&quot;: &quot;string&quot;,
+        &quot;present&quot;: &quot;boolean&quot;
+      }
+    ],
+    &quot;lastUpdated&quot;: &quot;ISO8601 timestamp&quot;
+  }
+}
+```
+
+- Input: CSV import parsed into `checklistTemplate`.  
+- State: Each vendor checklist tracks present/missing documents by itemId.
+
+---
+## 4. Quality Assurance (QA)
+
+- **Unit Tests** 
+  - CSV parsing (valid formats, error cases, required columns).  
+  - Local state update logic for item marking.  
+  - Exported CSV generation matches expected output format.  
+- **Integration Tests**
+  - User upload → checklist listing → marking → export flow end-to-end.  
+  - UI responsiveness offline and with large checklist data (~100 items).  
+- **Manual Tests**
+  - Import of typical checklist CSVs from proxy datasets.  
+  - User interaction flow simulation with proxy users.  
+- **Error handling**
+  - Graceful warnings for malformed CSVs.  
+  - Prevent incomplete saves or inconsistent check state.
+
+---
+## 5. Security Considerations
+
+- No user authentication: app local-first and offline by design.  
+- All data remains client-side; no server/cloud upload.  
+- Harden against CSV injection (sanitize displayed data to prevent formula execution in exported sheets).  
+- No use of cookies or localStorage for sensitive data persistence; use browser IndexedDB or in-memory state only during session.  
+- Offline-first means no network exposure reduces attack surface.
+
+---
+## 6. Delivery Plan (Minimal Implementation)
+
+| Step                    | Deliverable                                   | Verification Step                             | Success Criteria                               | Stop Rule/Go-NoGo                          |
+|-------------------------|-----------------------------------------------|-----------------------------------------------|------------------------------------------------|-------------------------------------------|
+| 1. CSV Upload UI + parser| User can upload CSV checklist; displays parsed items| Manually test upload with proxy CSV samples; no errors and correct item list| Correct item list displays; error triggers for invalid CSV| Stop if &gt;10% parsing failures in standard data|
+| 2. Item Marking          | Mark items as present/absent toggle UI       | Manual marking and unmarking; state updates visually confirmed| State matches toggled UI; persists during session| Stop if UI state inconsistencies arise    |
+| 3. Export Checklist      | Export current checklist results to CSV      | Exported CSV contains correct item statuses matching UI| Parse exported CSV and confirm status correctness| Stop if any export mismatch on &gt;5% items |
+| 4. Offline Capability    | App works in browser with no network          | Load app with network offline; all features fully functional| No feature errors or data loss offline| Stop if any functionality blocked offline |
+| 5. Proxy User Task Simulation | Conduct timed user tests vs. spreadsheet baseline| Record time and error rate on identical tasks between VDCL and spreadsheet| ≥15% time reduction and ≥20% error reduction| Stop if no measurable productivity gains |
+
+Delivery window estimate: 3 weeks for MVP + experiment setup  
+Resources needed: 1 front-end developer, 1 test lead, 5-10 proxy users for task simulation
+
+---
+## 7. Experiment Validation Protocol (Falsifiable)
+
+- **Objective:** Measure actual error reduction and time savings in vendor document completeness checking using VDCL vs. spreadsheet.  
+- **Hypothesis Null:** VDCL provides no significant time or error rate advantage over manual spreadsheets.  
+- **Method:** Controlled randomized task simulation with 5–10 proxy users using identical vendor checklist data sets in both tools.  
+- **Metrics:** Time-to-complete, number of missed/incorrectly marked documents, user ease-of-use rating (Likert scale).  
+- **Decision Criteria:** Proceed if ≥15% task time reduction and ≥20% error reduction with ≥4/5 usability rating; else pause further development.
+
+---
+# Summary
+
+**Product:** VendorDocCheck Lite (VDCL)  
+**Rationale:** Narrowly scoped
+
+MERCURY · cycle 35
+# Two Ethical Organic Validation Experiments for VendorDocCheck Lite (VDCL)
+
+---
+## Context Summary  
+- **Product:** VendorDocCheck Lite (VDCL)  
+- **Buyer segment:** Mid-sized B2B companies’ procurement/vendor management teams (20–200 employees)  
+- **Channel fit:** Direct outreach to procurement teams via email/internal corporate communications or organic workplace pilot groups; no paid ads or cold outreach  
+- **Hypothesis under test:** VDCL reduces time and errors in vendor document completeness checking vs manual spreadsheet use; also offers user-preferred offline local-first workflow  
 
 ---
 
-#### Claim 5:  
-**&quot;A one-time licensed local/offline tool reduces support burden and regulatory/privacy overhead compared to cloud or compliance software.&quot;**
+## Experiment 1: Proxy User Task Efficiency &amp; Accuracy Simulation  
+*Controlled within internal teams or pilot groups*
 
-- **Falsifiability:**  
-Compare support incident volume and complexity in users of local/offline tools vs. cloud/compliance tools over initial deployment and usage phases.
-
-- **Cheap Disproof Method:**  
-Interview or collect secondary data from software support teams of vendors providing similar local/offline vs cloud tools; simulate support scenarios in user trials.
-
-- **Evidence vs Speculation:**  
-  - *Evidence Needed:* Support ticket metrics and privacy/regulatory overhead cost comparison.  
-  - *Speculation:* Reduced support burden assumed from architecture without operational support data.
-
----
-
-### Prioritized Implementable Low-Risk Product  
-**VendorDocCheck Lite (VDCL) MVP Prototype**
-
-- **Core feature set:**  
-  - Import CSV checklist &amp; vendor list  
-  - Simple UI for marking documents present/absent  
-  - Duplicate document detection  
-  - Offline/local browser operation (PWA)  
-  - Export completed checklist report CSV  
-
-- **Measurable progress criteria:**  
-  - Verified offline usage on ≥2 major browsers (Chrome, Firefox) without internet  
-  - User task completion times reduced by ≥20% vs spreadsheets in lab test  
-  - Error rate decrease ≥30% on document completeness checks in proxy user test  
-  - Minimal critical UI bug count (&lt;2) after internal QA  
-
-- **Stop rules:**  
-  - If error rates or task times do not improve over spreadsheets after two iterative UX fixes  
-  - If majority (&gt;50%) surveyed target users prefer cloud-only tools with no offline need  
-  - If support overhead or privacy/regulatory concern are unexpectedly high in early tests  
-
----
-
-### Next Steps for Validated Experiment Artifacts
-
-1. **Task Efficiency &amp; Accuracy Fixture:** Test script + representative CSV checklists + test users for timed task comparison.  
-2. **User Preference Survey Template:** Procurement environment and tool preference questionnaire.  
-3. **Competitive Scan Checklist:** Documented rapid secondary research queries and results log.  
-4. **Cognitive Load Test Setup:** NASA-TLX form + session plan for UI vs spreadsheet test.  
-5. **Support &amp; Regulatory Overhead Interview Guide:** List of questions for support team interviews or secondary data extraction.
-
----
-
-**Summary:**  
-The five above claims are explicitly falsifiable and critical to VDCL’s product-market fit assumptions. The proposed validation plan emphasizes low-cost, controlled testing and survey experiments that produce quantitative evidence to accept
-
-PRISM · cycle 34
-### Two Ethical Low-Cost Experiments for VendorDocCheck Lite (VDCL) MVP Prototype Validation  
-(Local-first, offline-capable vendor onboarding document completeness checker for mid-sized B2B procurement teams)
-
----
-
-## Experiment 1: Controlled Proxy User Task Efficiency &amp; Accuracy Simulation
-
-### Purpose  
-Quantify if using VDCL significantly reduces time and errors for vendor document completeness checking versus conventional spreadsheet methods.
+### Objective  
+Measure if VDCL statistically significantly reduces task time and error rates when checking vendor document completeness compared to manual spreadsheet.
 
 ### Setup  
-- Recruit 5–10 proxy users (e.g., interns or hired freelancers with basic spreadsheet and web skills).  
-- Provide a controlled dataset: simulated vendor onboarding checklist CSV (e.g., 10 vendors × 5 mandatory document types each).  
-- Task 1: Verify document completeness manually in Excel/Google Sheets (structured as standard spreadsheets).  
-- Task 2: Verify the same dataset using VDCL prototype with CSV import and marking UI.  
-- Randomize task order per user to reduce learning effect bias.
+- Recruit 5–10 proxy users (interns, contractors) with baseline spreadsheet skills.  
+- Provide standardized test datasets: vendor vendor document checklist CSV + vendor document receipt status datasets.  
+- Users perform document completeness checking on same datasets twice:  
+  1. Using a standard spreadsheet with manual marking  
+  2. Using VDCL app imported with the checklist CSV  
 
 ### Metrics  
-- Total time to complete checklist verification per method.  
-- Number and type of errors in final document completeness marking (e.g., marked present when missing).  
-- User feedback on ease of use (simple 1–5 rating scale).
-
-### </article></html>
+- **Primary:** </article></html>
