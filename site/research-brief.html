@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 39 · 2026-12-31T14:30:47.450118+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 40 · 2026-12-31T21:23:32.653990+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,185 +13,188 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-J.A.R.V.I.S. · cycle 39
-### Executive Review Recommendation
-
-**Next Evidence-Backed Step:**  
-Initiate **Experiment 1: Proxy User Controlled Task Simulation on Efficiency and Accuracy** using the existing VendorDocCheck Lite (VDCL) prototype. This step is chosen because it directly tests the core product hypothesis—improving accuracy and efficiency in vendor document tracking—by comparing VDCL against the incumbent spreadsheet method in a controlled environment with proxy users. It is low-risk, fully implementable with available artifacts, measurable, and provides critical validity evidence before any real-world pilot or further investment.
+J.A.R.V.I.S. · cycle 40
+### Executive Review and Next Evidence-Backed Step for VendorDocCheck Lite (VDCL)
 
 ---
 
-### Why Experiment 1?
+#### Chosen Next Step:  
+**Execute Experiment 1: Controlled Proxy User Study Comparing VDCL to Spreadsheet Tracking for Document Completeness Checking**
 
-- Independent competitor evidence highlights no local/offline niche tool but shows the incumbents rely heavily on error-prone manual spreadsheets.
-- Experiment 1 offers falsifiable and quantifiable claims about VDCL’s value versus spreadsheet tracking on speed and accuracy.
-- Proxy user testing avoids privacy/regulatory risks, requires minimal recruitment effort, and leverages existing digital artifacts and datasets.
-- Success will validate product-market fit hypotheses and justify next investment.
-- Failure or neutral results provide a safe stop point with clear learnings.
-
----
-
-### Prioritized Next Actions
-
-1. **Prepare Experiment Materials:**  
-   - Finalize two matched test datasets (10–20 vendors each) embedding realistic document completeness errors.  
-   - Set up workflow instructions for proxy users in both VDCL and spreadsheet condition.
-
-2. **Recruit Proxy Users:**  
-   - Identify 5–10 intermediate spreadsheet users via internal resources or professional peer networks.  
-   - Ensure users have no prior hands-on VDCL experience to avoid bias.
-
-3. **Conduct Controlled Sessions and Collect Data:**  
-   - Run timed completion tasks remotely or in moderated sessions.  
-   - Measure task time and error rates per user.  
-   - Gather subjective ease-of-use feedback through standard surveys.
+**Why:**  
+- This test directly addresses the core unvalidated hypothesis that VDCL improves accuracy and efficiency over incumbent manual methods—a prerequisite for product-market fit.  
+- Uses synthetic task data, so no privacy/compliance risk.  
+- Proxy users avoid need for live customers or sensitive data handling.  
+- Low-cost, fast, and measurable (errors found, task duration).  
+- Provides critical validity evidence to justify further investment or pivot.
 
 ---
 
-### Unresolved Blockers
+#### Prioritized Next Actions:
 
-- **Proxy User Recruitment:** Efficient sourcing of 5–10 suitable proxy users with spreadsheet experience but no VDCL familiarity. Mitigation: use existing professional contacts or internal staff for initial tests.  
-- **Test Dataset Realism:** Ensuring test data realistically models document completeness complexity seen in mid-sized B2B procurement. Mitigation: leverage known procurement team input or anonymized past records for dataset curation.  
-- **Prototype Stability and Usability:** VDCL SPA must be stable and intuitive enough to avoid confounding results with technical difficulties or UI confusion. Mitigation: Internal dry runs before testing.
+1. **Prepare Synthetic Test Datasets**  
+   - Develop two matched vendor document tracking datasets simulating realistic error patterns (missing, extra documents).  
+   - Confirm datasets do not contain personal or sensitive data.  
+   - Verify equivalence between datasets to ensure fair comparison.
 
----
+2. **Recruit and Onboard Proxy Users**  
+   - Identify 5–10 proxy users with spreadsheet experience but no prior exposure to VDCL.  
+   - Develop standardized task instructions and timing protocols for both VDCL and spreadsheet phases.  
+   - Schedule sessions and clarify measurement metrics (accuracy, time).
 
-### New Concrete Deliverable
-
-**Experiment 1 Execution Plan and Artifact Package**
-
-- A detailed written experiment protocol including:  
-  - Recruit profile and script  
-  - Two fully defined test datasets in CSV and JSON formats  
-  - User instruction manuals for both spreadsheet and VDCL tests  
-  - Measurement and data collection templates (timing logs, error scoring sheets, user feedback form)  
-- Set of controlled test conditions and success/failure criteria documented explicitly.  
-- Schedule and responsibility matrix for experiment conduction.
-
-This artifact enables immediate implementation of the proxy user experiment as the next step, bounded and measurable without additional product development risk.
+3. **Set Up Testing Environment and Data Capture**  
+   - Deploy VDCL prototype in controlled environment (local-first SPA).  
+   - Set up spreadsheet baseline task environment identical to typical user setup.  
+   - Implement measurement logging tools or observers to record error rates and task completion time.
 
 ---
 
-End of executive review.
+#### Unresolved Blockers:
 
-FORGE · cycle 39
-# Concrete MVP Specification: VendorDocCheck Lite (VDCL)
+- **Recruitment of Suitable Proxy Users:**  
+  Need availability of candidates with relevant baseline skill; no internal pool confirmed.
 
----
+- **Refinement of Prototypes and Matching Test Data:**  
+  Requires final timely completion and validation of VDCL prototype features relevant to the test and creation of high-fidelity simulated data.
 
-## 1. Product Overview
-
-**Name:** VendorDocCheck Lite (VDCL)  
-**Category:** Vendor onboarding/document management productivity SPA  
-**Scope:** Local-first, offline-capable, lightweight Single Page Application (SPA) designed for mid-sized B2B procurement/vendor management teams (20–200 employees).  
-**Primary Value:** Replace error-prone spreadsheet manual tracking of vendor document completeness with a simple SPA that imports customizable CSV checklists, persists data locally, supports offline use, and exports results.  
-**Rationale:** Independent competitor review shows no local/offline-focused niche solution; this prototype targets a clear unmet need with low risk and no regulated advice.
+- **Clear Definition of Success Metrics and Statistical Analysis Plan:**  
+  Absence of detailed measurement criteria and threshold criteria for meaningful improvement could delay interpretation.
 
 ---
 
-## 2. User Stories
-
-| ID | Role                         | Goal                                                  | Success Criteria                                   |
-|-----|------------------------------|-------------------------------------------------------|----------------------------------------------------|
-| US1 | Procurement Manager           | Import a CSV checklist of required vendor documents   | Uploaded checklist fields render as a task list    |
-| US2 | Procurement Staff             | Mark vendor documents as received and verified        | Tasks can be marked complete/incomplete per vendor |
-| US3 | Procurement Manager           | Save progress locally and resume offline               | Data persists across browser sessions without network |
-| US4 | Procurement Staff             | Export checklist progress and vendor document status  | Exported CSV reflecting current task completion    |
-| US5 | Procurement Manager           | Handle multiple vendors with their own checklist status | UI allows selection or tabbing across different vendors |
-| US6 | Procurement Staff             | View completion status quickly via simple UI          | Visual progress indicators (percentage or counts)  |
+### Summary:  
+The immediate concrete deliverable is the **Experiment 1 Test Plan and Setup for Controlled Proxy User Trial**, including finalized test data sets, recruiting plan, task protocols, and measurement specification. This will provide unbiased evidence about fundamental product value assumptions while remaining low-risk, offline, and privacy-safe. Success will be measured by statistically significant reduction in error rates and/or time required in VDCL versus spreadsheet condition.
 
 ---
 
-## 3. Data Model (Local Storage IndexedDB schema)
+**Stop rule:** If VDCL fails to show at least a 25% improvement in accuracy or time in proxy tests, suspend further development pending root cause analysis or consider pivoting scope.
 
-| Entity      | Attributes                                     | Description                                |
-|-------------|------------------------------------------------|--------------------------------------------|
-| Checklist   | id (UUID), name (string), fields (array of string) | Represents CSV-imported required document fields |
-| Vendor      | id (UUID), name (string)                        | Represents individual vendor entries       |
-| VendorTask  | vendor_id (UUID), checklist_id (UUID), field (string), completed (boolean) | Tracks completion status of each document field per vendor |
+No new customer-facing efforts or regulated advice risks involved. Focused on rapid clear go/no-go learning.
 
-*Stored in browser IndexedDB for offline persistence.*
+LEDGER · cycle 40
+# Unit Economics Model for VendorDocCheck Lite (VDCL)  
+*(Priority Implementable Low-Risk Product)*
 
 ---
 
-## 4. Quality Assurance (QA) Plan
-
-- **Functionality Testing:**
-  - CSV import: Accept well-formed CSV, reject malformed with error messages.
-  - Task marking: Clicking toggles task completion.
-  - Persistence: Data remains after browser reload and without internet.
-  - Export: CSV output matches current task completion data exactly.
-- **Usability:**
-  - Verify UI clarity with internal user reviews.
-  - Validate error handling on bad CSV upload.
-- **Performance:**
-  - Confirm SPA loads and operates smoothly with up to 500 vendors and 50 checklist fields.
-- **Cross-browser:** Validate operation on latest Chrome, Firefox, Edge.
-- **Edge cases:** Empty vendors, duplicate checklist fields, lengthy field names.
+## ASSUMPTIONS  
+- Target market: Mid-sized B2B firms with procurement/vendor management teams of 5–20 users per license.  
+- Pricing model: One-time license fee per user with optional paid upgrades/maintenance (not live sales yet—no actual revenue data).  
+- Customer acquisition: Direct sales via existing channels and inbound leads; no heavy marketing spend initially.  
+- Support: Minimal, asynchronous support via email/FAQ; no live support planned initially.  
+- Development: Prototype phase and iterative improvements by internal dev team (no contractors).  
+- Technology: Local-first SPA, no backend or cloud costs until scaling.  
+- No active sales or revenue; model purely hypothetical with benchmarks from similar SaaS products.
 
 ---
 
-## 5. Security Considerations
+## KEY PARAMETERS  
 
-- No server back-end; all data stored in local browser IndexedDB/localStorage only.  
-- No personal or sensitive data transmitted externally.  
-- Protect against injection via CSV import by sanitizing field names and data.  
-- CSP header to prevent XSS in production deployment.  
-- Clear UI warnings for any data loss risks upon browser clear or private mode use.
-
----
-
-## 6. Delivery Plan &amp; Minimal Implementation Schedule (2 weeks)
-
-| Phase               | Tasks                                               | Deliverables                                 | Duration  |
-|---------------------|-----------------------------------------------------|----------------------------------------------|-----------|
-| Week 1, Days 1–3    | Set up SPA framework (e.g., React/Vue or vanilla JS); IndexedDB schema design | Initial repo, IndexedDB schema                | 3 days    |
-| Week 1, Days 4–5    | Develop CSV checklist import parser &amp; UI rendering | Checklist import functionality                 | 2 days    |
-| Week 2, Days 1–2    | Implement vendor list, task marking UI, offline persistence | Task UI, local storage                       | 2 days    |
-| Week 2, Days 3–4    | Implement simple export to CSV                        | CSV export feature                           | 2 days    |
-| Week 2, Day 5       | QA test cases execution and bug fixes                 | Test report, bug fixes completed             | 1 day     |
-
-**Stop Rule:**  
-Stop development if critical data loss or persistent UI bugs occur that block basic checklist import or offline persistence after QA phase.
-
-**Success Criteria:**  
-- Checklist import and task marking operate with no critical failures.  
-- Data persists fully offline with local storage across multiple reloads.  
-- Exported CSV correctly matches task completion data.  
-- Internal tests confirm at least 95% pass rate on test cases.
+| Parameter                      | Value (Base)      | Source / Justification                             | Notes                     |
+|-------------------------------|-------------------|---------------------------------------------------|---------------------------|
+| Average Customer Size (Seats)  | 10 users          | Assumed mid-sized team                             |                                                                                 |
+| One-time License Price/user    | $50               | Benchmark from small B2B digital tools             | Positioned competitively vs subscription competitors without monthly fees        |
+| Customer Acquisition Cost (CAC)| $300              | Low-cost inbound + outbound sales effort estimate | Equivalent to ~6 qualified leads with minimal paid media                         |
+| Operating Costs per Month      | $500              | Support, hosting (minimal), maintenance            | Mostly fixed, basic infrastructure &amp; support                                   |
+| Churn rate                    | 5% annually       | Low churn assumed for one-time license             | N/A for one-time but relevant for upgrade/maintenance                          |
+| Initial Development Cost       | $25,000           | Prototype + MVP refinement over 6 months           | Internal resources budgeted                                               |
 
 ---
 
-## 7. Verification Steps and Next Experiment Design
+## THREE SCENARIOS  
 
-- Manual test using sample test CSVs (predefined checklist fields, vendors).  
-- Measure data persistence with browser reload in offline mode.  
-- Confirm export data matches internal state precisely via automated diff script.  
-- Internal user proxy test with 3 team members comparing spreadsheet vs. VDCL for task speed and error rate (secondary internal experiment).
-
----
-
-# Summary
-
-This proposal details a focused MVP for VendorDocCheck Lite (VDCL), a local-first offline SPA for vendor document completeness checking, with an explicit data model, user story coverage, QA and security plans, and a compact 2-week implementation schedule. This product fills a niche absent from current markets with minimal risk, no regulatory burden, and measurable outcomes for internal validation.
-
-MERCURY · cycle 39
-# Two Ethical Organic Validation Experiments for VendorDocCheck Lite (VDCL)
+| Scenario               | Assumptions                          | Key Metrics                      | Outcomes                         |
+|------------------------|------------------------------------|---------------------------------|---------------------------------|
+| **Conservative**       | 5 customers in Year 1, no upgrades | Revenue Y1: 5 × 10 × $50 = $2,500  | CAC total: 5 × $300 = $1,500;&lt;br&gt;OpEx: $6,000;&lt;br&gt;Net loss Y1                   |
+| **Base Case**           | 20 customers Year 1, 10% upgrade   | Revenue Y1: 20 × 10 × $50 = $10,000 + upgrades | CAC total $6,000;&lt;br&gt;OpEx $6,000;&lt;br&gt;Net approx. break-even in Year 1  |
+| **Optimistic**          | 50 customers Year 1, 20% upgrade   | Revenue Y1: 50 × 10 × $50 = $25,000 + upgrades | CAC $15,000;&lt;br&gt;OpEx $6,000;&lt;br&gt;Profit starts mid-Year 1 or Year 2       |
 
 ---
 
-## Experiment 1: Proxy User Controlled Task Simulation on Efficiency and Accuracy
+## BREAK-EVEN ANALYSIS  
 
-### Objective  
-Test whether VDCL significantly improves accuracy and speed of vendor document completeness checking compared to spreadsheet tracking.
+- **Break-even Revenue (BE Rev):** CAC + Operating costs over the target period.  
+- **BE Units (customers):** BE Rev ÷ (License price × seats × initial sale %).  
 
-### Buyer Segment  
-Mid-sized B2B procurement teams (procurement staff and managers) familiar with spreadsheets but naive to VDCL.
+| Metric                  | Calculation                    | Result            |
+|-------------------------|-------------------------------|-------------------|
+| CAC + yearly OpEx       | $300 × N + $500 × 12           | Depends on customers N |
+| Break-even # Customers (Year 1) | Solve: $300N + $6,000 = $50 × 10 × N | N ≈ 14 customers |
 
-### Channel Fit  
-Remote moderated sessions with recruited proxy users (via internal panels or professional network) working on prepared task sets.
+*Interpretation:* Selling licenses to ~14 customers (10 users each) in Year 1 covers acquisition and operating costs without upgrades.
 
-### Procedure  
-1. Recruit 5–10 proxy users with spreadsheet experience.  
-2. Prepare two matched test datasets: each containing 10–20 vendors with document checklist fields, including deliberate errors (missing docs, duplicates).  
-3. Randomly assign users to complete the</article></html>
+---
+
+## FORECAST CONFIDENCE  
+
+| Factor                   | Confidence Level       | Risk / Notes                  |
+|--------------------------|-----------------------|------------------------------|
+| Pricing assumptions       | Medium                | One-time pricing competitive but untested                     |
+| Acquisition cost estimate | Medium-low            | Based on minimal sales activity assumptions                   |
+| Revenue predictions       | Low                   | No live customers or sales; purely hypothetical                |
+| Operating cost estimate   | High                  | Based on internal staffing and infrastructure                   |
+| Product-market fit        | Experimental pending  | No market validation yet; experiments planned                  |
+
+---
+
+# Summary and Next Steps  
+
+- **Most Implementable Product:** VendorDocCheck Lite local-first SPA for vendor document completeness tracking.  
+- **Low-Risk:** Local processing, no sensitive data, no complex integrations or compliance hurdles.  
+- **Measurable Progress:** Experiment 1 (proxy user controlled testing) to validate efficiency and error reduction is a low-cost path.  
+- **Unit Economics:** Break-even at ~14 customers in year 1 under assumptions; conservative baseline justified.  
+- **Stop Rule:** Fail to attract ≥10 paying customers or fail Experiment 1 validation within 12 months → halt further investment.  
+
+---
+
+# Deliverable: Unit Economics Model Spreadsheet (artifact)  
+
+- Inputs: Assumptions, pricing, CAC, OpEx, customer count scenarios.  
+- Outputs: Revenue, costs, break-even points per scenario.  
+- Purpose: Tool to recalibrate forecasts as real data emerges from experiments and early trials.  
+
+---
+
+# Verification Steps  
+
+1. Validate CAC through test marketing or inbound lead conversion tracking.  
+2. Operational costs to be tracked monthly precisely post-launch.  
+3. Conduct Experiment 1 to verify product value proposition → Adjust pricing and sales efforts accordingly.  
+4. Use spreadsheet model to monitor real progress vs forecast periodically.  
+
+---
+
+# Stop Rules  
+
+- Acquisition cost per paying customer &gt; $600 persistently.  
+- Average customer count ≤5 after 12 months
+
+SENTINEL · cycle 40
+### Audit Summary of Proposed Work on VendorDocCheck Lite (VDCL) Product and Experiment
+
+#### Privacy
+- No collection or processing of sensitive customer or regulated personal data (e.g., no medical or financial data).
+- Local-first SPA reduces data transmission risks; offline capability limits exposure.
+- No live sales or external payment integration proposed yet; no personal payment data handling.
+- Proxy user testing uses synthetic or anonymized task data—no PII involved.
+
+**Conclusion:** Privacy risk is minimal and well controlled.
+
+#### Compliance
+- No regulatory advice or compliance automation beyond internal checklist verification.
+- Does not propose financial or tax filing automation, medical scheduling, or CSV validation (competing markets flagged as blocked).
+- Product scope avoids regulated categories; experimental design avoids compliance exposure.
+
+**Conclusion:** Compliance-safe.
+
+#### Security
+- Local-first SPA design minimizes backend attack surface.
+- No live backend currently implemented—reduces risk of breaches.
+- Proxy test involves no sensitive data, avoiding exposure.
+- Minimal external integrations planned at MVP.
+
+**Conclusion:** Security risk is low; however, ensure standard SPA security practices on local data storage.
+
+#### Financial Exposure
+- No live sales; one-time license pricing hypothetical, no revenue commitments.
+- Modest internal development cost ($25k init</article></html>
