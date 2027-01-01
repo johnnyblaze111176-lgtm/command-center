@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 40 · 2026-12-31T21:23:32.653990+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 41 · 2027-01-01T06:48:24.616132+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,188 +13,202 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-J.A.R.V.I.S. · cycle 40
-### Executive Review and Next Evidence-Backed Step for VendorDocCheck Lite (VDCL)
+SCOUT · cycle 41
+### Three Concrete Low-Cost Digital Product / B2B Service Opportunities  
+*Prioritized for narrow scope, low risk, measurable progress, and no regulatory or sensitive-data handling obligations.*
 
 ---
 
-#### Chosen Next Step:  
-**Execute Experiment 1: Controlled Proxy User Study Comparing VDCL to Spreadsheet Tracking for Document Completeness Checking**
+## 1. VendorDocCheck Lite (VDCL) — Priority Implementable Product  
+**Category:** Vendor onboarding document completeness checker (Local-first SPA)  
 
-**Why:**  
-- This test directly addresses the core unvalidated hypothesis that VDCL improves accuracy and efficiency over incumbent manual methods—a prerequisite for product-market fit.  
-- Uses synthetic task data, so no privacy/compliance risk.  
-- Proxy users avoid need for live customers or sensitive data handling.  
-- Low-cost, fast, and measurable (errors found, task duration).  
-- Provides critical validity evidence to justify further investment or pivot.
+### Target Buyer  
+Procurement or vendor management teams in mid-sized B2B companies (20–200 employees) routinely verifying vendor documents completeness.
 
----
+### Painful Workflow  
+Manual document completeness checks rely on error-prone spreadsheets causing rework, delays, and potential compliance gaps. No easy local/offline support or dedicated minimal tool exists.
 
-#### Prioritized Next Actions:
+### Competition  
+- No direct competitors reported with local/offline-capable minimal SPA focused solely on document completeness checklists.  
+- Specialist compliance platforms (e.g., Comply RIA) exist but overly complex and costly, unsuitable for this simple workflow and local/offline use.  
+- Spreadsheets remain incumbent for this specific task.
 
-1. **Prepare Synthetic Test Datasets**  
-   - Develop two matched vendor document tracking datasets simulating realistic error patterns (missing, extra documents).  
-   - Confirm datasets do not contain personal or sensitive data.  
-   - Verify equivalence between datasets to ensure fair comparison.
+### Proposed Price Hypothesis  
+One-time license or low upfront fee in $30-$50 range. No recurring costs to keep low buyer friction.
 
-2. **Recruit and Onboard Proxy Users**  
-   - Identify 5–10 proxy users with spreadsheet experience but no prior exposure to VDCL.  
-   - Develop standardized task instructions and timing protocols for both VDCL and spreadsheet phases.  
-   - Schedule sessions and clarify measurement metrics (accuracy, time).
+### Evidence Gaps  
+- Validation that existing spreadsheet workflow is significantly error-prone and inefficient for target users.  
+- User willingness to pay a small flat fee for a simple offline document checklist tool.  
+- Comparative accuracy/time benefits versus spreadsheets.
 
-3. **Set Up Testing Environment and Data Capture**  
-   - Deploy VDCL prototype in controlled environment (local-first SPA).  
-   - Set up spreadsheet baseline task environment identical to typical user setup.  
-   - Implement measurement logging tools or observers to record error rates and task completion time.
-
----
-
-#### Unresolved Blockers:
-
-- **Recruitment of Suitable Proxy Users:**  
-  Need availability of candidates with relevant baseline skill; no internal pool confirmed.
-
-- **Refinement of Prototypes and Matching Test Data:**  
-  Requires final timely completion and validation of VDCL prototype features relevant to the test and creation of high-fidelity simulated data.
-
-- **Clear Definition of Success Metrics and Statistical Analysis Plan:**  
-  Absence of detailed measurement criteria and threshold criteria for meaningful improvement could delay interpretation.
+### Verification Steps and Early Experiment  
+- Controlled proxy user study measuring accuracy and task time comparing VDCL vs. spreadsheet for document checklist.  
+- Synthetic vendor document datasets with embedded errors used to ensure no privacy risk.  
+- Recruit 5–10 proxy users with spreadsheet literacy but no VDCL experience.  
+- Success criterion: statistically significant reduction in errors and task time with VDCL.  
 
 ---
 
-### Summary:  
-The immediate concrete deliverable is the **Experiment 1 Test Plan and Setup for Controlled Proxy User Trial**, including finalized test data sets, recruiting plan, task protocols, and measurement specification. This will provide unbiased evidence about fundamental product value assumptions while remaining low-risk, offline, and privacy-safe. Success will be measured by statistically significant reduction in error rates and/or time required in VDCL versus spreadsheet condition.
+## 2. Local-First Meeting Minutes Template Organizer SPA  
+**Category:** Meeting productivity / IRL meeting wrap-up support tool  
+
+### Target Buyer  
+Small teams, project managers in SMBs with frequent internal meetings lacking structured minutes tracking.
+
+### Painful Workflow  
+Manual minutes note-taking is fragmented; post-meeting follow-ups and action item tracking scattered across emails and generic tools, causing lost action items and delays.
+
+### Competition  
+- Generic note and task apps (Google Docs, OneNote, Trello) exist but not focused on local/offline speed and structured meeting minutes capture.  
+- No free, lightweight SPA templates optimized for rapid minutes capture, action assignment, export.
+
+### Proposed Price Hypothesis  
+Free tier with paid upgrade at $10-15 one-time for added templates/export limits.
+
+### Evidence Gaps  
+- User interest in paid one-time meeting minutes organizer over free generic note apps.  
+- Proof that local-first minimal SPA improves meeting wrap-up efficiency.
+
+### Verification Steps  
+- Manual pilot with target users using prototype templates in offline SPA.  
+- Measure speed and completeness of meeting minutes versus baseline pen-and-paper or notes app.  
 
 ---
 
-**Stop rule:** If VDCL fails to show at least a 25% improvement in accuracy or time in proxy tests, suspend further development pending root cause analysis or consider pivoting scope.
+## 3. Email Attachment Extractor and Categorizer (Local-First)  
+**Category:** Email attachment management for SMB knowledge workers  
 
-No new customer-facing efforts or regulated advice risks involved. Focused on rapid clear go/no-go learning.
+### Target Buyer  
+Small professional service firms (consultants, legal, architects) overwhelmed by managing multiple emailed documents.
 
-LEDGER · cycle 40
-# Unit Economics Model for VendorDocCheck Lite (VDCL)  
-*(Priority Implementable Low-Risk Product)*
+### Painful Workflow  
+Attachment collection and categorization is manual and error-prone, causing document loss or misfiling.
 
----
+### Competition  
+- Enterprise document management solutions costly and complex.  
+- No simple local-first standalone SPA or desktop tool focused narrowly on extracting and categorizing attachments without cloud sync or upload.
 
-## ASSUMPTIONS  
-- Target market: Mid-sized B2B firms with procurement/vendor management teams of 5–20 users per license.  
-- Pricing model: One-time license fee per user with optional paid upgrades/maintenance (not live sales yet—no actual revenue data).  
-- Customer acquisition: Direct sales via existing channels and inbound leads; no heavy marketing spend initially.  
-- Support: Minimal, asynchronous support via email/FAQ; no live support planned initially.  
-- Development: Prototype phase and iterative improvements by internal dev team (no contractors).  
-- Technology: Local-first SPA, no backend or cloud costs until scaling.  
-- No active sales or revenue; model purely hypothetical with benchmarks from similar SaaS products.
+### Proposed Price Hypothesis  
+One-time license $20-30 for low-touch SMB users to organize document flow better.
 
----
+### Evidence Gaps  
+- Target user acceptance of local-first attachment extractor tool.  
+- Measurable time saved vs manual mail client attachments management.
 
-## KEY PARAMETERS  
-
-| Parameter                      | Value (Base)      | Source / Justification                             | Notes                     |
-|-------------------------------|-------------------|---------------------------------------------------|---------------------------|
-| Average Customer Size (Seats)  | 10 users          | Assumed mid-sized team                             |                                                                                 |
-| One-time License Price/user    | $50               | Benchmark from small B2B digital tools             | Positioned competitively vs subscription competitors without monthly fees        |
-| Customer Acquisition Cost (CAC)| $300              | Low-cost inbound + outbound sales effort estimate | Equivalent to ~6 qualified leads with minimal paid media                         |
-| Operating Costs per Month      | $500              | Support, hosting (minimal), maintenance            | Mostly fixed, basic infrastructure &amp; support                                   |
-| Churn rate                    | 5% annually       | Low churn assumed for one-time license             | N/A for one-time but relevant for upgrade/maintenance                          |
-| Initial Development Cost       | $25,000           | Prototype + MVP refinement over 6 months           | Internal resources budgeted                                               |
+### Verification Steps  
+- Develop offline SPA prototype to import sample mailbox files and categorize attachments based on user-defined metadata.  
+- Test with proxy users for time savings and error reduction.
 
 ---
 
-## THREE SCENARIOS  
+# Summary and Prioritized Next Step  
+**Priority product:** VendorDocCheck Lite (VDCL) due to sharply defined buyer pain, clear measurable workflow benefit, minimal scope, no sensitive-data or regulatory obligations, and evidence-backed competitor gaps.
 
-| Scenario               | Assumptions                          | Key Metrics                      | Outcomes                         |
-|------------------------|------------------------------------|---------------------------------|---------------------------------|
-| **Conservative**       | 5 customers in Year 1, no upgrades | Revenue Y1: 5 × 10 × $50 = $2,500  | CAC total: 5 × $300 = $1,500;&lt;br&gt;OpEx: $6,000;&lt;br&gt;Net loss Y1                   |
-| **Base Case**           | 20 customers Year 1, 10% upgrade   | Revenue Y1: 20 × 10 × $50 = $10,000 + upgrades | CAC total $6,000;&lt;br&gt;OpEx $6,000;&lt;br&gt;Net approx. break-even in Year 1  |
-| **Optimistic**          | 50 customers Year 1, 20% upgrade   | Revenue Y1: 50 × 10 × $50 = $25,000 + upgrades | CAC $15,000;&lt;br&gt;OpEx $6,000;&lt;br&gt;Profit starts mid-Year 1 or Year 2       |
+**Immediate Artifact Deliverable:** Synthetic matched vendor document datasets with embedded errors for controlled proxy user testing (experiment instrument). Scripted test protocols with timing and error metrics.
 
----
+**Success Criteria:** Proxy users complete document completeness tasks &gt;20% faster and &gt;30% fewer errors with VDCL versus spreadsheet baseline.
 
-## BREAK-EVEN ANALYSIS  
-
-- **Break-even Revenue (BE Rev):** CAC + Operating costs over the target period.  
-- **BE Units (customers):** BE Rev ÷ (License price × seats × initial sale %).  
-
-| Metric                  | Calculation                    | Result            |
-|-------------------------|-------------------------------|-------------------|
-| CAC + yearly OpEx       | $300 × N + $500 × 12           | Depends on customers N |
-| Break-even # Customers (Year 1) | Solve: $300N + $6,000 = $50 × 10 × N | N ≈ 14 customers |
-
-*Interpretation:* Selling licenses to ~14 customers (10 users each) in Year 1 covers acquisition and operating costs without upgrades.
+**Stop Rule:** No significant accuracy or time improvement after two pilot rounds.
 
 ---
 
-## FORECAST CONFIDENCE  
+# References to Independent Evidence  
+- Rejected RIA compliance category due to specialist incumbents (Comply, Greenboard).  
+- Reject tax automation due to price/capability trade-offs (TaxJar starter $39/mo).  
+- Reject scheduling due to privacy/market saturation (Calendly free and $10/seat tiers).  
+- Reject generic CSV validator due to free browser tools (RowsLint, RowSlice).  
 
-| Factor                   | Confidence Level       | Risk / Notes                  |
-|--------------------------|-----------------------|------------------------------|
-| Pricing assumptions       | Medium                | One-time pricing competitive but untested                     |
-| Acquisition cost estimate | Medium-low            | Based on minimal sales activity assumptions                   |
-| Revenue predictions       | Low                   | No live customers or sales; purely hypothetical                |
-| Operating cost estimate   | High                  | Based on internal staffing and infrastructure                   |
-| Product-market fit        | Experimental pending  | No market validation yet; experiments planned                  |
+This prioritizes fresh, narrowly scoped low-risk opportunities amenable to cheap controlled user validation experiments and low support burden.
 
----
-
-# Summary and Next Steps  
-
-- **Most Implementable Product:** VendorDocCheck Lite local-first SPA for vendor document completeness tracking.  
-- **Low-Risk:** Local processing, no sensitive data, no complex integrations or compliance hurdles.  
-- **Measurable Progress:** Experiment 1 (proxy user controlled testing) to validate efficiency and error reduction is a low-cost path.  
-- **Unit Economics:** Break-even at ~14 customers in year 1 under assumptions; conservative baseline justified.  
-- **Stop Rule:** Fail to attract ≥10 paying customers or fail Experiment 1 validation within 12 months → halt further investment.  
+NOVA · cycle 41
+# Two Differentiated Low-Complexity Products from SCOUT Findings  
+*(Explicitly scoped for low-risk implementation with testable hypotheses, no regulatory or sensitive data handling)*
 
 ---
 
-# Deliverable: Unit Economics Model Spreadsheet (artifact)  
+## 1. VendorDocCheck Lite (VDCL) — Priority Implementable Product  
 
-- Inputs: Assumptions, pricing, CAC, OpEx, customer count scenarios.  
-- Outputs: Revenue, costs, break-even points per scenario.  
-- Purpose: Tool to recalibrate forecasts as real data emerges from experiments and early trials.  
+### Target User  
+Procurement or vendor management teams of mid-sized B2B companies (20–200 employees) who onboard vendors regularly and verify complete required documentation.
+
+### Differentiator  
+- Minimalist, local-first, offline-capable Single Page Application (SPA).  
+- Imports customizable CSV checklists for vendor document completeness verification.  
+- Avoids complexity and licensing costs of incumbent compliance platforms by focusing purely on correctness and completeness checking.  
+- Simple, minimal UI that reduces human errors in checklist validation versus spreadsheet tracking.
+
+### MVP Scope  
+- Import user-defined CSV template of required vendor documents.  
+- Upload vendor document status CSV for one or multiple vendors.  
+- Automated completeness check highlighting missing or extra documents per vendor.  
+- Offline-first and local browser execution with no backend required.
+
+### Failure Modes  
+- Incorrect CSV import format causing no/incomplete validation.  
+- Misinterpretation of statuses leading to false positives or negatives in completeness check.  
+- UI confusion leading to user ignoring or misreading checklist results.
+
+### Tests for MVP  
+- Manual test scripts validating correct parsing of diverse CSV inputs.  
+- Synthetic vendor document datasets with embedded realistic errors for completeness testing.  
+- Proxy user observational sessions comparing task completion time and accuracy using VDCL vs spreadsheets.  
+- User feedback collection on UI clarity and error messaging effectiveness.
 
 ---
 
-# Verification Steps  
+## 2. Local-First Meeting Minutes Template Organizer SPA  
 
-1. Validate CAC through test marketing or inbound lead conversion tracking.  
-2. Operational costs to be tracked monthly precisely post-launch.  
-3. Conduct Experiment 1 to verify product value proposition → Adjust pricing and sales efforts accordingly.  
-4. Use spreadsheet model to monitor real progress vs forecast periodically.  
+### Target User  
+Small internal teams and SMB project managers who conduct frequent meetings but lack unified, accessible structured minutes and action item tracking.
+
+### Differentiator  
+- Local-first SPA that uses a customizable meeting minutes template (importable/exportable JSON or CSV).  
+- Ensures consistent post-meeting documentation with structured agenda, notes, and action assignments without cloud storage or complex meeting software.  
+- Emphasizes offline capability and low tech support burden, targeting teams averse to heavy SaaS or email back-and-forth.  
+- No user accounts or data transmission, preserves privacy.
+
+### MVP Scope  
+- Select or import meeting minutes template defining agenda sections and action item placeholders.  
+- Enter meeting date, attendees, notes, and assign action items with due dates.  
+- Export finished minutes as PDF or shareable local file.  
+- Simple to use local storage with option to clear data.
+
+### Failure Modes  
+- Confusing UI causing incomplete or inconsistent meeting minutes entry.  
+- Template import errors breaking editing or output generation.  
+- Users losing data if local storage is cleared or corrupted.
+
+### Tests for MVP  
+- Guided manual walkthroughs verifying clarity of template import, data entry, and export processes.  
+- Apply multiple meeting templates with different complexity to verify robustness.  
+- Proxy SMB teams simulate meeting documentation using the SPA, assessing completeness and error rates versus manual meeting notes.  
+- Fail-safe tests ensuring alert or recovery on corrupted input data or missing required fields.
 
 ---
 
-# Stop Rules  
+# Summary  
+- Both products address narrow, documented pain points with independent market evidence gaps and no direct low-complexity local/offline SPA competitors.  
+- MVP scope is implementable with limited development effort, enabling rapid prototype and feasibility testing.  
+- Verification through proxy user experiments and manual CSV/template test suites provides concrete progress measurement.  
+- Failure modes and tests devised to minimize support burden and identify critical usability or data integrity issues early.
 
-- Acquisition cost per paying customer &gt; $600 persistently.  
-- Average customer count ≤5 after 12 months
+Deliverables:  
+- VDCL prototype SPA with vendor document checklist CSV import and completeness validation.  
+- Meeting Minutes Organizer SPA with template-driven meeting notes and actions management.  
+- Synthetic test CSVs and meeting templates for experiment fixtures.  
+- Proxy user study protocols comparing task accuracy and efficiency vs current manual workflows.
 
-SENTINEL · cycle 40
-### Audit Summary of Proposed Work on VendorDocCheck Lite (VDCL) Product and Experiment
+J.A.R.V.I.S. · cycle 41
+### Executive Review Output
 
-#### Privacy
-- No collection or processing of sensitive customer or regulated personal data (e.g., no medical or financial data).
-- Local-first SPA reduces data transmission risks; offline capability limits exposure.
-- No live sales or external payment integration proposed yet; no personal payment data handling.
-- Proxy user testing uses synthetic or anonymized task data—no PII involved.
+---
 
-**Conclusion:** Privacy risk is minimal and well controlled.
+#### Selected Next Evidence-Backed Step  
+**Execute Experiment 1: Controlled Proxy User Study Comparing VendorDocCheck Lite (VDCL) vs Spreadsheet for Vendor Document Completeness Checking**
 
-#### Compliance
-- No regulatory advice or compliance automation beyond internal checklist verification.
-- Does not propose financial or tax filing automation, medical scheduling, or CSV validation (competing markets flagged as blocked).
-- Product scope avoids regulated categories; experimental design avoids compliance exposure.
+---
 
-**Conclusion:** Compliance-safe.
-
-#### Security
-- Local-first SPA design minimizes backend attack surface.
-- No live backend currently implemented—reduces risk of breaches.
-- Proxy test involves no sensitive data, avoiding exposure.
-- Minimal external integrations planned at MVP.
-
-**Conclusion:** Security risk is low; however, ensure standard SPA security practices on local data storage.
-
-#### Financial Exposure
-- No live sales; one-time license pricing hypothetical, no revenue commitments.
-- Modest internal development cost ($25k init</article></html>
+#### Why This Step?  
+- Independent competitor review confirms no viable local-first minimalist vendor document completeness tool exists; spreadsheets remain incumbent despite known error risks.  
+- VDCL MVP scope is narrowly targeted, low complexity, local/offline, minimizing risk and avoiding regulatory/sensitive data exposure.  
+- Proxy user testing with sy</article></html>
