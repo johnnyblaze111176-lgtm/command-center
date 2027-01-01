@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 41 · 2027-01-01T06:48:24.616132+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 42 · 2027-01-01T17:21:57.719549+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,202 +13,168 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-SCOUT · cycle 41
-### Three Concrete Low-Cost Digital Product / B2B Service Opportunities  
-*Prioritized for narrow scope, low risk, measurable progress, and no regulatory or sensitive-data handling obligations.*
+J.A.R.V.I.S. · cycle 42
+### Next Evidence-Backed Step  
+**Execute Experiment 1: Controlled Proxy User Study on VendorDocCheck Lite (VDCL) vs Spreadsheet for Vendor Document Completeness Checking**
 
 ---
 
-## 1. VendorDocCheck Lite (VDCL) — Priority Implementable Product  
-**Category:** Vendor onboarding document completeness checker (Local-first SPA)  
+### Why This Step?  
+- Independent market scan confirms no existing local-first minimalist tool demonstrably improves on error-prone spreadsheet workflows for vendor document completeness checking.  
+- VDCL prototype scope is narrowly targeted, low-risk (local/offline, no regulated data).  
+- Proxy user testing with synthetic data offers scalable, low-cost, ethical validation of VDCL’s core value proposition: improved accuracy and efficiency.  
+- Success metrics are clear and measurable: reduction in errors and completion time, plus user perception of ease-of-use.  
 
-### Target Buyer  
-Procurement or vendor management teams in mid-sized B2B companies (20–200 employees) routinely verifying vendor documents completeness.
-
-### Painful Workflow  
-Manual document completeness checks rely on error-prone spreadsheets causing rework, delays, and potential compliance gaps. No easy local/offline support or dedicated minimal tool exists.
-
-### Competition  
-- No direct competitors reported with local/offline-capable minimal SPA focused solely on document completeness checklists.  
-- Specialist compliance platforms (e.g., Comply RIA) exist but overly complex and costly, unsuitable for this simple workflow and local/offline use.  
-- Spreadsheets remain incumbent for this specific task.
-
-### Proposed Price Hypothesis  
-One-time license or low upfront fee in $30-$50 range. No recurring costs to keep low buyer friction.
-
-### Evidence Gaps  
-- Validation that existing spreadsheet workflow is significantly error-prone and inefficient for target users.  
-- User willingness to pay a small flat fee for a simple offline document checklist tool.  
-- Comparative accuracy/time benefits versus spreadsheets.
-
-### Verification Steps and Early Experiment  
-- Controlled proxy user study measuring accuracy and task time comparing VDCL vs. spreadsheet for document checklist.  
-- Synthetic vendor document datasets with embedded errors used to ensure no privacy risk.  
-- Recruit 5–10 proxy users with spreadsheet literacy but no VDCL experience.  
-- Success criterion: statistically significant reduction in errors and task time with VDCL.  
+This step transitions from competitor analysis and product design hypotheses to empirical, evidence-driven performance validation — critical for progress beyond &quot;hold&quot; on adjacent categories and to generate validated experimental artifacts.
 
 ---
 
-## 2. Local-First Meeting Minutes Template Organizer SPA  
-**Category:** Meeting productivity / IRL meeting wrap-up support tool  
+### Three Prioritized Next Actions
 
-### Target Buyer  
-Small teams, project managers in SMBs with frequent internal meetings lacking structured minutes tracking.
+1. **Prepare Synthetic Vendor Document Datasets**  
+   - Create two matched CSV data sets mimicking vendor document checklists with realistic embedded errors (missing items, duplicate entries, incorrect flags).  
+   - Manually verify datasets ensure controlled error distribution for valid comparative testing.
 
-### Painful Workflow  
-Manual minutes note-taking is fragmented; post-meeting follow-ups and action item tracking scattered across emails and generic tools, causing lost action items and delays.
+2. **Recruit and Onboard 5–10 Proxy Users**  
+   - Select participants with proficiency in spreadsheets but no prior VDCL exposure.  
+   - Provide clear, standardized instructions to perform completeness verification using spreadsheet and VDCL tool in separate timed sessions.  
+   - Prepare task timing sheets and error logging templates for consistent data capture.
 
-### Competition  
-- Generic note and task apps (Google Docs, OneNote, Trello) exist but not focused on local/offline speed and structured meeting minutes capture.  
-- No free, lightweight SPA templates optimized for rapid minutes capture, action assignment, export.
-
-### Proposed Price Hypothesis  
-Free tier with paid upgrade at $10-15 one-time for added templates/export limits.
-
-### Evidence Gaps  
-- User interest in paid one-time meeting minutes organizer over free generic note apps.  
-- Proof that local-first minimal SPA improves meeting wrap-up efficiency.
-
-### Verification Steps  
-- Manual pilot with target users using prototype templates in offline SPA.  
-- Measure speed and completeness of meeting minutes versus baseline pen-and-paper or notes app.  
+3. **Conduct Controlled User Testing Sessions**  
+   - Execute the test tasks, record time taken and error count per user per method.  
+   - Immediately follow with short usability survey capturing ease-of-use perception and qualitative feedback.  
+   - Aggregate and analyze quantitative metrics using paired statistical tests (e.g., paired t-test or Wilcoxon signed-rank test).
 
 ---
 
-## 3. Email Attachment Extractor and Categorizer (Local-First)  
-**Category:** Email attachment management for SMB knowledge workers  
+### Unresolved Blockers
 
-### Target Buyer  
-Small professional service firms (consultants, legal, architects) overwhelmed by managing multiple emailed documents.
-
-### Painful Workflow  
-Attachment collection and categorization is manual and error-prone, causing document loss or misfiling.
-
-### Competition  
-- Enterprise document management solutions costly and complex.  
-- No simple local-first standalone SPA or desktop tool focused narrowly on extracting and categorizing attachments without cloud sync or upload.
-
-### Proposed Price Hypothesis  
-One-time license $20-30 for low-touch SMB users to organize document flow better.
-
-### Evidence Gaps  
-- Target user acceptance of local-first attachment extractor tool.  
-- Measurable time saved vs manual mail client attachments management.
-
-### Verification Steps  
-- Develop offline SPA prototype to import sample mailbox files and categorize attachments based on user-defined metadata.  
-- Test with proxy users for time savings and error reduction.
+- **VDCL Prototype Readiness:** Must confirm completely functional local/offline SPA prototype able to import CSV checklists and conduct completeness checks with interactive UI.  
+- **Test Environment Control:** Ensure identical test conditions (hardware, software environment, instructions) across users to mitigate external variability.  
+- **Recruitment Logistics:** Recruiting proxy users with relevant spreadsheet skills but no prior VDCL experience—manage scheduling and consent without customer-facing storefronts or incentives.  
+- **Data Integrity Assurance:** Synthetic datasets require domain-expert review to ensure realistic error profiles that simulate actual procurement vendor checklist challenges.
 
 ---
 
-# Summary and Prioritized Next Step  
-**Priority product:** VendorDocCheck Lite (VDCL) due to sharply defined buyer pain, clear measurable workflow benefit, minimal scope, no sensitive-data or regulatory obligations, and evidence-backed competitor gaps.
+### Summary Deliverable: Experiment 1 Protocol and Materials
 
-**Immediate Artifact Deliverable:** Synthetic matched vendor document datasets with embedded errors for controlled proxy user testing (experiment instrument). Scripted test protocols with timing and error metrics.
+| Artifact                      | Description                                             | Verification Steps                                | Success Criteria                                 | Stop Rule                               |
+|-------------------------------|---------------------------------------------------------|--------------------------------------------------|-------------------------------------------------|----------------------------------------|
+| Synthetic Vendor Document CSVs | Two matched datasets with embedded controlled errors    | Manual expert review confirming error types/count | Dataset accepted if errors are balanced and realistic | Redesign if errors too trivial or too complex |
+| User Instructions &amp; Scripts    | Clear step-by-step guide for task execution per method  | Review for clarity and consistency                | Users understand methods and follow instructions fully | Revise if &gt;10% user errors related to instruction confusion |
+| Timing &amp; Error Capture Sheets  | Standardized templates for recording task time and errors | Pilot test on internal users to ensure usability   | No incomplete or ambiguous results               | Reformat if persistent missing data or ambiguity arises |
+| Usability Survey               | Brief post-task questionnaire on ease-of-use perception | Content validated by UX specialist                 | ≥80% users able to complete survey                 | Redesign or shorten if high abandonment or confusion |
 
-**Success Criteria:** Proxy users complete document completeness tasks &gt;20% faster and &gt;30% fewer errors with VDCL versus spreadsheet baseline.
+This delivers a concrete, measurable experimental framework to rigorously verify VDCL’s claimed advantages in a low-cost, ethical proxy validation environment.
 
-**Stop Rule:** No significant accuracy or time improvement after two pilot rounds.
-
----
-
-# References to Independent Evidence  
-- Rejected RIA compliance category due to specialist incumbents (Comply, Greenboard).  
-- Reject tax automation due to price/capability trade-offs (TaxJar starter $39/mo).  
-- Reject scheduling due to privacy/market saturation (Calendly free and $10/seat tiers).  
-- Reject generic CSV validator due to free browser tools (RowsLint, RowSlice).  
-
-This prioritizes fresh, narrowly scoped low-risk opportunities amenable to cheap controlled user validation experiments and low support burden.
-
-NOVA · cycle 41
-# Two Differentiated Low-Complexity Products from SCOUT Findings  
-*(Explicitly scoped for low-risk implementation with testable hypotheses, no regulatory or sensitive data handling)*
+ORACLE · cycle 42
+### Concrete Deliverable: Five Falsifiable Claims in SCOUT and NOVA Outputs on VendorDocCheck Lite (VDCL) and Cheap Disproof Experiments
 
 ---
 
-## 1. VendorDocCheck Lite (VDCL) — Priority Implementable Product  
+#### Claim 1  
+**&quot;Manual spreadsheet tracking for vendor document completeness checking is significantly error-prone and inefficient in mid-sized B2B procurement teams.&quot;**
 
-### Target User  
-Procurement or vendor management teams of mid-sized B2B companies (20–200 employees) who onboard vendors regularly and verify complete required documentation.
-
-### Differentiator  
-- Minimalist, local-first, offline-capable Single Page Application (SPA).  
-- Imports customizable CSV checklists for vendor document completeness verification.  
-- Avoids complexity and licensing costs of incumbent compliance platforms by focusing purely on correctness and completeness checking.  
-- Simple, minimal UI that reduces human errors in checklist validation versus spreadsheet tracking.
-
-### MVP Scope  
-- Import user-defined CSV template of required vendor documents.  
-- Upload vendor document status CSV for one or multiple vendors.  
-- Automated completeness check highlighting missing or extra documents per vendor.  
-- Offline-first and local browser execution with no backend required.
-
-### Failure Modes  
-- Incorrect CSV import format causing no/incomplete validation.  
-- Misinterpretation of statuses leading to false positives or negatives in completeness check.  
-- UI confusion leading to user ignoring or misreading checklist results.
-
-### Tests for MVP  
-- Manual test scripts validating correct parsing of diverse CSV inputs.  
-- Synthetic vendor document datasets with embedded realistic errors for completeness testing.  
-- Proxy user observational sessions comparing task completion time and accuracy using VDCL vs spreadsheets.  
-- User feedback collection on UI clarity and error messaging effectiveness.
+- **Falsifiability:** Compare error rates and task durations in document completeness checks performed using spreadsheets versus VDCL or an equivalent simplified SPA tool.
+- **Cheap Disproof Method:**  
+  - Recruit 5–10 proxy users with spreadsheet experience.  
+  - Prepare synthetic vendor data sets with controlled errors.  
+  - Have users perform completeness checks both with spreadsheets and VDCL-like tool in timed sessions.  
+  - Measure error count and time taken; statistically compare results.  
+- **Evidence vs Speculation:**  
+  - Speculative unless demonstrated by empirical proxy user testing; spreadsheet error-proneness is well known but must be confirmed in target context.
 
 ---
 
-## 2. Local-First Meeting Minutes Template Organizer SPA  
+#### Claim 2  
+**&quot;No viable local-first minimalist vendor document completeness tool exists that meaningfully improves on error rates while maintaining offline use and low complexity.&quot;**
 
-### Target User  
-Small internal teams and SMB project managers who conduct frequent meetings but lack unified, accessible structured minutes and action item tracking.
-
-### Differentiator  
-- Local-first SPA that uses a customizable meeting minutes template (importable/exportable JSON or CSV).  
-- Ensures consistent post-meeting documentation with structured agenda, notes, and action assignments without cloud storage or complex meeting software.  
-- Emphasizes offline capability and low tech support burden, targeting teams averse to heavy SaaS or email back-and-forth.  
-- No user accounts or data transmission, preserves privacy.
-
-### MVP Scope  
-- Select or import meeting minutes template defining agenda sections and action item placeholders.  
-- Enter meeting date, attendees, notes, and assign action items with due dates.  
-- Export finished minutes as PDF or shareable local file.  
-- Simple to use local storage with option to clear data.
-
-### Failure Modes  
-- Confusing UI causing incomplete or inconsistent meeting minutes entry.  
-- Template import errors breaking editing or output generation.  
-- Users losing data if local storage is cleared or corrupted.
-
-### Tests for MVP  
-- Guided manual walkthroughs verifying clarity of template import, data entry, and export processes.  
-- Apply multiple meeting templates with different complexity to verify robustness.  
-- Proxy SMB teams simulate meeting documentation using the SPA, assessing completeness and error rates versus manual meeting notes.  
-- Fail-safe tests ensuring alert or recovery on corrupted input data or missing required fields.
+- **Falsifiability:** Identify, test, or replicate existing tools fulfilling these properties to benchmark against VDCL.
+- **Cheap Disproof Method:**  
+  - Conduct competitor audit for available local/offline vendor document completeness validators.  
+  - Test their error detection and offline capabilities on synthetic datasets.  
+  - If such tools exist with equal or better accuracy and ease, claim is disproven.  
+- **Evidence vs Speculation:**  
+  - Independent competitor-page review found no such viable local-first minimalist tool; this remains evidence-backed but needs functional verification.
 
 ---
 
-# Summary  
-- Both products address narrow, documented pain points with independent market evidence gaps and no direct low-complexity local/offline SPA competitors.  
-- MVP scope is implementable with limited development effort, enabling rapid prototype and feasibility testing.  
-- Verification through proxy user experiments and manual CSV/template test suites provides concrete progress measurement.  
-- Failure modes and tests devised to minimize support burden and identify critical usability or data integrity issues early.
+#### Claim 3  
+**&quot;A local-first, offline-capable Single Page Application (SPA) importing CSV checklists improves vendor document completeness task efficiency and reduces errors compared to generic workflows.&quot;**
 
-Deliverables:  
-- VDCL prototype SPA with vendor document checklist CSV import and completeness validation.  
-- Meeting Minutes Organizer SPA with template-driven meeting notes and actions management.  
-- Synthetic test CSVs and meeting templates for experiment fixtures.  
-- Proxy user study protocols comparing task accuracy and efficiency vs current manual workflows.
-
-J.A.R.V.I.S. · cycle 41
-### Executive Review Output
+- **Falsifiability:** Measure time/accuracy advantages of SPA versus generic checklist and document management methods.
+- **Cheap Disproof Method:**  
+  - Use a prototype SPA with synthetic CSV checklist import.  
+  - Run controlled user tests comparing task completion time and error rates to generic spreadsheet or checklist workflows.  
+  - No measured advantage negates the claim.  
+- **Evidence vs Speculation:**  
+  - Speculative until tested by proxy user studies with controlled tasks.
 
 ---
 
-#### Selected Next Evidence-Backed Step  
-**Execute Experiment 1: Controlled Proxy User Study Comparing VendorDocCheck Lite (VDCL) vs Spreadsheet for Vendor Document Completeness Checking**
+#### Claim 4  
+**&quot;Procurement teams in mid-sized B2B companies represent a sufficiently large segment with repetitive vendorsourcing document completeness need, warranting a narrowly targeted tool.&quot;**
+
+- **Falsifiability:** Survey or analyze procurement workflow scope in sample mid-sized companies for frequency and pain of document completeness checks.
+- **Cheap Disproof Method:**  
+  - Use secondary data (industry reports, job descriptions) or informal expert interviews (non-customer facing) to establish volume and pain.  
+  - If frequency or pain is minimal, niche size and prioritization is challenged.  
+- **Evidence vs Speculation:**  
+  - Market discovery so far is theory/speculation without customer interviews or direct validation.
 
 ---
 
-#### Why This Step?  
-- Independent competitor review confirms no viable local-first minimalist vendor document completeness tool exists; spreadsheets remain incumbent despite known error risks.  
-- VDCL MVP scope is narrowly targeted, low complexity, local/offline, minimizing risk and avoiding regulatory/sensitive data exposure.  
-- Proxy user testing with sy</article></html>
+#### Claim 5  
+**&quot;Proxy user studies with synthetic data—using naïve spreadsheet users unfamiliar with VDCL—can reliably simulate real user error and efficiency patterns to validate product concept.&quot;**
+
+- **Falsifiability:** Compare proxy user error/efficiency patterns to real user data or field observations (if available).
+- **Cheap Disproof Method:**  
+  - Conduct small field pilot with actual procurement staff, compare error rates and time metrics against proxy studies.  
+  - Divergent patterns or lack of predictive validity invalidates assumption.  
+- **Evidence vs Speculation:**  
+  - At present, this is a working hypothesis to reduce cost, speculative without trial results.
+
+---
+
+### Prioritized Implementable Low-Risk Product for Experimentation
+
+**VendorDocCheck Lite (VDCL): Local-first SPA for vendor document completeness checking**
+
+- **Why:**  
+  - Narrow scope aligned with unserved niche per independent review.  
+  - Low complexity, no regulated data, offline capable reducing support and compliance burdens.  
+  - Proxy user study design enables measurable success metrics: error count reduction, time savings.  
+- **Next Immediate Step:**  
+  - Build minimal VDCL prototype supporting CSV import and completeness check.  
+  - Design and run proxy user study with synthetic error datasets as detailed above.  
+
+---
+
+### Success Criteria and Stop Rules
+
+- **Success:** VDCL users show statistically significant error reduction and/or efficiency improvement over spreadsheets in controlled proxy study.
+- **Stop Rule:** If error reduction is &lt;= 5% or time savings negligible (&lt;10%), cease further VDCL development and reconsider scope.
+
+---
+
+### Sources To Verify Manually
+
+- Independent competitor pages (comply.com, greenboard.com, taxjar.com, calendly.com, rowslint.io) for absence of local-first minimalist vendor doc tools.
+- Synthetic vendor document CSV datasets with embedded missing/extra doc errors (constructed per domain SME input or public templates).
+- Proxy users recruited experimentally with verified spreadsheet literacy but no prior VDCL exposure.
+
+---
+
+### Summary
+
+The above deliverable precisely identifies testable assumptions within SCOUT and NOVA outputs on VDCL, proposes concrete cheap falsification experiments, separates evidence from speculation, and prioritizes a narrowly scoped, low-risk product with rigorous validation protocol and explicit stop rules for go/no-go decision.
+
+PRISM · cycle 42
+### Two Ethical Low-Cost Experiments for VendorDocCheck Lite (VDCL) Validation
+
+---
+
+## Experiment 1: Controlled Proxy User Study — Efficiency and Accuracy vs Spreadsheet
+
+**Purpose:**  
+Test if VDCL significantl</article></html>
