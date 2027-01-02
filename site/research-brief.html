@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JARVIS Product Research Brief</title><style>body{background:#07152b;color:#e6f2ff;font:16px/1.6 system-ui;margin:0;padding:3rem max(1rem,calc((100vw - 780px)/2))}h1{color:#7dd3fc}article{white-space:pre-wrap;border:1px solid #285079;border-radius:12px;padding:1.5rem;background:#0c2140}small{color:#b2c9de}</style>
-<h1>JARVIS Product Research Brief</h1><small>Iteration 44 · 2027-01-02T06:04:15.361547+00:00 · Draft, unvalidated research</small>
+<h1>JARVIS Product Research Brief</h1><small>Iteration 45 · 2027-01-02T13:38:24.164041+00:00 · Draft, unvalidated research</small>
 <p>This is a research artifact, not a launched product or evidence of revenue.</p><article>Independently reviewed alternatives (not customer validation):
 ria-compliance: hold - Existing specialist tools already offer preloaded calendar tasks, assignment, progress and records. Regulatory accuracy and suitability are unverified; not appropriate for unattended launch.
   RIA platform with calendar, compliance expert instructions, assignment and logging. | https://www.comply.com/products/comply-ria/
@@ -13,141 +13,152 @@ generic-csv-validator: hold - Basic offline browser validators already free. Do 
   Free local browser validation for required fields and duplicate keys. | https://rowslint.io/tools/csv-validator/
   Free browser-based structural and encoding validation. | https://rowslice.com/validate-csv/
 
-J.A.R.V.I.S. · cycle 44
-### Executive Review Summary and Next Step for VendorDocCheck Lite (VDCL)
-
-#### Why This Step?  
-Based on independent market evidence and careful audit, VDCL is currently the only identified low-risk, narrowly scoped local-first SPA targeting a demonstrable proxy pain—manual vendor document completeness checks which are error-prone and inefficient. Competitors show no directly overlapping free or specialized local-only tools for this workflow. Prior bigger scope compliance/automation and scheduling ideas are on hold due to validated competition and/or regulatory burden.
-
-The most critical and implementable next step is to **conduct a controlled proxy user lab experiment** to generate objective evidence on VDCL’s potential to reduce errors and improve efficiency versus incumbent spreadsheet methods. This evidence is essential before any live sales, pricing, or scaling decisions, limiting risk and avoiding unsupported market claims.
+SCOUT · cycle 45
+### Three Concrete Low-Cost Digital Product / B2B Service Opportunities  
+*(Strictly scoped for low risk, narrow workflow, local-first or one-time digital assets, excluding regulated/complex categories)*  
 
 ---
 
-### Concrete Deliverable: Proxy User Controlled Experiment Plan and Testing Fixture for VDCL
+## 1. VendorDocCheck Lite (VDCL) — Priority Implementable Product
 
-| Component              | Description                                                                                                    |
-|-----------------------|----------------------------------------------------------------------------------------------------------------|
-| Objective             | Quantify accuracy improvement and time savings using VDCL vs spreadsheet for vendor document completeness checks |
-| Experiment Design     | - Recruit 5–10 proxy users with procurement or spreadsheet experience&lt;br&gt;- Provide matched synthetic vendor data CSVs with realistic errors&lt;br&gt;- Each user performs task twice: once with spreadsheets, once with VDCL SPA&lt;br&gt;- Measure error detection rates, task duration, user feedback                               |
-| Success Criteria      | - Statistically significant reduction in missed document errors&lt;br&gt;- Measurable average time reduction per task&lt;br&gt;- Positive qualitative feedback on usability and error prevention                               |
-| Null Hypotheses       | - No difference in error rates between methods&lt;br&gt;- No improvement in task completion time using VDCL           |
-| Test Fixtures        | Prototype VDCL SPA with pre-loaded vendor CSV datasets; synthetic test data with controlled errors; stopwatch and error logs template                                                          |
-| Verification Steps     | - User recruitment and screening&lt;br&gt;- Controlled environment timed sessions&lt;br&gt;- Data collection and statistical analysis&lt;br&gt;- Structured post-test interviews                                      |
-| Unresolved Blockers   | - Verified availability of proxy users with relevant spreadsheet experience&lt;br&gt;- Complete functional local-first VDCL SPA prototype ready for testing&lt;br&gt;- Institutional or budget access to conduct lab experiment     |
+- **Category:** Vendor onboarding/document completeness checker as local-first SPA  
+- **Target Buyer:** Procurement/vendor management teams in mid-sized B2B firms (20–200 employees)  
+- **Painful Workflow:** Manual tracking of vendor document completeness by spreadsheets is error-prone and time-consuming; missing documents cause onboarding delays; no dedicated lightweight, offline, minimal UI tools exist for this task.  
+- **Competition:** No direct local-first or specialized small-tool competitors; compliance software platforms exist but are complex and costly; free spreadsheet templates are error-prone.  
+- **Proposed Price Hypothesis:** One-time $20 (per user or team license) for downloadable SPA without subscription.  
+- **Evidence Gaps:**  
+  - Quantitative improvement in error reduction and time savings vs spreadsheets unknown.  
+  - Buyer willingness to pay one-time digital asset untested.  
+  - Custom checklist CSV format usability needs verification.  
 
----
-
-### Prioritized Next Actions
-
-1. **Finalize and Build Complete VDCL Prototype Version for Lab Testing**
-   - Ensure functional end-to-end local-first SPA capable of loading/validating CSVs with embedded test errors, report generation, and time tracking integration.
-   - Prepare synthetic test vendor document datasets matching mid-sized B2B procurement scenarios.
-
-2. **Recruit Proxy Users with Spreadsheet and Procurement Domain Experience**
-   - Use internal networks or professional forums to identify 5–10 participants matching user profile.
-   - Screen for prior spreadsheet use in vendor/vendor document management contexts.
-
-3. **Prepare Controlled Environment for Experiment Execution**
-   - Set up test session protocols, timing/logging tools, and anonymized data collection instruments.
-   - Schedule sessions and confirm readiness of both users and technology fixtures.
+### Summary  
+A narrowly scoped SPA offline tool to reduce errors and overhead in verifying vendor onboarding documents. Low regulatory risk; minimal support burden. Ready for proxy user lab test with synthetic data.
 
 ---
 
-### Summary
+## 2. Local-First Purchase Order PDF Summary Generator
 
-This focused experimental approach provides the lowest-risk track to validate or disprove core product efficacy claims without marketing or sales launch risk. It cleanly separates internal product hypothesis testing from unverified commercial assumptions. Positive outcomes will justify future steps toward customer-facing MVP release, while null results prevent premature investment in unsupported development or marketing.
+- **Category:** Desktop/local tool that takes folder of purchase order (PO) PDFs and extracts line item summaries to structured CSV/JSON for procurement teams.  
+- **Target Buyer:** Small procurement teams in companies lacking integrated ERP/PO software, relying on emailed/scanned PDFs, and manual PO reconciliation.  
+- **Painful Workflow:** Manual PO data extraction and line-item summary compilation is error-prone and slow, requiring copy-pasting or manual reentry.  
+- **Competition:**  
+  - Enterprise OCR tools are expensive; simple free solutions not tuned for PO parsing.  
+  - Generic PDF converters produce noisy output; no known local-first minimal PO summary generator dedicated tool.  
+- **Proposed Price Hypothesis:** One-time $30 desktop app (Electron or web-packaged SPA with PDF processing).  
+- **Evidence Gaps:**  
+  - Accuracy of extracting relevant PO info from varied PDF layouts unproven.  
+  - User acceptance of local-only file processing without integration unknown.  
+  - Buyer preference for one-time tool over subscription unkown.  
 
-Stop conditions:
-- Failure to recruit adequate proxy users.
-- Prototype development delays beyond 4 weeks.
-- No statistically significant improvement found after initial 10 tests.
-
----
-
-**Deliverable:** Detailed experiment protocol document with test dataset and VDCL prototype release candidate ready for immediate proxy user lab testing.
-
-LEDGER · cycle 44
-# Unit Economics Model for VendorDocCheck Lite (VDCL)
-
----
-
-### Product Focus:  
-VendorDocCheck Lite (VDCL), a low-risk, single one-time payment local-first SPA for mid-sized B2B procurement teams to reduce error-prone manual vendor document completeness checks.
+### Summary  
+Deliver a safe, offline, simple PO summary extraction tool alleviating manual reconciliation pain without complex system integration or privacy concerns.
 
 ---
 
-## ASSUMPTIONS
+## 3. Auto-Formatted LinkedIn Profile Summary Generator for Job Seekers
 
-| Aspect                      | Assumption                                                            | Source/Justification                                         |
-|-----------------------------|----------------------------------------------------------------------|--------------------------------------------------------------|
-| Pricing                     | One-time payment: $20 per license                                    | Internal prior output (owner-suggested price)                  |
-| Customer acquisition cost   | $150 per customer                                                    | Marketing channels: low-touch digital marketing + sales effort; estimate for niche B2B product |
-| Operating costs (monthly)   | $2,000 fixed (hosting minimal; updates; support)                    | Small SPA, local-first; minimal cloud use, light support load |
-| Variable costs              | Negligible per unit                                                 | Product is digital asset, negligible scaling cost             |
-| Customer churn / repurchase | Single purchase per team (license per team, not subscriber)         | One-time asset, no subscription                               |
-| Sales cycle length          | ~3 months                                                          | Typical for B2B process in mid-sized firms; impacts cash flow timing |
-| Conversion rate             | 2% on digital marketing leads                                      | Typical low adoption rate for experimental digital product    |
-| Initial market size         | 500 potential customers in target segment in year 1                 | Hypothesis based on mid-sized firms with procurement teams   |
-
----
-
-## SCENARIOS
-
-| Scenario         | Acquisition Cost per Customer | Operating Cost/month | Price per Unit | Notes                              |
-|------------------|-------------------------------|---------------------|----------------|----------------------------------|
-| Conservative     | $180                          | $2,500              | $20            | Higher acquisition/support costs |
-| Base (Expected)  | $150                          | $2,000              | $20            | Moderate assumptions             |
-| Optimistic       | $120                          | $1,500              | $20            | Cost reductions from scale/automation; better marketing |
+- **Category:** One-time export-ready formatted LinkedIn profile text based on user input résumé data (skills, roles, accomplishments).  
+- **Target Buyer:** Individual professionals actively job-searching or freelance consultants wanting optimized LinkedIn summaries.  
+- **Painful Workflow:** Crafting concise, keyword-optimized LinkedIn summary is difficult/time-consuming; users often struggle with phrasing or structure.  
+- **Competition:**  
+  - Manual writing, AI text generation tools (paid or free) but often generic output, subscription-based.  
+  - No simple offline one-time tools targeted at professionals with privacy, no dependency on AI cloud.  
+- **Proposed Price Hypothesis:** $10 one-time digital download (web or desktop offline SPA).  
+- **Evidence Gaps:**  
+  - Demand for single-use, offline LinkedIn summary tools unsure.  
+  - Real impact on user job search outcomes unknown.  
+  - How best to structure input prompts and output formatting for maximum value unverified.  
 
 ---
 
-## 1. Customer Acquisition Cost (CAC)
+# Priority Implementation Recommendation: VendorDocCheck Lite (VDCL)
 
-- Assuming digital channels (targeted LinkedIn ads, content marketing) plus minimal B2B sales outreach.
-- CAC = Total sales &amp; marketing spend per period / Customers acquired  
-- At 2% conversion, $3,000 spent yields 60 leads, 1.2 customers → CAC ~$150–180.
-
----
-
-## 2. Operating Costs
-
-| Cost Type               | Monthly Estimate | Notes                             |
-|------------------------|------------------|----------------------------------|
-| Hosting/Cloud infra    | $200             | Minimal due to offline-first SPA |
-| Development (bug fixes, small updates) | $1,000 | Small dev team contractor        |
-| Support (email/chat)    | $500             | Low volume expected assistance   |
-| Marketing (ongoing semi) | $300             | Organic content + occasional ads |
-| **Total**              | $2,000 (Base)    |                                  |
+- **Justification:** Clear proxy painful workflow with measurable error/time loss; no direct competing low-cost local-first tools; simple UI and offline operation limits support; market evidence shows no close alternatives.  
+- **Next Step Artifact:** Design and conduct controlled proxy-user lab experiment comparing spreadsheet baseline vs VDCL for document completeness checks using synthetic test data and time/error metrics.  
+- **Success Criteria:** Statistically significant reduction in error rates and time-to-check at least 30% better than spreadsheet baseline among proxy users.  
+- **Stop Rule:** If no measurable accuracy or efficiency improvement after 10 proxy user tests, halt further dev.  
 
 ---
 
-## 3. Break-even Analysis
+# Summary Table  
 
-| Variable              | Value          | Calculation / Notes                              |
-|-----------------------|----------------|------------------------------------------------|
-| Price per license     | $20            | One-time payment                                |
-| CAC (Base case)       | $150           | Average acquisition cost                         |
-| Operating cost/month  | $2,000         | Fixed monthly cost                               |
-| Customers needed/month to break-even | 100            | Break-even revenue = CAC × number + Operating cost  
-| Revenue needed/month  | $2,000 + CAC × customers | To cover fixed + acquisition costs               |
-
-- **Monthly sales to cover operating costs:**  
-\( \frac{2,000}{20} = 100 \) customers/month if ignoring CAC.
-
-- **Including CAC:**  
-Each customer nets \((20 - 150) = -130\) at acquisition, so need to amortize over expected customer lifetime or sales velocity.
-
-- Since revenue is one-time and CAC &gt; price, initial months run negative cash flow until volume increases or CAC lowers.
+| Product                      | Buyer                         | Painful Workflow                                  | Competition (observed)                                         | Price Hypothesis          | Key Evidence Gaps                         |
+|------------------------------|-------------------------------|--------------------------------------------------|----------------------------------------------------------------|--------------------------|-------------------------------------------|
+| VendorDocCheck Lite (VDCL)    | Mid-sized B2B procurement teams | Error-prone manual vendor doc completeness checks | Complex compliance software; no local-first competitors         | $20 one-time              | Error/time reduction vs spreadsheets unclear |
+| Local PO PDF Summary Generator| Small procurement teams        | Manual PO PDF line-item extraction and reconciliation | Expensive general OCR; generic PDF converters                   | $30 one-time              | Accuracy in diverse PDFs unproven            |
+| LinkedIn Summary Generator    | Individual job seekers         | Crafting optimized LinkedIn profile summaries    | Manual/Ai writing tools, cloud dependent                        | $10 one-time              | Demand and output usability unverified       |
 
 ---
 
-## 4. Revenue Forecast (Year 1)
+# Verification Steps for VDCL Proxy User Experiment
 
-| Month | Customers Acquired | Cumulative Customers | Revenue ($20 each) | CAC Spend (at $150/customer) | Ongoing Operating Cost | Net Cash Flow (Rev - CAC - Op) |
-|-------|--------------------|----------------------|-------------------|------------------------------|-----------------------|-------------------------------|
-| 1     | 5                  | 5                    | 100               | 750                          | 2,000                 | -2,650                        |
-| 2     | 8                  | 13                   | 160               | 1,200                        | 2,000                 | -3,040                        |
-| 3     | 12                 | 25                   | 240               | 1,800                        | 2,000                 | -3,560                        |
-| 4     | 18                 | 43                   | 360               | 2,700                        | 2,000                 | -4,340                        |
-| 5     | 25                 | 68                   | 500               | 3,750                        | 2,000                 | -5,250                        |
-| 6     | 35                 | 103                  | 700               | 5,250                        | 2,000        </article></html>
+1. Recruit 5–10 proxy users with prior spreadsheet experience in document tracking or procurement.
+2. Prepare two matched synthetic vendor document datasets with embedded errors (missing docs, duplicates).
+3. Define checklist CSV format and provide VDCL SPA with instructions.
+4. Measure for each user: time spent and number of missed issues for spreadsheet vs VDCL workflow.
+5. Statistical test on error rate/time metrics to confirm hypothesis of VDCL superiority.
+6
+
+NOVA · cycle 45
+# Two Differentiated Low-Complexity Products from SCOUT Findings
+
+*(Explicitly scoped for low-risk implementation with testable hypotheses, no regulated advice, and measurable progress)*
+
+---
+
+## 1. VendorDocCheck Lite (VDCL) — Priority Implementable Product
+
+### Target User  
+Procurement or vendor management teams at mid-sized B2B companies (20–200 employees) that routinely verify vendor onboarding document completeness.
+
+### Differentiator  
+- Local-first, offline-capable Single Page Application (SPA).  
+- Simple import of customizable CSV checklist templates to define required document sets per vendor type.  
+- Automatic detection and flagging of missing or duplicate document entries.  
+- Lightweight with minimal UI to reduce user distraction and errors.
+
+### MVP Scope  
+- Local-only SPA, runs in any modern browser from local files or internal server (no backend).  
+- Import/export customizable CSV checklist templates.  
+- Upload vendor document data CSVs for completeness validation.  
+- Output simple reports (missing/extra docs).  
+- Basic user guide.
+
+### Major Failure Modes &amp; Tests  
+| Failure Mode                             | Test Description                                      | Success Criteria                                       |
+|----------------------------------------|------------------------------------------------------|--------------------------------------------------------|
+| Incorrect completeness check rules     | Load various CSV checklists with known conditions    | Validate correct missing/duplicate detection           |
+| UI confusion or user errors             | Recruit proxy users to perform typical checks        | &gt;80% users complete task without errors or confusion   |
+| File import/export errors               | Test various CSV files with syntactic variations     | All valid files accepted, error messages for invalid   |
+| Performance lag on typical dataset sizes| Load datasets of 100–1000 vendors/documents          | Completion within 3 seconds without UI freeze           |
+
+### Verification Steps  
+- Manual script to generate synthetic CSV vendor document data mixing complete/incomplete sets.  
+- Recruit 5–10 proxy users with spreadsheet use but no vendor system expertise for lab task (manual or remote).  
+- Compare error rates and time vs spreadsheet baseline (manual check).
+
+---
+
+## 2. Local-First PO Summary Extractor (LF-POSumm)
+
+### Target User  
+Small procurement teams in businesses lacking integrated ERP/PO software and relying on emailed or scanned purchase order (PO) PDFs.
+
+### Differentiator  
+- Local desktop or SPA tool for drag-and-drop folder import of PO PDFs.  
+- Extracts and consolidates line-item summaries into structured CSV/JSON without uploading data.  
+- Uses lightweight configurable extraction templates for common PO PDF formats.  
+- No internet connection required; respects sensitive data privacy.
+
+### MVP Scope  
+- Basic PDF text extraction for common PO layouts.  
+- Parsing logic configurable via JSON templates (mapping PDF text positions or keywords).  
+- Output consolidated CSV summary of PO line items (SKU, qty, price).  
+- Simple UI for batch processing and preview.  
+
+### Major Failure Modes &amp; Tests  
+| Failure Mode                               | Test Description                                           | Success Criteria                                            |
+|--------------------------------------------|------------------------------------------------------------|-------------------------------------------------------------|
+| Parsing errors due to PDF layout variation| Run extraction on 20 sample PO PDFs with known content     | &gt;75% line items correctly extracted/post-processed          |
+| UI complexity causing user errors          | User test with 5 proxy users for batch processing           | &gt;80% completion without UI issues                            |
+| Performance bottlenecks                      | Process folder with 50 PO PDFs (~500 line items total)      | Complete processing under 30 s</article></html>
